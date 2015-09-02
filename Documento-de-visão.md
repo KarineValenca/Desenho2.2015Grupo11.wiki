@@ -6,16 +6,20 @@
 
 ###1. Introdução
 
+Esse documento tem por objetivo apresentar o problema, as necessidades, as características, e os requisitos funcionais do contexto do **ConTributeBlog**, além de trazer a descrição dos envolvidos, dos usuários e do ambiente do usuário. Apresenta uma visão geral dos requisitos acordados com os _stakeholders_.
+
 ###2. Posicionamento
 
-###Descrição dos Envolvidos e dos Usuários
+###3. Descrição dos Envolvidos e dos Usuários
 
-###Visão Geral do Produto
+###4. Visão Geral do Produto
 
-###Recursos do Produto
+###5. Recursos do Produto
 
-###Requisitos Funcionais
+###6. Requisitos Funcionais
 
-###Outros Requisitos do Produto
+###7. Outros Requisitos do Produto
 
-###Glossário
+###8. Glossário
+
+###9. Referências
