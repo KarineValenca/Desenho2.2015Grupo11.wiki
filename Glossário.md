@@ -1,5 +1,3 @@
-#Glossário
-
 Todos os termos deste glossário possuem: descrição, uma imagem explicativa e suas devidas referências.
 
 ###Fishbone
