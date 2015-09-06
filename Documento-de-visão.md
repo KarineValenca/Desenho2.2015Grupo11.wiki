@@ -49,7 +49,7 @@ Tabela 2 - Sentença de posição do produto.
 ##3. Descrição dos Envolvidos e dos Usuários
 Essa seção contém uma descrição do perfil dos envolvidos e usuários do projeto, além de descrever as principais necessidades dos mesmos.
 
-##3.1 Resumo dos Envolvidos
+###3.1 Resumo dos Envolvidos
 Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais [2]. A tabela 3 trás o resumo dos envolvidos com base nos papéis do Processo Unificado Ágil[4].
 
 Nome|Descrição|Responsabilidades
@@ -61,7 +61,33 @@ Revisor|Avalia o produto do projeto, e providência o feedback para o time.|Mile
 
 Tabela 3 - Resumo dos envolvidos.	
 
+### 3.2 Resumo dos usuários
+São apresentados, nessa seção, resumos dos usuários finais do sistema. A tabela 4 contém o nome, a descrição e as responsabilidades de cada usuário:
+			
+Nome|Descrição|Responsabilidades
+----|---------|-----------------
+Dono do blog|Usuário que cria o blog e possui todos os privilégios disponíveis|Criar blog, criar publicação, moderar comentários, adicionar redatores.
+Redator|Usuário que recebe direito de criar publicações no blog|Criar postagem, excluir postagem, editar postagem.
+Leitor do blog|Usuário que acompanha as publicações do blog|Curtir publicação, comentar publicação, denunciar publicação, criar publicação colaborativa.
+Administrador do sistema|Usuário que realiza a moderação de todo o sistema de blog|Moderar blogs, moderar contas.
 
+Tabela 4 - Resumo dos usuários.
+
+## 3.3 Principais Necessidades dos Usuário ou dos Envolvidos
+Nessa seção, estão listadas as principais necessidades dos usuários, assim como uma solução proposta para essas necessidades. Na tabela 5 estão descritas as necessidades identificadas.
+
+Indicador|Necessidade|Soluções propostas
+---------|-----------|------------------
+NEC01|Divulgar conteúdo|Permitir criar blogs, e conteúdo para o blog
+NEC02|Contribuir na divulgação de conteúdo|Permitir que outros usuários, que não sejam redatores possam submeter conteúdos ao blog.
+NEC03|Saber o que as pessoas pensam à respeito do conteúdo divulgado|Permitir ao proprietário do blog visualizar comentários feitos para o blog. 
+NEC04|Saber a quantidade de pessoas  que acessam o conteúdo|Um sistema que quantifique os acessos na página
+NEC05|Analisar os que as pessoas falam sobre os conteúdos|Um sistema que permita o proprietário do blog, controlar o que é dito nos comentários 
+NEC06|Categorizar os conteúdos publicados|Um sistema que possibilite indicar a categoria de uma postagem no blog
+NEC07|Gerenciar os utilizadores|Um sistema que possibilite o cadastro de novos utilizadores da plataforma, e poder ainda classificar como redatores
+NEC08|Modificar o padrão de visualização dos conteúdos|Um sistema que possibilite a edição do documento de estilo referente ao blog.
+
+Tabela 5 - Necessidades identificadas.
 ###4. Visão Geral do Produto
 
 ###5. Recursos do Produto
