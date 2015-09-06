@@ -118,6 +118,50 @@ NEC08|CAR15|Permitir a alteração do padrão de design do blog
 Tabela 6 - Características do sistema
 
 ###6. Requisitos Funcionais
+	Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 traz essas funcionalidades.
+
+Indicador Características|Indicador Requisitos|Descrição
+-------------------------|--------------------|---------
+CAR01|RF01|O sistema deve permitir a criação de blogs
+ |RF02|O sistema deve permitir classificar o blog a partir do conteúdo a ser publicado
+ |RF03O sistema deve permitir a exclusão de um blog já criado
+CAR02|RF04|O sistema deve permitir a criação de uma publicação no blog
+ |RF05|O sistema deve permitir a alteração de uma publicação no blog
+ |RF06|O sistema deve permitir a exclusão de uma publicação no blog
+CAR03|RF07| O sistema deve permitir que um leitor do blog submeta uma publicação colaborativa
+ |RF08|O sistema deve permitir que um leitor do blog altere uma publicação colaborativa, desde que essa ainda não esteja aceita
+ |RF09|O sistema deve permitir que um leitor do blog exclua uma publicação colaborativa, desde que essa ainda não esteja aceita
+CAR04|RF10|O sistema deve permitir ao dono do blog que aceite uma publicação colaborativa
+ |RF11|O sistema deve permitir ao dono do blog que recuse uma publicação colaborativa
+ |RF12|O sistema deve permitir ao dono do blog enviar observação sobre uma publicação colaborativa ao autor dessa
+CAR05|RF13|O sistema deve permitir ao leitor do blog a marcar como "gostei" uma publicação
+ |RF14|O sistema deve permitir ao leitor do blog desfazer o "gostei" em uma publicação
+ |RF15|O sistema deve permitir ao leitor do blog a marcar como "não gostei" uma publicação
+ |RF16|O sistema deve permitir ao leitor do blog desfazer o "não gostei" em uma publicação
+CAR06|RF17|O sistema deve permitir ao leitor do blog criar um comentário em uma publicação
+ |RF18|O sistema deve permitir ao leitor do blog excluir seu comentário em uma publicação
+CAR07|RF19|O sistema deve permitir ao leitor do blog denunciar um blog por meio de um formulário
+ |RF20|O sistema deve permitir ao leitor do blog denunciar uma publicação de um blog por meio de um formulário
+CAR08|RF21|O sistema deve gerar relatórios referente a quantidade de usuários que acessaram o blog
+ |RF22|O sistema deve gerar um ranking das publicações mais acessadas
+CAR09|RF23|O sistema deve permitir ao ter uma visualização geral de todos os comentários
+ |RF24|O sistema deve permitir o dono do blog excluir um comentário
+CAR10|RF25|O sistema deve permitir a um autor categorizar sua publicação
+ |RF26|O sistema deve permitir a um autor alterar a categoria de sua publicação
+CAR11|RF27|O sistema deve permitir a visualização das publicações agrupadas pelo tipo de conteúdo
+ |RF28|O sistema deve permitir a visualização das publicações agrupadas pela data de publicação
+CAR12|RF29|O sistema deve permitir a criação de um perfil de utilizador
+ |RF30|O sistema deve permitir ao utilizador alterar dados do seu perfil
+ |RF31|O sistema deve permitir ao utilizador excluir seu perfil
+CAR13|RF32|O sistema deve permitir a um utilizador se identificar no site
+ |RF33|O sistema deve restringir as ações de um utilizador de acordo com seu tipo
+CAR14|RF34|O sistema deve permitir ao dono do blog convidar novos redatores para o blog
+ |RF35|O sistema deve permitir ao convidado aceitar ou recusar
+ |RF36|O sistema deve permitir ao redator realizar publicações sem necessidade de aprovação
+CAR15|RF37|O sistema deve permitir ao dono do blog exportar o padrão visual do blog
+ |RF38|O sistema deve permitir ao dono do blog importar o padrão visual do blog
+
+Tabela 7 - Requisitos funcionais.
 
 ###7. Outros Requisitos do Produto
 
