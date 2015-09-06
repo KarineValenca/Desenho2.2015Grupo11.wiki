@@ -124,7 +124,7 @@ Indicador Características|Indicador Requisitos|Descrição
 -------------------------|--------------------|---------
 CAR01|RF01|O sistema deve permitir a criação de blogs
  |RF02|O sistema deve permitir classificar o blog a partir do conteúdo a ser publicado
- |RF03O sistema deve permitir a exclusão de um blog já criado
+ |RF03|O sistema deve permitir a exclusão de um blog já criado
 CAR02|RF04|O sistema deve permitir a criação de uma publicação no blog
  |RF05|O sistema deve permitir a alteração de uma publicação no blog
  |RF06|O sistema deve permitir a exclusão de uma publicação no blog
