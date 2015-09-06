@@ -73,7 +73,7 @@ Administrador do sistema|Usuário que realiza a moderação de todo o sistema de
 
 Tabela 4 - Resumo dos usuários.
 
-## 3.3 Principais Necessidades dos Usuário ou dos Envolvidos
+### 3.3 Principais Necessidades dos Usuário ou dos Envolvidos
 Nessa seção, estão listadas as principais necessidades dos usuários, assim como uma solução proposta para essas necessidades. Na tabela 5 estão descritas as necessidades identificadas.
 
 Indicador|Necessidade|Soluções propostas
@@ -88,9 +88,34 @@ NEC07|Gerenciar os utilizadores|Um sistema que possibilite o cadastro de novos u
 NEC08|Modificar o padrão de visualização dos conteúdos|Um sistema que possibilite a edição do documento de estilo referente ao blog.
 
 Tabela 5 - Necessidades identificadas.
+
 ###4. Visão Geral do Produto
+Nessa seção, encontra-se uma visão de nível superior do produto [2]. Contém a perspectiva do produto.
+##4.1 Perspectiva do produto
+Este produto tem como objetivo ser uma solução open-source, para a publicação de conteúdos em formato de blog. Com essa ideia, pretendemos contar com apoio dos leitores do blog para contribuição de conteúdos.
 
 ###5. Recursos do Produto
+Todos os recursos do produto que propiciam benefícios aos usuários, estão descritos nessa seção. A tabela 6 contém as características do sistema identificadas a partir de cada necessidade dos usuários.
+
+Indicador Necessidades|Indicador Características|Descrição
+----------------------|-------------------------|---------
+NEC01|CAR01|Permitir a criação de um blog
+ |CAR02|Permitir a criação de uma publicação
+NEC02|CAR03|Submeter uma publicação de conteúdo em um blog
+ |CAR04|Analisar proposta de publicação de conteúdo
+NEC03|CAR05|Permitir a avaliação das publicações
+ |CAR06|Permitir a criação de comentários em publicações
+ |CAR07|Permitir a denúncia de conteúdo
+NEC04|CAR08|Gerar relatórios referentes ao blog
+NEC05|CAR09|Permitir controlar comentários nas publicações
+NEC06|CAR10|Indicar tipo de conteúdo nas publicações
+ |CAR11|Agrupar conteúdos do mesmo tipo
+NEC07|CAR12|Permitir o cadastro de utilizadores
+ |CAR13|Identificar os perfis dos utilizadores
+ |CAR14|Convidar redatores
+NEC08|CAR15|Permitir a alteração do padrão de design do blog
+
+Tabela 6 - Características do sistema
 
 ###6. Requisitos Funcionais
 
