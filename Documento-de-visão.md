@@ -118,7 +118,7 @@ NEC08|CAR15|Permitir a alteração do padrão de design do blog
 Tabela 6 - Características do sistema
 
 ###6. Requisitos Funcionais
-	Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 traz essas funcionalidades.
+Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 traz essas funcionalidades.
 
 Indicador Características|Indicador Requisitos|Descrição
 -------------------------|--------------------|---------
@@ -164,7 +164,10 @@ CAR15|RF37|O sistema deve permitir ao dono do blog exportar o padrão visual do 
 Tabela 7 - Requisitos funcionais.
 
 ###7. Outros Requisitos do Produto
+Todos os outros requisitos do produto estão descritos no Documento de Especificação Suplementar.
 
-###8. Glossário
-
-###9. Referências
+###8. Referências
+[1] Dhanasekar Dhandapani. Applying the Fishbone diagram and Pareto principle to Domino. Disponível em: <http://www.ibm.com/developerworks/lotus/library/fishbone/>. Acesso em: 23/05/15.
+[2] Visão (Projetos pequenos). Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm>. Acesso em 01/09/2015.
+[3] Papel: Implementador. Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/workers/wk_implm.htm>. Acesso em: 03/09/2015.
+[4] The Agile Unified Process. Disponível em: <http://www.ambysoft.com/unifiedprocess/agileUP.html>. Acesso em 03/09/2015.
