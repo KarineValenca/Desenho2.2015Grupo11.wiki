@@ -169,8 +169,8 @@ Todos os outros requisitos do produto estão descritos no Documento de Especific
 ###8. Referências
 [1] Dhanasekar Dhandapani. **Applying the Fishbone diagram and Pareto principle to Domino**. Disponível em: <http://www.ibm.com/developerworks/lotus/library/fishbone/>. Acesso em: 23/05/15.
 
-[2]**Visão (Projetos pequenos)**. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm>. Acesso em 01/09/2015.
+[2] **Visão (Projetos pequenos)**. Disponível em: <http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm>. Acesso em 01/09/2015.
 
-[3]**Papel: Implementador**. Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/workers/wk_implm.htm>. Acesso em: 03/09/2015.
+[3] **Papel: Implementador**. Disponível em: <http://www.funpar.ufpr.br:8080/rup/process/workers/wk_implm.htm>. Acesso em: 03/09/2015.
 
-[4]**The Agile Unified Process**. Disponível em: <http://www.ambysoft.com/unifiedprocess/agileUP.html>. Acesso em 03/09/2015.
+[4] **The Agile Unified Process**. Disponível em: <http://www.ambysoft.com/unifiedprocess/agileUP.html>. Acesso em 03/09/2015.
