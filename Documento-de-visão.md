@@ -134,9 +134,9 @@ CAR03|RF07| O sistema deve permitir que um leitor do blog submeta uma publicaç�
 CAR04|RF10|O sistema deve permitir ao dono do blog que aceite uma publicação colaborativa
  |RF11|O sistema deve permitir ao dono do blog que recuse uma publicação colaborativa
  |RF12|O sistema deve permitir ao dono do blog enviar observação sobre uma publicação colaborativa ao autor dessa
-CAR05|RF13|O sistema deve permitir ao leitor do blog a marcar como "gostei" uma publicação
+CAR05|RF13|O sistema deve permitir ao leitor do blog marcar como "gostei" uma publicação
  |RF14|O sistema deve permitir ao leitor do blog desfazer o "gostei" em uma publicação
- |RF15|O sistema deve permitir ao leitor do blog a marcar como "não gostei" uma publicação
+ |RF15|O sistema deve permitir ao leitor do blog marcar como "não gostei" uma publicação
  |RF16|O sistema deve permitir ao leitor do blog desfazer o "não gostei" em uma publicação
 CAR06|RF17|O sistema deve permitir ao leitor do blog criar um comentário em uma publicação
  |RF18|O sistema deve permitir ao leitor do blog excluir seu comentário em uma publicação
