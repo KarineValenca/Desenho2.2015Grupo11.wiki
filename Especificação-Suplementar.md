@@ -68,4 +68,20 @@ As páginas deverão ser carregadas em até 1 segundo, considerando uma conexão
 ###5.3 Requisito de Desempenho 03
 O sistema deve suportar 1000 usuários simultâneos, e deve ser possível aumentar esse número, caso necessário.
 
-##6. 
+##6. Suportabilidade
+Nessa seção, estão descritos todos os aspectos de compatibilidade do sistema e manutenibilidade do sistema.
+###6.1 Requisito de suportabilidade 01
+O sistema deve ser compatível com os seguintes browsers:
+
+Browsers|A partir da versão
+--------|------------------
+Google Chrome|26
+Mozilla Firefox|28
+Internet Explorer|9
+Safari|5.0
+Microsoft Edge|Primeira versão
+
+###6.2 Requisito de suportabilidade 02
+O sistema deverá ser implantado seguindo o style guide de desenvolvimento próprio da google, encontrado em https://google.github.io/styleguide/javaguide.html.
+
+Essa utilização tem como o principal objetivo a utilização padrões para facilitar uma eventual manutenção e evolução do código.
