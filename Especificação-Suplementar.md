@@ -38,3 +38,32 @@ O sistema deve permitir ao utilizador fazer uma publicação com menos de 5 cliq
 
 ###3.3 Requisito de Usabilidade 03 
 O sistema deverá ter ícones intuitivos que direcionem o uso do usuário nele. 
+
+##4. Confiabilidade
+Nessa seção, estão todos os requisitos que representam os aspectos de integridade, conformidade e inter-operabilidade do sistema[2].
+###4.1 Requisito de Confiabilidade 01
+O sistema deverá estar disponível 24 horas por dia e 7 dias por semana.
+
+###4.2 Requisito de Confiabilidade 02
+O tempo médio entre falhas deve ser superior a 48 horas.
+
+###4.3 Requisito de Confiabilidade 03
+O tempo médio para reparo deve ser inferior a 24 horas.
+
+###4.4 Requisito de Confiabilidade 04
+Os dados numéricos apresentados pelo sistema devem ter até 2 casas decimais de precisão.
+
+###4.5 Requisito de Confiabilidade 05
+O sistema deve prever ações inesperadas dos utilizadores.
+
+ 
+##5. Desempenho
+Todos os aspectos de capacidade de carga e disponibilidade do sistema do sistema estão descritos nessa seção[2].
+###5.1 Requisito de Desempenho 01
+O tempo de resposta das consultas não deve ultrapassar 5 segundos.
+
+###5.2 Requisito de Desempenho 02
+As páginas deverão ser carregadas em até 1 segundo, considerando uma conexão de 100 MB/s.
+
+###5.3 Requisito de Desempenho 03
+O sistema deve suportar 1000 usuários simultâneos, e deve ser possível aumentar esse número, caso necessário.
