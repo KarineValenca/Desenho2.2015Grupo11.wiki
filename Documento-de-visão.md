@@ -107,7 +107,7 @@ NEC03|CAR05|Permitir a avaliação das publicações
  |CAR06|Permitir a criação de comentários em publicações
  |CAR07|Permitir a denúncia de conteúdo
 NEC04|CAR08|Gerar relatórios referentes ao blog
-NEC05|CAR09|Permitir controlar comentários nas publicações
+NEC05|CAR09|Permitir controlar comentários das publicações
 NEC06|CAR10|Indicar tipo de conteúdo nas publicações
  |CAR11|Agrupar conteúdos do mesmo tipo
 NEC07|CAR12|Permitir o cadastro de utilizadores
@@ -143,7 +143,7 @@ CAR06|RF17|O sistema deve permitir ao leitor do blog criar um comentário em uma
 CAR07|RF19|O sistema deve permitir ao leitor do blog denunciar um blog por meio de um formulário
  |RF20|O sistema deve permitir ao leitor do blog denunciar uma publicação de um blog por meio de um formulário
 CAR08|RF21|O sistema deve gerar relatórios referente a quantidade de usuários que acessaram o blog
- |RF22|O sistema deve gerar um ranking das publicações mais acessadas
+ |RF22|O sistema deve gerar um ranking das publicações mais acessadas do blog
 CAR09|RF23|O sistema deve permitir ao ter uma visualização geral de todos os comentários
  |RF24|O sistema deve permitir o dono do blog excluir um comentário
 CAR10|RF25|O sistema deve permitir a um autor categorizar sua publicação
