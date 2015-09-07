@@ -67,3 +67,5 @@ As páginas deverão ser carregadas em até 1 segundo, considerando uma conexão
 
 ###5.3 Requisito de Desempenho 03
 O sistema deve suportar 1000 usuários simultâneos, e deve ser possível aumentar esse número, caso necessário.
+
+##6. 
