@@ -92,7 +92,7 @@ Revisor|Avalia o produto do projeto, e providência o feedback para o time.|Mile
 
 Tabela 3 - Resumo dos envolvidos.	
 
-### 3.2 Resumo dos usuários
+###<a name="usuarios"></a>3.2 Resumo dos usuários
 São apresentados, nessa seção, resumos dos usuários finais do sistema. A tabela 4 contém o nome, a descrição e as responsabilidades de cada usuário:
 			
 Nome|Descrição|Responsabilidades
