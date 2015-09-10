@@ -49,18 +49,18 @@ O caso de uso a ser desenvolvido nessa iteração é o Manter Perfil.
 ## 5. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
 
-*Cumprir todas as atividades do cronograma
+* Cumprir todas as atividades do cronograma
 
-*Aprovação dos artefatos por toda a equipe
+* Aprovação dos artefatos por toda a equipe
 
-*Validação dos requisitos
+* Validação dos requisitos
 
 ## 6. Planejamento da próxima iteração
 Para a próxima iteração, as atividades a serem realizadas são:
 
-*Refinar os documentos já desenvolvidos.
+* Refinar os documentos já desenvolvidos.
 
-*Implementar os casos de uso Criar Blog, Excluir Blog, Classificar Blog, Criar Publicação, Excluir Publicação, Alterar Publicação, Categorizar Publicação.
+* Implementar os casos de uso Criar Blog, Excluir Blog, Classificar Blog, Criar Publicação, Excluir Publicação, Alterar Publicação, Categorizar Publicação.
 
 ## 7. Referências
 [1] **Diretrizes: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/modguide/md_brule.htm>. Acesso em 07 setembro 2015.
