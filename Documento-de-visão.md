@@ -13,13 +13,13 @@
 07/09|1.1|João, Karine, Murilo|Refinamento das necessidades, características e requisitos funcionais.
 
 ##1. Introdução
-Esse documento tem por objetivo apresentar o problema, as necessidades, as características, e os requisitos funcionais do contexto do **ConTributeBlog**, além de trazer a descrição dos envolvidos, dos usuários e do ambiente do usuário. Apresenta uma visão geral dos requisitos acordados com os _stakeholders_.
+Esse documento tem por objetivo apresentar o problema, as necessidades, as características, e os requisitos funcionais do contexto do **ConTributeBlog**, além de trazer a descrição dos envolvidos, dos usuários e do ambiente do usuário. Apresenta uma visão geral dos requisitos acordados com os [_stakeholders_](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#stakeholder).
 
 ##2. Posicionamento
-Essa seção explicita o problema a ser resolvido com o projeto. Contém a descrição do problema, o diagrama de causa-efeito (_fishbone_) e a sentença de posição do produto.
+Essa seção explicita o problema a ser resolvido com o projeto. Contém a descrição do problema, o diagrama de causa-efeito [(_fishbone_)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#fishbone) e a sentença de posição do produto.
 
 ### 2.1 Descrição de problema
-Para uma descrição mais clara e formal do problema, foi utilizado o _framework_ de descrição de problemas descrito na tabela 1.
+Para uma descrição mais clara e formal do problema, foi utilizado o [_framework_](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#framework) de descrição de problemas descrito na tabela 1.
 
 <table>
   <tr>
@@ -68,11 +68,11 @@ Essa seção contém um resumo do objetivo do produto e sua importância para os
   </tr>
   <tr>
     <td>Ao contrário de</td>
-    <td>Blogger</td>
+    <td><a href="https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#blogger">Blogger</a></td>
   </tr>
   <tr>
     <td>Nosso produto</td>
-    <td>Fornece código open-source e permite colaboração entre os usuários e donos de blogs do sistema ConTributeBlog, no aspecto de publicação de conteúdos.</td>
+    <td>Fornece código <a href="https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#open-source">open-source</a> e permite colaboração entre os usuários e donos de <a href="https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#blog">blogs</a> do sistema ConTributeBlog, no aspecto de publicação de conteúdos.</td>
   </tr>
 </table>
 Tabela 2 - Sentença de posição do produto.
