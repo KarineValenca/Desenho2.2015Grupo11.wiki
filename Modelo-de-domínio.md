@@ -27,7 +27,8 @@ Esse domínio diz respeito aos comentários de uma publicação que são feitos 
 Esse domínio diz respeito às denúncias feitas pelo utilizador a um blog ou a uma publicação. Se relaciona com utilizador, uma denúncia é feita por um utilizador; com publicação, uma denúncia pertence a uma publicação; e com blog, uma denúncia pertence a um blog.
 	
 ##3. Diagrama de domínio
-	
+![](https://lh5.googleusercontent.com/jLC-pTN9QE5q-Gefv3biXtxbWoD5myQ7uhKRrqtecIANUXrYNSA3mHRxClSfpJbcyiN3TtXiNEVowyayC9vmto0IVJo9GKuaeEKAFjChxWG2KUKsch00bjwIuTaweUuGkL7gmhU1)
+Imagem 1. Diagrama de Domínio. Fonte: Autor
 
 ##4. Referências
 [1] **Detalhamento do Fluxo de Trabalho: Desenvolver um Modelo de Domínio**. Disponível em: <http://www.wthreex.com/rup/process/workflow/busmodel/wfs_dm.htm>. Acesso em 09 setembro 2015.
