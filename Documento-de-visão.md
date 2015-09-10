@@ -164,7 +164,7 @@ CAR15|RF37|O sistema deve permitir ao dono do blog exportar o padrão visual do 
 Tabela 7 - Requisitos funcionais.
 
 ###7. Outros Requisitos do Produto
-Todos os outros requisitos do produto estão descritos no Documento de Especificação Suplementar.
+Todos os outros requisitos do produto estão descritos no [Documento de Especificação Suplementar](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-Suplementar).
 
 ###8. Referências
 [1] Dhanasekar Dhandapani. **Applying the Fishbone diagram and Pareto principle to Domino**. Disponível em: <http://www.ibm.com/developerworks/lotus/library/fishbone/>. Acesso em: 23/05/15.
