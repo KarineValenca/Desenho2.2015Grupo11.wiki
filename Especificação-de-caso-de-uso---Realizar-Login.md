@@ -1,11 +1,13 @@
 #Especificação de caso de uso - Realizar Login
 ##_ConTributeBlog_
+
 ##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 08/09|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 02.
 
-1. Detalhamento do caso de uso 02 - Realizar Login
+##1. Detalhamento do caso de uso 02 - Realizar Login
+
 **Descrição:**
 
 Esse caso de uso tem por objetivo validar e identificar o utilizador do sistema para que eventuais permissões lhe sejam concedidas no blog.
@@ -19,6 +21,7 @@ Utilizador do blog.
 Para realizar esse caso de uso, é necessário que o utilizador do sistema esteja devidamente registrado.
 	
 **Fluxo Principal:**
+
 1. O utilizador do sistema escolhe indentificar-se.
 2. O sistema apresenta ao utilizador um formulário de preenchimento de dados de identificação.**[RN01]**
 3. O utilizador preenche as informações.
