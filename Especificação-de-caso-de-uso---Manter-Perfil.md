@@ -6,7 +6,7 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 07/09|0.1|João, Murilo, Karine|Iniciação do documento; Especificação do caso de uso 01.
 
-##1. Detalhamento de caso de uso 01 - Manter Perfil
+##1. Detalhamento do caso de uso 01 - Manter Perfil
 **Descrição:**
 
 Esse caso de uso permite ao usuário a registrar inicialmente suas informações para poder utilizar os recursos do blog.
