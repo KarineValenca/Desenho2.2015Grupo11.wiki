@@ -1,0 +1,54 @@
+#Regras de negócio
+
+##_ConTributeBlog_
+
+##Histórico de Versão
+Data|Versão|Envolvidos|Descrição
+----|------|----------|--------
+07/09|0.1|Criada estrutura inicial do documento, inseridos itens 1 e 2|Karine
+
+##1. Introdução
+Esse documento tem por objetivo	definir as regras de negócio cabíveis ao negócio.
+
+##2. Definições
+Nessa seção, estão descritas as regras de negócio. Caso necessário, as regras de negócio serão reunidas em grupos, para melhor entendimento[1].
+
+###2.1 Regra de negócio 01
+Essa regra de negócio define as informações necessárias para que usuário seja cadastrado no sistema e a validação dessas informações.
+
+A tabela a seguir apresenta os campos e as validações necessárias.
+
+Campo|Formato|Valores|Obrigatoriedade|Unicidade
+-----|-------|-------|---------------|---------
+ID|-|Automático e não editável|Sim|Sim
+Nome|-|-|Sim|Não
+Sobrenome|-|-|Sim|Não
+Data Nascimento|DD/MM/YYYY|-|Sim|Não
+Email|-|-|Sim|Sim
+Gênero|-|Masculino, Feminino|Sim|Não
+Senha|-|-|Sim|Não
+Apelido|-|-|Sim|Sim
+
+Tabela 1. Regra de negócio 01
+
+### 2.2 Regra de negócio 02
+Essa regra de negócio define que o usuário deve aceitar os termos de uso e publicação de conteúdo para que seja cadastrado no sistema.
+
+### 2.3 Regra de negócio 03
+Essa regra de negócio define quais dados o usuário pode alterar em seu perfil.
+
+Campo|Formato|Valores|Obrigatoriedade
+-----|-------|-------|---------------
+Nome|-|-|Sim
+Sobrenome|-|-|Sim
+Data Nascimento|DD/MM/YYYY|-|Sim
+Gênero|-|Masculino, Feminino|Sim
+Senha|-|-|Sim
+
+
+##3. Referências
+[1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
+
+
+
+
