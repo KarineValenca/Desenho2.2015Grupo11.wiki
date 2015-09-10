@@ -3,7 +3,7 @@
 Esse documento contém todos os termos e siglas de difícil entendimento utilizadas no projeto.
 
 
-###Blog
+###<a name="blog"></a>Blog
 Página da internet que contém conteúdo pertencente a um autor, ou grupo de autores, e que geralmente possuem imagens e links para outros sites
 [[1](http://dictionary.reference.com/browse/blog)]
 
