@@ -98,7 +98,7 @@ O convenção de nomeação deve seguir o padrão da comunidade Java[3], sendo q
 Nome de classe deve começar com letra maiúscula. Caso o nome da classe seja composto por mais de uma palavra, a primeira letra de cada palavra deve ser maiúscula. Não utilizar caracteres especiais ou números.
 Nome de pacote deve começar com letra maiúscula. Caso o nome do pacote seja composto por mais de uma palavra, a primeira letra de cada palavra deve ser maiúscula. Pode utilizar caracteres especiais, mas não utilizar no início do nome.
 
-Nome de atributos ou variáveis podem começar e qualquer letra e caracteres $ ou  _, mas não começar com números. Caso seja composto por mais de uma palavra, a primeira letra de cada palavra deve ser maiúscula.
+Nome de atributos ou variáveis podem começar e qualquer letra e caracteres $ ou  \_, mas não começar com números. Caso seja composto por mais de uma palavra, a primeira letra de cada palavra deve ser maiúscula.
 Atributos constantes devem ser escritos com letra maiúscula. Caso seja composto por mais de uma palavra, os nomes devem ser separados por underline (_).
 
 ##8. Interfaces
