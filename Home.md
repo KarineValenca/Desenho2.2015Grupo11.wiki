@@ -5,7 +5,7 @@
 ---------|-------------|----------
 João Henrique Pereira|xxxxxxx|https://github.com/Joao-Henrique
 Karine Santos Valença|13/0012050|https://github.com/KarineValenca
-Murilo Duarte Gonçalves|xxxx|https://github.com/muriloduarte
+Murilo Duarte Gonçalves|12/0130645|https://github.com/muriloduarte
 
 **Artefatos:**
 
