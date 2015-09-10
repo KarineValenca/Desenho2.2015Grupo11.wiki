@@ -23,15 +23,15 @@ Para realizar esse caso de uso, é necessário que o utilizador do sistema estej
 **Fluxo Principal:**
 
 1. O utilizador do sistema escolhe indentificar-se.
-2. O sistema apresenta ao utilizador um formulário de preenchimento de dados de identificação.**[RN01]**
+2. O sistema apresenta ao utilizador um formulário de preenchimento de dados de identificação.**[(RN04)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#24-regra-de-neg%C3%B3cio-04)**
 3. O utilizador preenche as informações.
-4. O sistema valida as informações. **[RN01] [FE01]**
+4. O sistema valida as informações. **[(RN04)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#24-regra-de-neg%C3%B3cio-04)(FE01)**
 5. O sistema apresenta mensagem de confirmação de identificação.
 6. O caso de uso é encerrado.
 				
 **Fluxos de Excessão:**
 
-**[FE01]:** No passo 4 do Fluxo Principal, alguma informação recolhida é inválida, é o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 2.
+**(FE01):** No passo 4 do Fluxo Principal, alguma informação recolhida é inválida, é o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 2.
 
 **Pós-condições:**
 
