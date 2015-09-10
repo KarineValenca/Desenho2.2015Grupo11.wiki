@@ -12,7 +12,7 @@
 07/09|1.0|João|Adicionado item 8.1, 8.2, 8.3, 8.4, 9.1, 9.2
 
 ##1. Introdução
-Este documento contém a Especificação Suplementar do projeto **ConTributeBlog** realizado na disciplina de Desenho de Software. Englobando os requisitos de sistema que não foram capturados nos casos de uso.
+Este documento contém a Especificação Suplementar do projeto **ConTributeBlog** realizado na disciplina de Desenho de Software. Englobando os [requisitos](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#requisito) de sistema que não foram capturados nos [casos de uso](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#caso-de-uso).
 
 ##2. Funcionalidade
 Nessa seção, estão descritos os requisitos de funcionalidade que não foram expressos nos casos de uso. 
