@@ -8,6 +8,7 @@ Karine Santos Valença|13/0012050|https://github.com/KarineValenca
 Murilo Duarte Gonçalves|xxxx|https://github.com/muriloduarte
 
 **Artefatos:**
+
 [Documento de Visão](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Documento-de-vis%C3%A3o)
 
 [Glossário](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio)
