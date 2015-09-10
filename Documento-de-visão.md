@@ -122,12 +122,12 @@ NEC09|Controlar blogs e utilizadores do sistema|Um sistema que permite a um admi
 
 Tabela 5 - Necessidades identificadas.
 
-###4. Visão Geral do Produto
+##4. Visão Geral do Produto
 Nessa seção, encontra-se uma visão de nível superior do produto [2]. Contém a perspectiva do produto.
-##4.1 Perspectiva do produto
+###4.1 Perspectiva do produto
 Este produto tem como objetivo ser uma solução open-source, para a publicação de conteúdos em formato de blog. Com essa ideia, pretendemos contar com apoio dos leitores do blog para contribuição de conteúdos.
 
-###5. Recursos do Produto
+##5. Recursos do Produto
 Todos os recursos do produto que propiciam benefícios aos usuários, estão descritos nessa seção. A tabela 6 contém as características do sistema identificadas a partir de cada necessidade dos usuários.
 
 <style type="text/css">
@@ -221,7 +221,7 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
 </table>
 Tabela 6 - Características do sistema
 
-###6. Requisitos Funcionais
+##6. Requisitos Funcionais
 Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 traz essas funcionalidades.
 
 <style type="text/css">
