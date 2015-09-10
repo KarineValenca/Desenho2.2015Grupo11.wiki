@@ -8,12 +8,12 @@ Página da internet que contém conteúdo pertencente a um autor, ou grupo de au
 [[1](http://dictionary.reference.com/browse/blog)]
 
 
-###Blogger
+###<a name="blogger"></a>Blogger
 Ferramenta gratuita do Google, de publicação de weblogs para compartilhamento de texto, fotos e vídeos.
 [[2](https://www.blogger.com/)]
 
 
-###Fishbone
+###<a name="fishbone"></a>Fishbone
 Tem como objetivo facilitar a identificação das causas dos problemas que devem ser resolvidos[[3](http://www.infoescola.com/administracao_/diagrama-de-causa-e-efeito/)]. Esse diagrama é apresentado no formato de uma espinha de peixe, por isso o nome _fishbone_. Na cabeça está apresentado o problema e nas espinhas estão apresentadas as causas desse problema.
 
 
@@ -21,22 +21,21 @@ Tem como objetivo facilitar a identificação das causas dos problemas que devem
 [[4](http://www.leankaizen.co.uk/images/fishbone.gif)]
 
 
-###Framework
+###<a name="framework"></a>Framework
 No contexto utilizado (framework de descrição de problema), o significado de framework se refere a uma estrutura de trabalho para descrever problemas. É chamado de framework, pois é um padrão muito utilizado na descrição dos problemas.
 
 
-###Open-Source
+###<a name="open"></a>Open-Source
 Aplicação que garante: distribuição livre; inclusão de seu código fonte e distribuição de sua forma compilada; permitir trabalhos derivados; manter a integridade do autor do código fonte; a não discriminazação contra pessoas ou grupos; a não discriminação contra áreas de atuação; a distribuição da licença; que sua licença não específica a um produto; que sua licença não restrinja outros programas; que sua licença seja neutra em relação a tecnologia.
 [[5](http://softwarelivre.org/open-source-codigo-aberto)]
 
 
-###Processo Unificado
+###<a name="PU"></a>Processo Unificado
 Processo iterativo e adaptativo de desenvolvimento que visa a construção de sistemas orientados a objetos. É constituído atividades e fases.
 [[6](http://www.devmedia.com.br/introducao-ao-processo-unificado/3931)]
 
 
-
-###Stakeholder
+###<a name="stakeholder"></a>Stakeholder
 É uma pessoa ou grupo que possui interesse, participação, investimento ou ações em uma determinada empresa ou negócio.
 [[7](http://www.portal-administracao.com/2014/07/stakeholders-significado-classificacao.html)]
 
