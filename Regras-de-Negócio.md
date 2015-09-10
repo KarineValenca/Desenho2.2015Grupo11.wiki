@@ -5,8 +5,8 @@
 ##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|--------
-07/09|0.1|Criada estrutura inicial do documento, inseridos itens 1 e 2|Karine
-
+07/09|0.1|João, Karine, Murilo|Criada estrutura inicial do documento, inseridos itens 1 e 2
+10/09|0.2|Karine, Murilo|Inserida regra de negócio 4
 ##1. Introdução
 Esse documento tem por objetivo	definir as regras de negócio cabíveis ao negócio.
 
@@ -45,6 +45,20 @@ Data Nascimento|DD/MM/YYYY|-|Sim
 Gênero|-|Masculino, Feminino|Sim
 Senha|-|-|Sim
 
+Tabela 2. Regra de negócio 03
+
+### 2.4 Regra de negócio 04
+
+Preenchimento do formulário de identificação e validação de informações.
+
+A tabela a seguir apresenta os campos a serem preenchidos e as validações necessárias.
+
+Campo|Formato|Valores|Obrigatoriedade
+-----|-------|-------|---------------
+Email|-|-|Sim
+Senha|-|-|Sim
+
+Tabela 3. Regra de negócio 04
 
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
