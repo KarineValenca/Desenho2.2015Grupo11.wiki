@@ -5,8 +5,6 @@
 
 João Henrique Pereira
 
-Leonardo Cambria
-
 Karine Santos Valença
 
 Murilo Duarte Gonçalves
