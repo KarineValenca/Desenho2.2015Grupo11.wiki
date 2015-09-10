@@ -81,7 +81,7 @@ Tabela 2 - Sentença de posição do produto.
 Essa seção contém uma descrição do perfil dos envolvidos e usuários do projeto, além de descrever as principais necessidades dos mesmos.
 
 ###3.1 Resumo dos Envolvidos
-Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais [2]. A tabela 3 trás o resumo dos envolvidos com base nos papéis do Processo Unificado Ágil[4].
+Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvimento do projeto, mas não são usuários finais [2]. A tabela 3 trás o resumo dos envolvidos com base nos papéis do [Processo Unificado Ágil](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#processo-unificado-%C3%81gil)[4].
 
 Nome|Descrição|Responsabilidades
 ----|---------|-----------------
