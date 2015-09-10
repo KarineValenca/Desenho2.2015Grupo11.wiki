@@ -30,7 +30,7 @@ Descrição: Esse caso de uso permite ao dono do blog criar o blog para poder co
 Descrição: Esse caso de uso permite ao dono do blog excluir o seu blog.
 
 ###3.5 Classificar blog (UC05)
-	Descrição: Esse caso de uso permite ao dono do blog classificar o tipo de conteúdo do seu blog.
+Descrição: Esse caso de uso permite ao dono do blog classificar o tipo de conteúdo do seu blog.
 
 ###3.6 Criar publicação (UC06)
 Descrição: Esse caso de uso permite ao utilizador criar uma publicação em algum blog. Essa publicação pode ser colaborativa, isso significa, um utilizador sugeriu uma publicação ao blog, e pode ser aceita ou não pelo dono do blog.
@@ -42,13 +42,13 @@ Descrição: Esse caso de uso permite ao utilizador excluir publicação de um b
 Descrição: Esse caso de uso permite ao utilizador alterar publicação de um blog. Caso seja uma publicação colaborativa, ela só poderá ser alterada se essa ainda não tiver sido aceita. 
 
 ###3.9 Categorizar publicação (UC09)
-	Descrição: Esse caso de uso permite ao utilizador categorizar sua publicação.
+Descrição: Esse caso de uso permite ao utilizador categorizar sua publicação.
 
 ###3.10 Analisar publicação (UC10)
-	Descrição: Esse caso de uso permite ao dono do blog analisar publicação realizada pelo utilizador.
+Descrição: Esse caso de uso permite ao dono do blog analisar publicação realizada pelo utilizador.
 
 ###3.11 Avaliar publicação (UC11)
-	Descrição: Esse caso de uso permite ao utilizador do blog avaliar publicação realizada no blog.
+Descrição: Esse caso de uso permite ao utilizador do blog avaliar publicação realizada no blog.
 
 ###3.12 Realizar Denuncia (UC12)
 Descrição: Esse caso de uso permite ao utilizador do blog realizar denuncia sobre publicação e blog.
@@ -57,35 +57,35 @@ Descrição: Esse caso de uso permite ao utilizador do blog realizar denuncia so
 Descrição: Esse caso de uso  permite ao dono do blog convidar o utilizador do sistema para ser um redator do seu blog.
 
 ###3.14 Visualizar relatório(UC14)
-	Descrição: Esse caso de uso permite ao dono do blog e ao administrador do sistema visualizarem relatórios específicos. 
+Descrição: Esse caso de uso permite ao dono do blog e ao administrador do sistema visualizarem relatórios específicos. 
 
 ###3.15 Aceitar convite de redator (UC15)
-	Descrição: Esse caso de uso permite que o utilizador do sistema aceite um convite para se tornar um redator do blog.
+Descrição: Esse caso de uso permite que o utilizador do sistema aceite um convite para se tornar um redator do blog.
 
 ###3.16 Altera padrão visual do blog(UC16)
 Descrição: Esse caso de uso permite que o dono do blog altere as configurações do padrão de design. 
 
 ###3.17 Criar Comentários (UC17)
-	Descrição: Esse caso de uso permite ao utilizador, dono do blog e redator, criar comentários em publicações.
+Descrição: Esse caso de uso permite ao utilizador, dono do blog e redator, criar comentários em publicações.
 
 ###3.18 Visualizar Denúncia (UC18)
 Descrição: Esse caso de uso permite ao administrador do sistema visualizar denúncia feita em algum blog.
 
 ###3.19 Excluir Comentários (UC19)
-	Descrição: Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, excluir comentários das publicações.
+Descrição: Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, excluir comentários das publicações.
 
 ###3.20 Excluir Denúncia (UC20)
-	Descrição: Esse caso de uso permite ao administrador do sistema excluir denúncia feita à um blog.
+Descrição: Esse caso de uso permite ao administrador do sistema excluir denúncia feita à um blog.
 
 ###3.21 Visualizar Comentários (UC21)
-	Descrição: Esse caso de uso permite ao utilizador do blog e ao Dono do blog visualizarem comentários das publicações.
+Descrição: Esse caso de uso permite ao utilizador do blog e ao Dono do blog visualizarem comentários das publicações.
 
 ###3.22 Visualizar Publicação (UC22)
-		Descrição: Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, visualizarem as publicações.
+Descrição: Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, visualizarem as publicações.
 
 ###3.23 Descrição dos atores
-		A descrição dos atores se encontra no Documento de Visão na seção de resumo dos usuários.
+A descrição dos atores se encontra no Documento de Visão na seção de resumo dos usuários.
 
-Referências
+##4. Referências
 [1] http://www.dsc.ufcg.edu.br/~sampaio/cursos/2007.1/Graduacao/SI-II/Uml/diagramas/usecases/usecases.htm
 	
