@@ -121,12 +121,11 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <td class="tg-031e">Permitir a criação de uma publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">NEC02</td>
+    <td class="tg-031e" rowspan="2">NEC02</td>
     <td class="tg-031e">CAR03<br></td>
     <td class="tg-031e">Submeter uma publicação de conteúdo em um blog<br></td>
   </tr>
   <tr>
-    <td class="tg-031e"></td>
     <td class="tg-031e">CAR04</td>
     <td class="tg-031e">Analisar proposta de publicação de conteúdo</td>
   </tr>
