@@ -21,11 +21,24 @@ Essa seção explicita o problema a ser resolvido com o projeto. Contém a descr
 ### 2.1 Descrição de problema
 Para uma descrição mais clara e formal do problema, foi utilizado o _framework_ de descrição de problemas descrito na tabela 1.
 
-**O problema:**|Dificuldade do compartilhamento de conteúdos de modo colaborativo e livre.
-:---------------|:-------------------------------------------------------------------------
-**Afeta:**|Usuários da Internet.
-**Cujo impacto é:**|Informações centralizadas, dificuldade no acesso e na geração de conteúdos específicos.
-**Uma solução bem sucedida seria:**|Um sistema que permite a qualquer pessoa publicar conteúdos.
+<table>
+  <tr>
+    <td>O problema:</td>
+    <td>Dificuldade do compartilhamento de conteúdos de modo colaborativo e livre.</td>
+  </tr>
+  <tr>
+    <td>Afeta:</td>
+    <td>Usuários da Internet.</td>
+  </tr>
+  <tr>
+    <td>Cujo impacto é:</td>
+    <td>Informações centralizadas, dificuldade no acesso e na geração de conteúdos específicos.</td>
+  </tr>
+  <tr>
+    <td>Uma solução bem sucedida seria:</td>
+    <td>Um sistema que permite a qualquer pessoa publicar conteúdos.</td>
+  </tr>
+</table>
 Tabela 1 - Framework de descrição de problemas
 
 ### 2.2 Diagrama de causa-efeito
