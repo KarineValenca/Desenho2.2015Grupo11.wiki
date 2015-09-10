@@ -30,9 +30,9 @@ Aplicação que garante: distribuição livre; inclusão de seu código fonte e 
 [[5](http://softwarelivre.org/open-source-codigo-aberto)]
 
 
-###<a name="PU"></a>Processo Unificado
-Processo iterativo e adaptativo de desenvolvimento que visa a construção de sistemas orientados a objetos. É constituído atividades e fases.
-[[6](http://www.devmedia.com.br/introducao-ao-processo-unificado/3931)]
+###<a name="PU"></a>Processo Unificado Ágil
+Processo iterativo e adaptativo de desenvolvimento que visa a construção de sistemas orientados a objetos. Constituído de 4 fases: Iniciação, Elaboração, Construção e Transição, e dentro de cada atividade a equipe itera a fim de alcançar agilidade e incremento de software.
+[[6](http://www.devmedia.com.br/modelos-de-processos-ageis-conceitos-e-principios/30059)]
 
 
 ###<a name="stakeholder"></a>Stakeholder
