@@ -73,9 +73,11 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 **Descrição:** Esse caso de uso  permite ao dono do blog convidar o utilizador do sistema para ser um redator do seu blog.
 
 **3.14 Visualizar relatório (UC14)**
+
 **Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema visualizarem relatórios específicos. 
 
 **3.15 Aceitar convite de redator (UC15)**
+
 **Descrição:** Esse caso de uso permite que o utilizador do sistema aceite um convite para se tornar um redator do blog.
 
 **3.16 Altera padrão visual do blog(UC16)**
