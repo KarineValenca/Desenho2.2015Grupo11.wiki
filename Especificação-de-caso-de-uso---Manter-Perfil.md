@@ -1,7 +1,7 @@
 #Especificação de caso de uso - Manter Perfil
 ##_ConTributeBlog_
 
-##Histórico de Versões
+##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 07/09|0.1|João, Murilo, Karine|Iniciação do documento; Especificação do caso de uso 01.
