@@ -112,5 +112,5 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 A descrição dos atores se encontra no Documento de Visão na seção de [3.2 Resumo dos usuários](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Documento-de-vis%C3%A3o#32-resumo-dos-usu%C3%A1rios).
 
 ##5. Referências
-[1]**Diagrama de Casos de Uso**. Disponível em:<http://www.dsc.ufcg.edu.br/~sampaio/cursos/2007.1/Graduacao/SI-II/Uml/diagramas/usecases/usecases.htm>. Acesso em: 06 setembro 2015.
+[1]**Diagrama de Casos de Uso**. Disponível em: <http://www.dsc.ufcg.edu.br/~sampaio/cursos/2007.1/Graduacao/SI-II/Uml/diagramas/usecases/usecases.htm>. Acesso em: 06 setembro 2015.
 	
