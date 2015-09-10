@@ -1,9 +1,19 @@
-# Desenho 2.2015 - Grupo 11
+### Desenho 2.2015 - Grupo 11
+###_ConTributeBlog_
 
-###[Glossário](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio)
-  
-  
+**Alunos:**
+
+João Henrique Pereira
+
+Leonardo Cambria
+
+Karine Santos Valença
+
+Murilo Duarte Gonçalves
+
 **Artefatos:**
+
+[Glossário](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio)
 
 [Documento de Visão](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Documento-de-vis%C3%A3o)
 
