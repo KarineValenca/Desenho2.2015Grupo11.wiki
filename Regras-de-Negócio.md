@@ -13,7 +13,7 @@ Esse documento tem por objetivo	definir as regras de negócio cabíveis ao negó
 ##2. Definições
 Nessa seção, estão descritas as regras de negócio. Caso necessário, as regras de negócio serão reunidas em grupos, para melhor entendimento[1].
 
-###2.1 Regra de negócio 01
+###<a name="rn01"></a>2.1 Regra de negócio 01
 Essa regra de negócio define as informações necessárias para que usuário seja cadastrado no sistema e a validação dessas informações.
 
 A tabela a seguir apresenta os campos e as validações necessárias.
@@ -31,10 +31,10 @@ Apelido|-|-|Sim|Sim
 
 Tabela 1. Regra de negócio 01
 
-### 2.2 Regra de negócio 02
+###<a name="rn02"></a>2.2 Regra de negócio 02
 Essa regra de negócio define que o usuário deve aceitar os termos de uso e publicação de conteúdo para que seja cadastrado no sistema.
 
-### 2.3 Regra de negócio 03
+###<a name="rn03"></a> 2.3 Regra de negócio 03
 Essa regra de negócio define quais dados o usuário pode alterar em seu perfil.
 
 Campo|Formato|Valores|Obrigatoriedade
@@ -47,7 +47,7 @@ Senha|-|-|Sim
 
 Tabela 2. Regra de negócio 03
 
-### 2.4 Regra de negócio 04
+###<a name="rn04"></a>2.4 Regra de negócio 04
 
 Preenchimento do formulário de identificação e validação de informações.
 
