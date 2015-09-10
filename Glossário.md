@@ -35,9 +35,12 @@ Processo iterativo e adaptativo de desenvolvimento que visa a construção de si
 [[6](http://www.devmedia.com.br/modelos-de-processos-ageis-conceitos-e-principios/30059)]
 
 
+###<a name="requisito"></a>Requisito
+Um requisito apresenta alguma função que o produto deve oferecer.[[7](http://www.profissionaisti.com.br/2011/06/levantamento-de-requisitos-voce-sabe-o-que-e/)]
+
 ###<a name="stakeholder"></a>Stakeholder
 É uma pessoa ou grupo que possui interesse, participação, investimento ou ações em uma determinada empresa ou negócio.
-[[7](http://www.portal-administracao.com/2014/07/stakeholders-significado-classificacao.html)]
+[[8](http://www.portal-administracao.com/2014/07/stakeholders-significado-classificacao.html)]
 
 
 
