@@ -49,15 +49,32 @@ Figura 1 - Diagrama causa e efeito. Fonte: Autor.
 
 ### 2.3 Sentença de posição do produto
 Essa seção contém um resumo do objetivo do produto e sua importância para os usuários. A tabela 2 apresenta a sentença de posição do produto.
-
-
-Para|Usuários da Internet
-:---|:------------------
-Que|Desejam compartilhar informações e conteúdos
-O (nome do produto)|_ConTributeBlog_
-Que|Acesso a todas funcionalidades gratuitamente
-Ao contrário de|_Blogger_
-Nosso produto|Fornece código open-source e permite colaboração entre os usuários e donos de blogs do sistema _ConTributeBlog_, no aspecto de publicação de conteúdos.
+<table>
+  <tr>
+    <td>Para</td>
+    <td>Usuários da Internet</td>
+  </tr>
+  <tr>
+    <td>Que</td>
+    <td>Desejam compartilhar informações e conteúdos</td>
+  </tr>
+  <tr>
+    <td>O (nome do produto)</td>
+    <td>ConTributeBlog</td>
+  </tr>
+  <tr>
+    <td>Que</td>
+    <td>Acesso a todas funcionalidades gratuitamente</td>
+  </tr>
+  <tr>
+    <td>Ao contrário de</td>
+    <td>Blogger</td>
+  </tr>
+  <tr>
+    <td>Nosso produto</td>
+    <td>Fornece código open-source e permite colaboração entre os usuários e donos de blogs do sistema ConTributeBlog, no aspecto de publicação de conteúdos.</td>
+  </tr>
+</table>
 Tabela 2 - Sentença de posição do produto.
 
 ##3. Descrição dos Envolvidos e dos Usuários
