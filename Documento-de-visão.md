@@ -100,26 +100,96 @@ Este produto tem como objetivo ser uma solução open-source, para a publicaçã
 ###5. Recursos do Produto
 Todos os recursos do produto que propiciam benefícios aos usuários, estão descritos nessa seção. A tabela 6 contém as características do sistema identificadas a partir de cada necessidade dos usuários.
 
-Indicador Necessidades|Indicador Características|Descrição
-----------------------|-------------------------|---------
-NEC01|CAR01|Permitir a criação de um blog
- |CAR02|Permitir a criação de uma publicação
-NEC02|CAR03|Submeter uma publicação de conteúdo em um blog
- |CAR04|Analisar proposta de publicação de conteúdo
-NEC03|CAR05|Permitir a avaliação das publicações
- |CAR06|Permitir a criação de comentários em publicações
- |CAR07|Permitir a denúncia de conteúdo
-NEC04|CAR08|Gerar relatórios referentes ao blog
-NEC05|CAR09|Permitir controlar comentários das publicações
-NEC06|CAR10|Indicar tipo de conteúdo nas publicações
- |CAR11|Agrupar conteúdos do mesmo tipo
-NEC07|CAR12|Permitir o cadastro de utilizadores
- |CAR13|Identificar os perfis dos utilizadores
- |CAR14|Convidar redatores
-NEC08|CAR15|Permitir a alteração do padrão de design do blog
-NEC09|CAR16|Permitir a avaliação da denúncias do blog
- |CAR17|Obter relatórios de utilizadores e blogs
-
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;}
+</style>
+<table class="tg">
+  <tr>
+    <th class="tg-031e">Indicador Necessidades</th>
+    <th class="tg-031e">Indicador Características</th>
+    <th class="tg-031e">Descrição</th>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="2">NEC01</td>
+    <td class="tg-031e">CAR01</td>
+    <td class="tg-031e">Permitir a criação de um blog</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR02</td>
+    <td class="tg-031e">Permitir a criação de uma publicação</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">NEC02</td>
+    <td class="tg-031e">CAR03<br></td>
+    <td class="tg-031e">Submeter uma publicação de conteúdo em um blog<br></td>
+  </tr>
+  <tr>
+    <td class="tg-031e"></td>
+    <td class="tg-031e">CAR04</td>
+    <td class="tg-031e">Analisar proposta de publicação de conteúdo</td>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="3">NEC03</td>
+    <td class="tg-031e">CAR05</td>
+    <td class="tg-031e">Permitir a avaliação das publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR06</td>
+    <td class="tg-031e">Permitir a criação de comentários em publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR07</td>
+    <td class="tg-031e">Permitir a denúncia de conteúdo</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">NEC04</td>
+    <td class="tg-031e">CAR08</td>
+    <td class="tg-031e">Gerar relatórios referentes ao blog</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">NEC05</td>
+    <td class="tg-031e">CAR09</td>
+    <td class="tg-031e">Permitir controlar comentários das publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="2">NEC06</td>
+    <td class="tg-031e">CAR10</td>
+    <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR11</td>
+    <td class="tg-031e">Agrupar conteúdos do mesmo tipo</td>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="3">NEC07</td>
+    <td class="tg-031e">CAR12</td>
+    <td class="tg-031e">Permitir o cadastro de utilizadores</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR13</td>
+    <td class="tg-031e">Identificar os perfis dos utilizadores</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR14</td>
+    <td class="tg-031e">Convidar redatores</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">NEC08</td>
+    <td class="tg-031e">CAR15</td>
+    <td class="tg-031e">Permitir a alteração do padrão de design do blog</td>
+  </tr>
+  <tr>
+    <td class="tg-031e" rowspan="2">NEC09</td>
+    <td class="tg-031e">CAR16</td>
+    <td class="tg-031e">Permitir avaliação das denuncias do blog</td>
+  </tr>
+  <tr>
+    <td class="tg-031e">CAR17</td>
+    <td class="tg-031e">Obter relatórios de utilizadores e blogs</td>
+  </tr>
+</table>
 Tabela 6 - Características do sistema
 
 ###6. Requisitos Funcionais
