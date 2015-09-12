@@ -32,7 +32,8 @@ Apelido|-|-|Sim|Sim
 Tabela 1. Regra de negócio 01
 
 ###<a name="rn02"></a>2.2 Regra de negócio 02
-Essa regra de negócio define que o usuário deve aceitar os termos de uso e publicação de conteúdo para que seja cadastrado no sistema.
+Essa regra de negócio é uma Declaração de Direitos, Responsabilidades e Termos de Uso do Contribute Blog, ele está descrita no [Documento de Declaração de Direitos, Responsabilidades e Termos de Uso]
+(https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Declara%C3%A7%C3%A3o-de-Direitos,-Responsabilidades-e-Termos-de-Uso).
 
 ###<a name="rn03"></a> 2.3 Regra de negócio 03
 Essa regra de negócio define quais dados o usuário pode alterar em seu perfil.
