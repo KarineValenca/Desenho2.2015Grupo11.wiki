@@ -13,7 +13,7 @@ Esse documento trás um modelo das funções pretendidas no sistema, uma descri�
 
 ##2. Diagrama de caso de uso
 O diagrama de caso de uso descreve as funcionalidade do sistema do ponto de vista do usuário[1]. Com base nos casos de uso identificados, foi realizado o seguinte diagrama de caso de uso:
-![](https://lh5.googleusercontent.com/BL6qeNw6NwvxYR_vhQPHHHA23IT-m-oXYZN-JcP7tuCjc4ZFnUbae0VthZJ3WmL7bNveeSLw6SOdWxFpbsRRQUT-97-AwJT1nyarFcDenhbWx4TNXTNUN7vANMWvzGOppobMKxQ)
+![](https://lh6.googleusercontent.com/HsDKMsjlWO9Mauf0gJYRu36I2MpLzIPdJYGYldrg-NdX_thWQaLsAU1Jl9duozGeym6Tpa-duDWlwh7GbPxd_lPQvMsMbUbH4Dje9zqxX2Uq0BLYmo2W86ILgLZlsjfhu5vUL9q7)
 Figura 1 - Diagrama de caso de uso. Fonte: Autor.
 
 ##3. Descrição dos casos de uso
