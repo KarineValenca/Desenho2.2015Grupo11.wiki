@@ -15,16 +15,17 @@
     2. Quando o usuário entra em contato com a Contribute Blog, mantemos um registro da comunicação para ajudar a resolver qualquer problema que ele possa estar enfrentando. Podemos usar o endereço de e-mail do usuário para informar a ele sobre nossos serviços, por exemplo, as próximas mudanças ou melhorias.
 
  2. Acesso e atualização de suas informações pessoais
-  1. Sempre que o usuário usa nossos serviços, nosso objetivo é oferecer-lhe acesso a suas informações pessoais. Se essas informações estiverem erradas, nos empenhamos em prover maneiras rápidas de atualizá-las ou excluí-las – exceto quando temos de mantê-las para fins comerciais legítimos ou jurídicos. Ao atualizar suas informações pessoais, podemos solicitar o usuário que confirme sua identidade antes de atendermos a solicitação.
+   1. Sempre que o usuário usa nossos serviços, nosso objetivo é oferecer-lhe acesso a suas informações pessoais. Se essas informações estiverem erradas, nos empenhamos em prover maneiras rápidas de atualizá-las ou excluí-las – exceto quando temos de mantê-las para fins comerciais legítimos ou jurídicos. Ao atualizar suas informações pessoais, podemos solicitar o usuário que confirme sua identidade antes de atendermos a solicitação.
 
  3. Informações que compartilhamos
-  1. Não compartilhamos informações pessoais com empresas, organizações e indivíduos externos à Contribute Blog, salvo em uma das seguintes circunstâncias:
-    1. Com sua autorização;
-    2. Para processamento externo;
-    3. Por motivos legais;
-    4. Compartilharemos informações pessoais com empresas, organizações ou indivíduos externos à Contribute Blog se acreditarmos, de boa-fé, que o acesso, uso, conservação ou divulgação das informações seja razoavelmente necessário para:
-cumprir qualquer legislação, regulamentação, processo legal ou solicitação governamental aplicável.
-cumprir Termos de Serviço aplicáveis, inclusive investigação de possíveis violações.
-detectar, impedir ou abordar de alguma outra forma fraude, questões técnicas ou de segurança.
-proteger contra dano aos direitos, a propriedade ou a segurança da Contribute, nossos usuários ou o público, conforme solicitado ou permitido por lei.
+   1. Não compartilhamos informações pessoais com empresas, organizações e indivíduos externos à Contribute Blog, salvo em uma das seguintes circunstâncias:
+      1. Com sua autorização;
+      2. Para processamento externo;
+      3. Por motivos legais;
+
+   2. Compartilharemos informações pessoais com empresas, organizações ou indivíduos externos à Contribute Blog se acreditarmos, de boa-fé, que o acesso, uso, conservação ou divulgação das informações seja razoavelmente necessário para:
+      1. cumprir qualquer legislação, regulamentação, processo legal ou solicitação governamental aplicável.
+      2. cumprir Termos de Serviço aplicáveis, inclusive investigação de possíveis violações.
+      3. detectar, impedir ou abordar de alguma outra forma fraude, questões técnicas ou de segurança.
+      4. proteger contra dano aos direitos, a propriedade ou a segurança da Contribute, nossos usuários ou o público, conforme solicitado ou permitido por lei.
 
