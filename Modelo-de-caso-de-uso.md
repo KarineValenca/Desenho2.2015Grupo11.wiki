@@ -79,15 +79,15 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **Descrição:** Esse caso de uso permite que o dono do blog altere as configurações do padrão de design. 
 
-**3.16 Criar Comentários (UC16)**
+**3.16 Criar Comentário (UC16)**
 
 **Descrição:** Esse caso de uso permite ao utilizador criar comentários em publicações.
 
-**3.17 Visualizar Comentários (UC17)**
+**3.17 Visualizar Comentário (UC17)**
 
 **Descrição:** Esse caso de uso permite ao utilizador visualizar comentários das publicações.
 
-**3.18 Excluir Comentários (UC18)**
+**3.18 Excluir Comentário (UC18)**
 
 **Descrição:** Esse caso de uso permite ao utilizador excluir comentários das publicações.
 
