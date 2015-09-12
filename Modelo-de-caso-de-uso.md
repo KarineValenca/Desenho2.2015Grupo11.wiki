@@ -47,53 +47,54 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **Descrição:** Esse caso de uso permite ao utilizador alterar publicação de um blog. Caso seja uma publicação colaborativa, ela só poderá ser alterada se essa ainda não tiver sido aceita. 
 
-**3.8 Analisar publicação (UC08)**
+**3.8 Visualizar Publicação (UC8)**
+
+**Descrição:** Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, visualizarem as publicações.
+
+**3.9 Analisar publicação (UC09)**
 
 **Descrição:** Esse caso de uso permite ao dono do blog analisar uma proposta de publicação colaborativa.
 
-**3.9 Avaliar publicação (UC09)**
+**3.10 Avaliar publicação (UC10)**
 
 **Descrição:** Esse caso de uso permite ao utilizador do blog avaliar uma publicação realizada no blog.
 
-**3.10 Realizar Denúncia (UC10)**
+**3.11 Realizar Denúncia (UC11)**
 
 **Descrição:** Esse caso de uso permite ao utilizador do blog realizar denúncia sobre publicação e blog.
 
-**3.11 Analisar Denúncia (UC11)**
+**3.12 Analisar Denúncia (UC12)**
 
 **Descrição:** Esse caso de uso permite ao administrador do sistema analisar uma denúncia feita em algum blog, podendo confirmá-la ou excluí-la.
 
-**3.12 Convidar redator (UC12)**
+**3.13 Convidar redator (UC13)**
 
 **Descrição:** Esse caso de uso  permite ao dono do blog convidar o utilizador do sistema para ser um redator do seu blog.
 
-**3.13 Aceitar convite de redator (UC13)**
+**3.14 Aceitar convite de redator (UC14)**
 
 **Descrição:** Esse caso de uso permite que o utilizador do sistema aceite um convite para se tornar um redator do blog.
 
-**3.14 Visualizar relatório (UC14)**
+**3.15 Visualizar relatório (UC15)**
 
 **Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema visualizarem relatórios específicos. 
 
-**3.15 Altera padrão visual do blog(UC15)**
+**3.16 Altera padrão visual do blog(UC16)**
 
 **Descrição:** Esse caso de uso permite que o dono do blog altere as configurações do padrão de design. 
 
-**3.16 Criar Comentário (UC16)**
+**3.17 Criar Comentário (UC17)**
 
 **Descrição:** Esse caso de uso permite ao utilizador criar comentários em publicações.
 
-**3.17 Visualizar Comentário (UC17)**
+**3.18 Visualizar Comentário (UC18)**
 
 **Descrição:** Esse caso de uso permite ao utilizador visualizar comentários das publicações.
 
-**3.18 Excluir Comentário (UC18)**
+**3.19 Excluir Comentário (UC19)**
 
 **Descrição:** Esse caso de uso permite ao utilizador excluir comentários das publicações.
 
-**3.19 Visualizar Publicação (UC19)**
-
-**Descrição:** Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, visualizarem as publicações.
 
 ##4. Descrição dos atores
 A descrição dos atores se encontra no Documento de Visão na seção de [3.2 Resumo dos usuários](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Documento-de-vis%C3%A3o#32-resumo-dos-usu%C3%A1rios).
