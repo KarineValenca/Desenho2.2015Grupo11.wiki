@@ -49,7 +49,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.8 Visualizar Publicação (UC8)**
 
-**Descrição:** Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, visualizarem as publicações.
+**Descrição:** Esse caso de uso permite ao utilizador visualizar as publicações.
 
 **3.9 Analisar publicação (UC09)**
 
