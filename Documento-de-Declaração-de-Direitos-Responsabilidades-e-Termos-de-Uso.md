@@ -18,7 +18,7 @@
    1. Sempre que o usuário usa nossos serviços, nosso objetivo é oferecer-lhe acesso a suas informações pessoais. Se essas informações estiverem erradas, nos empenhamos em prover maneiras rápidas de atualizá-las ou excluí-las – exceto quando temos de mantê-las para fins comerciais legítimos ou jurídicos. Ao atualizar suas informações pessoais, podemos solicitar o usuário que confirme sua identidade antes de atendermos a solicitação.
 
  3. Informações que compartilhamos
-   1. Não compartilhamos informações pessoais com empresas, organizações e indivíduos externos à Contribute Blog, salvo em uma das seguintes circunstâncias:
+  1. Não compartilhamos informações pessoais com empresas, organizações e indivíduos externos à Contribute Blog, salvo em uma das seguintes circunstâncias:
       1. Com sua autorização;
       2. Para processamento externo;
       3. Por motivos legais;
@@ -28,4 +28,26 @@
       2. cumprir Termos de Serviço aplicáveis, inclusive investigação de possíveis violações.
       3. detectar, impedir ou abordar de alguma outra forma fraude, questões técnicas ou de segurança.
       4. proteger contra dano aos direitos, a propriedade ou a segurança da Contribute, nossos usuários ou o público, conforme solicitado ou permitido por lei.
+
+1. Segurança das informações
+ 1. Trabalhamos com afinco para proteger a Contribute Blog e nossos usuários de acesso não autorizado ou alteração, divulgação ou destruição não autorizada das informações que detemos. Especificamente:
+    1. Criptografamos muitos de nossos serviços usando SSL.
+    2. Restringimos o acesso a informações pessoais por parte de empregados, contratados e representantes da Contribute que necessitam saber essas informações para processá-las para nós, e que estão sujeitos a rigorosas obrigações contratuais de confidencialidade, podendo ser processados ou dispensados se deixarem de cumprir tais obrigações.
+
+1. Compartilhando suas informações e conteúdos
+  1. Você é proprietário de todas as informações e conteúdos que publica no Contribute Blog. Além disso:
+     1. Para conteúdos protegidos por leis de direitos de propriedade intelectual, como fotos e vídeos, você nos concede uma licença global não exclusiva, transferível, sublicenciável, livre de royalties para usar qualquer conteúdo IP publicado por você ou associado ao Contribute Blog. 
+     2. Quando você exclui um conteúdo, ele é removido de maneira similar ao esvaziamento da lixeira do computador. No entanto, entenda que o conteúdo removido pode permanecer em cópias de backup por um período razoável (mas não estará disponível para outros).
+     3. Quando você publica conteúdos ou informações usando a opção Público, você está permitindo que todos, incluindo pessoas fora do Contribute Blog, acessem e usem essas informações e as associem a você. 
+
+1. Proteção dos direitos de outras pessoas
+ 1. Nós respeitamos os direitos de terceiros, e esperamos que você faça o mesmo.
+  2. Você não publicará conteúdo ou praticará qualquer ato no Contribute Blog que infrinja ou viole os direitos de terceiros ou a lei.
+  3. Nós podemos remover qualquer conteúdo ou informação publicada por você no Contribute Blog se julgarmos que isso viola esta declaração ou nossas políticas.
+  4. Se você violar repetidamente os direitos de propriedade intelectual de terceiros, nós desativaremos sua conta quando apropriado.
+  5. Você não usará nossos direitos autorais, marcas comerciais ou quaisquer marcas semelhantes que possam causar confusão, exceto conforme expressamente autorizado pelas nossas Diretrizes de uso de marcas ou com nossa permissão prévia por escrito.
+
+1. Alterações
+ 1. Nossa Política de Privacidade e Termos de Uso pode ser alterada de tempos em tempos. Publicaremos quaisquer alterações da política de privacidade nesta página e, se as alterações forem significativas.
+
 
