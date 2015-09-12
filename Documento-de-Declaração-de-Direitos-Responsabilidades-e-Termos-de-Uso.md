@@ -11,8 +11,8 @@
 
 2. **Da Privacidade**
  1. Como usamos as informações que coletamos:
-   1. Podemos usar o nome que o usuário fornece em seu Perfil do Contribute Blog em todos os serviços que oferecemos. 
-   2. Quando o usuário entra em contato com a Contribute Blog, mantemos um registro da comunicação para ajudar a resolver qualquer problema que ele possa estar enfrentando. Podemos usar o endereço de e-mail do usuário para informar a ele sobre nossos serviços, por exemplo, as próximas mudanças ou melhorias.
+   1. Podemos usar o nome que o usuário fornece em seu Perfil do Contribute Blog em todos os serviços que oferecemos.
+    2. Quando o usuário entra em contato com a Contribute Blog, mantemos um registro da comunicação para ajudar a resolver qualquer problema que ele possa estar enfrentando. Podemos usar o endereço de e-mail do usuário para informar a ele sobre nossos serviços, por exemplo, as próximas mudanças ou melhorias.
 
  2. Acesso e atualização de suas informações pessoais
   1. Sempre que o usuário usa nossos serviços, nosso objetivo é oferecer-lhe acesso a suas informações pessoais. Se essas informações estiverem erradas, nos empenhamos em prover maneiras rápidas de atualizá-las ou excluí-las – exceto quando temos de mantê-las para fins comerciais legítimos ou jurídicos. Ao atualizar suas informações pessoais, podemos solicitar o usuário que confirme sua identidade antes de atendermos a solicitação.
