@@ -6,6 +6,7 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|--------
 06/09|0.1|Karine|Criada estrutura inicial do documento, inserido primeiro modelo de caso de uso
 07/09|0.2|Murilo, João e Karine|Criada a Seção 3, refinamento da seção 2 e criação da seção 4
+12/09|0.3|Karine, Murilo|Alterada disposição dos itens e refinado alguns caso de uso.
 
 ##1. Introdução
 Esse documento trás um modelo das funções pretendidas no sistema, uma descrição resumida dessas funções e uma descrição dos atores envolvidos.
@@ -32,7 +33,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.4 Excluir blog (UC04)**
 
-**Descrição:** Esse caso de uso permite ao dono do blog excluir o seu blog.
+**Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema excluir o seu blog.
 
 **3.5 Criar publicação (UC05)**
 
@@ -40,7 +41,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.6 Excluir publicação (UC06)**
 
-**Descrição:** Esse caso de uso permite ao utilizador excluir publicação de um blog. Caso seja uma publicação colaborativa, ela só poderá ser excluída se essa ainda não tiver sido aceita.
+**Descrição:** Esse caso de uso permite ao utilizador e ao administrador do sistema excluir publicação de um blog. Caso seja uma publicação colaborativa, ela só poderá ser excluída se essa ainda não tiver sido aceita.
 
 **3.7 Alterar publicação (UC07)**
 
@@ -52,49 +53,45 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.9 Avaliar publicação (UC09)**
 
-**Descrição:** Esse caso de uso permite ao utilizador do blog avaliar publicação realizada no blog.
+**Descrição:** Esse caso de uso permite ao utilizador do blog avaliar uma publicação realizada no blog.
 
 **3.10 Realizar Denúncia (UC10)**
 
-**Descrição:** Esse caso de uso permite ao utilizador do blog realizar denuncia sobre publicação e blog.
+**Descrição:** Esse caso de uso permite ao utilizador do blog realizar denúncia sobre publicação e blog.
 
-**3.11 Visualizar Denúncia (UC11)**
+**3.11 Analisar Denúncia (UC11)**
 
-**Descrição:** Esse caso de uso permite ao administrador do sistema visualizar denúncia feita em algum blog.
+**Descrição:** Esse caso de uso permite ao administrador do sistema analisar uma denúncia feita em algum blog, podendo confirmá-la ou excluí-la.
 
-**3.12 Excluir Denúncia (UC12)**
-
-**Descrição:** Esse caso de uso permite ao administrador do sistema excluir denúncia feita à um blog.
-  
-**3.13 Convidar redator (UC13)**
+**3.12 Convidar redator (UC12)**
 
 **Descrição:** Esse caso de uso  permite ao dono do blog convidar o utilizador do sistema para ser um redator do seu blog.
 
-**3.14 Aceitar convite de redator (UC14)**
+**3.13 Aceitar convite de redator (UC13)**
 
 **Descrição:** Esse caso de uso permite que o utilizador do sistema aceite um convite para se tornar um redator do blog.
 
-**3.15 Visualizar relatório (UC15)**
+**3.14 Visualizar relatório (UC14)**
 
 **Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema visualizarem relatórios específicos. 
 
-**3.16 Altera padrão visual do blog(UC16)**
+**3.15 Altera padrão visual do blog(UC15)**
 
 **Descrição:** Esse caso de uso permite que o dono do blog altere as configurações do padrão de design. 
 
-**3.17 Criar Comentários (UC17)**
+**3.16 Criar Comentários (UC16)**
 
-**Descrição:** Esse caso de uso permite ao utilizador, dono do blog e redator, criar comentários em publicações.
+**Descrição:** Esse caso de uso permite ao utilizador criar comentários em publicações.
 
-**3.18 Visualizar Comentários (UC18)**
+**3.17 Visualizar Comentários (UC17)**
 
-**Descrição:** Esse caso de uso permite ao utilizador do blog e ao Dono do blog visualizarem comentários das publicações.
+**Descrição:** Esse caso de uso permite ao utilizador visualizar comentários das publicações.
 
-**3.19 Excluir Comentários (UC19)**
+**3.18 Excluir Comentários (UC18)**
 
-**Descrição:** Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, excluir comentários das publicações.
+**Descrição:** Esse caso de uso permite ao utilizador excluir comentários das publicações.
 
-**3.20 Visualizar Publicação (UC20)**
+**3.19 Visualizar Publicação (UC19)**
 
 **Descrição:** Esse caso de uso permite ao Dono do blog, utilizador do blog e redator, visualizarem as publicações.
 
