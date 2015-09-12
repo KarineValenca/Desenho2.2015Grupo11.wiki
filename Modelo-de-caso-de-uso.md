@@ -49,7 +49,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.8 Analisar publicação (UC08)**
 
-**Descrição:** Esse caso de uso permite ao dono do blog analisar publicação realizada pelo utilizador.
+**Descrição:** Esse caso de uso permite ao dono do blog analisar uma proposta de publicação colaborativa.
 
 **3.9 Avaliar publicação (UC09)**
 
