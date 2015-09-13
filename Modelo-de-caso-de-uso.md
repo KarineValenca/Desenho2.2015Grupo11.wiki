@@ -79,7 +79,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema visualizarem relatórios específicos. 
 
-**3.16 Altera padrão visual do blog(UC16)**
+**3.16 Alterar padrão visual do blog(UC16)**
 
 **Descrição:** Esse caso de uso permite que o dono do blog altere as configurações do padrão de design. 
 
