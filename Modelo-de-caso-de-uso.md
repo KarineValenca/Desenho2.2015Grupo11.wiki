@@ -99,6 +99,35 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 ##4. Descrição dos atores
 A descrição dos atores se encontra no Documento de Visão na seção de [3.2 Resumo dos usuários](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Documento-de-vis%C3%A3o#32-resumo-dos-usu%C3%A1rios).
 
-##5. Referências
+##5. Contrato de operações
+Essa seção visa clarear as operações declaradas no [diagrama de sequência](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema), de difícil que entendimento, trazendo suas particularidades, relacionamentos e comportamentos no sistema. 
+
+**5.1 Operação:** aceitarPublicação(idPublicação)
+
+**Referências cruzadas:** Caso de Uso: “Analisar Publicação”
+
+**Pré-condições:** O Utilizador já foi identificado como Dono do blog; 
+
+**Pós-condições:** Uma nova publicação foi lançada no Blog; A nova publicação foi relacionada ao Blog já identificado na operação “acessarBlog()”; 
+
+**5.2 Operação:** avaliarPublicação(idPublicação, nota)
+
+**Referências cruzadas:** Caso de Uso: “Avaliar Publicação”
+
+**Pré-condições:** O Utilizador avaliador já foi identificado;  
+
+**Pós-condições:** Uma nova avaliação foi lançada na publicação já identificada na operação “vizualizarPublicação()”; A nota média da publicação é atualizada;
+
+
+**5.3 Operação:** convidarRedator(emailRedator, idBlog)
+
+**Referências cruzadas:** Caso de Uso: “Convidar Redator”
+
+**Pré-condições:** O Utilizador já foi identificado;  O  Utilizador é Dono do Blog; O possível Redator já deve possui perfil cadastrado no sistema.
+
+**Pós-condições:** Um novo convite foi lançado a um Redator já identificado pelo parâmetro e-mail; 
+
+
+##6. Referências
 [1]**Diagrama de Casos de Uso**. Disponível em: <http://www.dsc.ufcg.edu.br/~sampaio/cursos/2007.1/Graduacao/SI-II/Uml/diagramas/usecases/usecases.htm>. Acesso em: 06 setembro 2015.
 	
