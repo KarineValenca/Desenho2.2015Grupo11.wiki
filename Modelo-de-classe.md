@@ -100,4 +100,4 @@ Esta classe possui ligação primária com a seguinte classe: Utilizador; Conte�
 ![](https://lh6.googleusercontent.com/fZYOQ8r2wlPsSL6NG58qp84msJUt7ixeVEsapgyoN6Jdf2An3lqbWHkjxNSAlOL8Y8tNWFBblED3_HFfGCvuWsNbmtdcBMd_vfyahqggmk4lfeuQcr4EdPh5KU5r2STsey51TylC)
 
 ##4. Referências
-1.**Diretrizes:  Diagrama de Classes no Modelo de Objetos de Negócios**. Disponível em <http://www.wthreex.com/rup/process/modguide/md_bclsd.htm>. Acesso em 12 setembro 2015.
+[1]**Diretrizes:  Diagrama de Classes no Modelo de Objetos de Negócios**. Disponível em <http://www.wthreex.com/rup/process/modguide/md_bclsd.htm>. Acesso em 12 setembro 2015.
