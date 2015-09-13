@@ -102,7 +102,7 @@ A descrição dos atores se encontra no Documento de Visão na seção de [3.2 R
 ##5. Contrato de operações
 Essa seção visa clarear as operações declaradas no [diagrama de sequência](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema), de difícil que entendimento, trazendo suas particularidades, relacionamentos e comportamentos no sistema. 
 
-**5.1 Operação:** aceitarPublicação(idPublicação)
+###<a name="op01"></a>**5.1 Operação:** aceitarPublicação(idPublicação)
 
 **Referências cruzadas:** Caso de Uso: “Analisar Publicação”
 
@@ -110,7 +110,7 @@ Essa seção visa clarear as operações declaradas no [diagrama de sequência](
 
 **Pós-condições:** Uma nova publicação foi lançada no Blog; A nova publicação foi relacionada ao Blog já identificado na operação “acessarBlog()”; 
 
-**5.2 Operação:** avaliarPublicação(idPublicação, nota)
+###<a name="op02"></a>**5.2 Operação:** avaliarPublicação(idPublicação, nota)
 
 **Referências cruzadas:** Caso de Uso: “Avaliar Publicação”
 
@@ -119,7 +119,7 @@ Essa seção visa clarear as operações declaradas no [diagrama de sequência](
 **Pós-condições:** Uma nova avaliação foi lançada na publicação já identificada na operação “vizualizarPublicação()”; A nota média da publicação é atualizada;
 
 
-**5.3 Operação:** convidarRedator(emailRedator, idBlog)
+###<a name="op03"></a>**5.3 Operação:** convidarRedator(emailRedator, idBlog)
 
 **Referências cruzadas:** Caso de Uso: “Convidar Redator”
 
