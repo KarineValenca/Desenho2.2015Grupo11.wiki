@@ -29,4 +29,4 @@ Murilo Duarte Gonçalves|12/0130645|https://github.com/muriloduarte
 
 [Diagrama de sequência do sistema](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema)
 
-[Modelo de classe]
+[Modelo de classe](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-classe)
