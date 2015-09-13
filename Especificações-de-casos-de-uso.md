@@ -1,0 +1,5 @@
+**Esse documento contém os links para as especificações de caso de uso. Clique no link para acessar a que deseja:**
+
+* [Especificação de caso de uso - Manter Perfil](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Manter-Perfil)
+
+* [Especificação de caso de uso - Realizar Login](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Realizar-Login)
