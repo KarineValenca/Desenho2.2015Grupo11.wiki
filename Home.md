@@ -17,6 +17,8 @@ Murilo Duarte Gonçalves|12/0130645|https://github.com/muriloduarte
 
 [Regras de negócio](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio)
 
+[Modelo de caso de uso](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-caso-de-uso)
+
 [Planos de iteração](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Planos-de-itera%C3%A7%C3%A3o)
 
 [Especificações de caso de uso](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%B5es-de-casos-de-uso)
