@@ -64,7 +64,7 @@ Essa seção contém um resumo do objetivo do produto e sua importância para os
   </tr>
   <tr>
     <td>Que</td>
-    <td>Acesso a todas funcionalidades gratuitamente</td>
+    <td>Permite acesso a todas funcionalidades gratuitamente</td>
   </tr>
   <tr>
     <td>Ao contrário de</td>
@@ -85,9 +85,9 @@ Nessa seção, estão descritos os envolvidos que se interessam pelo desenvolvim
 
 Nome|Descrição|Responsabilidades
 ----|---------|-----------------
-Gerente de Configuração|Responsável por manter todo o ambiente de desenvolvimento para toda a equipe de desenvolvimento|João Henrique, Karine, Leonardo, Murilo
-Desenvolvedor|Desenvolver e testar componentes de acordo com os padrões adotados para o projeto[3]|João Henrique, Karine, Leonardo, Murilo
-Gerente de projeto|Gerencia a equipe, coordena a interação com o time, coordena a interação com os interesados.| João Henrique, Karine, Leonardo, Murilo
+Gerente de Configuração|Responsável por manter todo o ambiente de desenvolvimento para toda a equipe de desenvolvimento|João Henrique, Karine, Murilo
+Desenvolvedor|Desenvolver e testar componentes de acordo com os padrões adotados para o projeto[3]|João Henrique, Karine, Murilo
+Gerente de projeto|Gerencia a equipe, coordena a interação com o time, coordena a interação com os interesados.| João Henrique, Karine, Murilo
 Revisor|Avalia o produto do projeto, e providência o feedback para o time.|Milene Serrano
 
 Tabela 3 - Resumo dos envolvidos.	
