@@ -6,7 +6,7 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|--------
 06/09|0.1|Karine|Criada estrutura inicial do documento, inserido primeiro modelo de caso de uso
 07/09|0.2|Murilo, João e Karine|Criada a Seção 3, refinamento da seção 2 e criação da seção 4
-12/09|0.3|Karine, Murilo|Alterada disposição dos itens e refinado alguns caso de uso.
+12/09|1.0|Karine, Murilo|Alterada disposição dos itens e refinado alguns caso de uso.
 
 ##1. Introdução
 Esse documento trás um modelo das funções pretendidas no sistema, uma descrição resumida dessas funções e uma descrição dos atores envolvidos.
