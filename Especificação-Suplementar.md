@@ -66,7 +66,10 @@ O tempo de resposta das consultas não deve ultrapassar 5 segundos.
 As páginas deverão ser carregadas em até 1 segundo, considerando uma conexão de 100 MB/s.
 
 ###5.3 Requisito de Desempenho 03
-O sistema deve suportar 1000 usuários simultâneos, e deve ser possível aumentar esse número, caso necessário.
+O sistema deve suportar 100 usuários simultâneos, e deve ser possível aumentar esse número, caso necessário.
+Esse número foi obtido com base no servidor em nuvem que será utilizado,ele permite a escalabilidade seja alterada, ele conta com as seguintes configurações:
+512MB RAM, 1 agente de virtualização.
+
 
 ##6. Suportabilidade
 Nessa seção, estão descritos todos os aspectos de compatibilidade do sistema e manutenibilidade do sistema.
