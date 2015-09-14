@@ -29,7 +29,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.3 Criar blog (UC03)**
 
-**Descrição:** Descrição: Esse caso de uso permite ao dono do blog criar o blog para poder compartilhar conteúdos, além de classificar o tipo de conteúdo do blog.
+**Descrição:** Esse caso de uso permite ao dono do blog criar o blog para poder compartilhar conteúdos, além de classificar o tipo de conteúdo do blog.
 
 **3.4 Excluir blog (UC04)**
 
@@ -108,7 +108,7 @@ Essa seção visa clarear as operações declaradas no [diagrama de sequência](
 
 **Pré-condições:** O Utilizador já foi identificado como Dono do blog; 
 
-**Pós-condições:** Uma nova publicação foi lançada no Blog; A nova publicação foi relacionada ao Blog já identificado na operação “acessarBlog()”; 
+**Pós-condições:** Uma nova publicação foi lançada no Blog; A publicação foi agregada ao Blog(agregação criada)
 
 ###<a name="op02"></a>**5.2 Operação:** avaliarPublicação(idPublicação, nota)
 
@@ -116,14 +116,14 @@ Essa seção visa clarear as operações declaradas no [diagrama de sequência](
 
 **Pré-condições:** O Utilizador avaliador já foi identificado;  
 
-**Pós-condições:** Uma nova avaliação foi lançada na publicação já identificada na operação “vizualizarPublicação()”; A nota média da publicação é atualizada;
+**Pós-condições:** Uma nova avaliação foi lançada na publicação já identificada na operação “vizualizarPublicação()”; A quantidade de gostei da publicação é atualizada;
 
 
 ###<a name="op03"></a>**5.3 Operação:** convidarRedator(emailRedator, idBlog)
 
 **Referências cruzadas:** Caso de Uso: “Convidar Redator”
 
-**Pré-condições:** O Utilizador já foi identificado;  O  Utilizador é Dono do Blog; O possível Redator já deve possui perfil cadastrado no sistema.
+**Pré-condições:** O Utilizador já foi identificado;  O  Utilizador é Dono do Blog; O possível Redator já deve possuir perfil cadastrado no sistema.
 
 **Pós-condições:** Um novo convite foi lançado a um Redator já identificado pelo parâmetro e-mail; 
 
