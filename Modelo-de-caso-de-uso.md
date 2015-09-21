@@ -33,7 +33,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.4 Excluir blog (UC04)**
 
-**Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema excluir o seu blog.
+**Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema excluir blog.
 
 **3.5 Criar publicação (UC05)**
 
