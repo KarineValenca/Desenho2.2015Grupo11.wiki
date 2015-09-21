@@ -31,7 +31,7 @@ Para realizar esse caso de uso, é necessário que o utilizador do sistema estej
 				
 **Fluxos de Excessão:**
 
-**(FE01):** No passo 4 do Fluxo Principal, alguma informação recolhida é inválida, e o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 2.
+**(FE01):** No passo 4 do Fluxo Principal, alguma informação recolhida é inválida, e o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta ao passo 2.
 
 **Pós-condições:**
 
