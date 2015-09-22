@@ -7,13 +7,14 @@ Data|Versão|Envolvidos|Descrição
 06/09|0.1|Karine|Criada estrutura inicial do documento, inserido primeiro modelo de caso de uso
 07/09|0.2|Murilo, João e Karine|Criada a Seção 3, refinamento da seção 2 e criação da seção 4
 12/09|1.0|Karine, Murilo|Alterada disposição dos itens e refinado alguns caso de uso.
+21/09|1.1|Karine|Alterado o diagrama, inserido papel leitor
 
 ##1. Introdução
 Esse documento trás um modelo das funções pretendidas no sistema, uma descrição resumida dessas funções e uma descrição dos atores envolvidos.
 
 ##2. Diagrama de caso de uso
 O diagrama de caso de uso descreve as funcionalidade do sistema do ponto de vista do usuário[1]. Com base nos casos de uso identificados, foi realizado o seguinte diagrama de caso de uso:
-![](https://lh6.googleusercontent.com/HsDKMsjlWO9Mauf0gJYRu36I2MpLzIPdJYGYldrg-NdX_thWQaLsAU1Jl9duozGeym6Tpa-duDWlwh7GbPxd_lPQvMsMbUbH4Dje9zqxX2Uq0BLYmo2W86ILgLZlsjfhu5vUL9q7)
+![](http://1.bp.blogspot.com/-qVvfDBHDhC8/VgCjB6VvqVI/AAAAAAAAAFg/JUbnsJ558og/s320/UseCase%2BDiagram1.png)
 Figura 1 - Diagrama de caso de uso. Fonte: Autor.
 
 ##3. Descrição dos casos de uso
