@@ -28,6 +28,10 @@ Tem como objetivo facilitar a identificação das causas dos problemas que devem
 ###<a name="framework"></a>Framework
 No contexto utilizado (framework de descrição de problema), o significado de framework se refere a uma estrutura de trabalho para descrever problemas. É chamado de framework, pois é um padrão muito utilizado na descrição dos problemas.
 
+###Java
+
+###MySQL
+
 
 ###<a name="open"></a>Open-Source
 Aplicação que garante: distribuição livre; inclusão de seu código fonte e distribuição de sua forma compilada; permitir trabalhos derivados; manter a integridade do autor do código fonte; a não discriminazação contra pessoas ou grupos; a não discriminação contra áreas de atuação; a distribuição da licença; que sua licença não específica a um produto; que sua licença não restrinja outros programas; que sua licença seja neutra em relação a tecnologia.
@@ -41,6 +45,9 @@ Processo iterativo e adaptativo de desenvolvimento que visa a construção de si
 
 ###<a name="requisito"></a>Requisito
 Um requisito apresenta alguma função que o produto deve oferecer.[[8](http://www.profissionaisti.com.br/2011/06/levantamento-de-requisitos-voce-sabe-o-que-e/)]
+
+###Sprint
+
 
 ###<a name="stakeholder"></a>Stakeholder
 É uma pessoa ou grupo que possui interesse, participação, investimento ou ações em uma determinada empresa ou negócio.
