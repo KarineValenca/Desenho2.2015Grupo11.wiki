@@ -117,4 +117,4 @@ No passo 7 do fluxo alternativo 1 e no passo 7 do fluxo alternativo 2, alguma in
 
 **Pós-condições:**
 
-O sistema deve enviar um **e-mail** de boas vindas ao **e-mail** cadastrado com sucesso. 
+O sistema deve enviar um *e-mail* de boas vindas ao *e-mail* cadastrado com sucesso. 
