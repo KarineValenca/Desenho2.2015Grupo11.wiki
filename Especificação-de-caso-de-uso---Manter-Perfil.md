@@ -111,7 +111,7 @@ No passo 7 do fluxo alternativo 1 e no passo 7 do fluxo alternativo 2, alguma in
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
-2.O utilizador confirma que visualizou a mensagem
+2. O utilizador confirma que visualizou a mensagem
 
 3. O caso de uso é retomado no passo 5.
 
