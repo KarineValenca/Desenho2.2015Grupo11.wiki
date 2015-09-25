@@ -7,11 +7,11 @@ Data|Versão|Envolvidos|Descrição
 25/09|0.2|Karine|Atualização dos fluxos de exceção.
 
 #1. Detalhamento de caso de uso 1 - Manter Perfil
-**Descrição: **
+**Descrição:**
 
 Esse caso de uso permite ao usuário a registrar inicialmente suas informações para poder utilizar os recursos do blog.
     
-**Ator Principal: **
+**Ator Principal:**
 
 Utilizador do blog.
 
@@ -78,7 +78,9 @@ Para realizar esse caso de uso não existem pré-condições que devam ser atend
 9. O caso de uso é encerrado.
 
 **Fluxos de Exceção:**
+
 **Fluxo de Exceção 01 (FE01):**
+
 No passo 4 do fluxo principal, o utilizador decide mudar de ideia em relação ao seu cadastro:
 
 1. O utilizador escolhe cancelar seu cadastro.
@@ -86,6 +88,7 @@ No passo 4 do fluxo principal, o utilizador decide mudar de ideia em relação a
 2. O caso de uso volta no passo 1.
 
 **Fluxo de Exceção 02 (FE02):**
+
 No passo 5 do fluxo principal, alguma informação inserida pelo utilizador é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
@@ -103,7 +106,8 @@ No passo 2 do fluxo anternativo 1 e no passo 2 do fluxo alternativo 2, alguma in
 
 3. O caso de uso é retomado no passo 1. 
 
-NO passo 7 do fluxo alternativo 1 e no passo 7 do fluxo alternativo 2, alguma informação recolhida é inválida:
+**Fluxo de exceção 4 (FE04):**
+No passo 7 do fluxo alternativo 1 e no passo 7 do fluxo alternativo 2, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
