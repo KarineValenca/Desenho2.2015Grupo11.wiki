@@ -109,7 +109,7 @@ _**2.7a. / 3.7.a. Alguma informação recolhida é inválida:**_
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
-2. O utilizador confirma que visualizou a mensagem
+2.O utilizador confirma que visualizou a mensagem
 
 3. O caso de uso é retomado no passo 5.
 
