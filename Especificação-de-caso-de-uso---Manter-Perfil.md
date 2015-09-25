@@ -22,7 +22,7 @@ Data|Versão|Envolvidos|Descrição
 
 **Cenário de sucesso Principal:**
 
-**1. Criar perfil**
+_**1. Criar perfil**_
 
 1. O utilizador do sistema escolhe Criar um registro.
 
@@ -41,7 +41,7 @@ Data|Versão|Envolvidos|Descrição
 
 **Fluxos Alternativos**
 
-**2. Alterar perfil**
+_**2. Alterar perfil**_
 
 1. O utilizador do sistema se identifica no sistema.
 
@@ -61,7 +61,7 @@ Data|Versão|Envolvidos|Descrição
 
 9. O caso de uso é encerrado.
 
-**3. Excluir Perfil**
+_**3. Excluir Perfil**_
 
 1. O utilizador do sistema se identifica no sistema.
 
@@ -81,7 +81,7 @@ Data|Versão|Envolvidos|Descrição
 
 9. O caso de uso é encerrado.
 
-**Fluxos de Exceção**
+**Fluxos de Exceção:**
 
 **1.4.a. O utilizador decide mudar de idéia em relação ao seu cadastro:**
 
