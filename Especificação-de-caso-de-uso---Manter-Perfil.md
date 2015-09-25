@@ -1,10 +1,36 @@
-#Especificação de caso de uso - Manter Perfil
 ##_ConTributeBlog_
 
 ##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 07/09|0.1|João, Murilo, Karine|Iniciação do documento; Especificação do caso de uso 01.
+25/09|0.2|Karine|Alteração do _template_ do caso de uso.
+
+##Especificação de caso de uso - Manter Perfil
+
+**Escopo:** Aplicação ConTributeBlog
+
+**Nível:** Objetivo do Usuário
+
+**Ator Principal**: Utilizador do blog.
+
+**Interessados e interesses:**
+
+**Pré-condições:** Não existem pré condições.
+
+**Garantias de sucesso(ou Pós-Condições):** O sistema deve enviar um _e-mail_ de boas vindas ao _e-mail_ cadastrado com sucesso.
+
+**Cenário de sucesso Principal:**
+**Criar perfil**
+1. O utilizador do sistema escolhe Criar um registro.
+2. O sistema apresenta ao utilizador um formulário de preenchimento de dados pessoais e termos de uso e publicação de conteúdo.**[(RN01)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#21-regra-de-neg%C3%B3cio-01)[(RN02)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#22-regra-de-neg%C3%B3cio-02)**
+3. O utilizador preenche as informações.
+4. O sistema solicita confirmação do propósito do utilizador.**(FE01)**
+5. O sistema valida as informações.**[(RN01)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#21-regra-de-neg%C3%B3cio-01)[(RN02)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#22-regra-de-neg%C3%B3cio-02)(FE02)**
+6. O sistema apresenta mensagem de confirmação de registro.
+7. O caso de uso é encerrado.
+
+**Extensões(ou Fluxos Alternativos)**
 
 ##1. Detalhamento do caso de uso 01 - Manter Perfil
 **Descrição:**
