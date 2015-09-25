@@ -83,13 +83,13 @@ _**3. Excluir Perfil**_
 
 **Fluxos de Exceção:**
 
-**1.4.a. O utilizador decide mudar de idéia em relação ao seu cadastro:**
+_**1.4.a. O utilizador decide mudar de idéia em relação ao seu cadastro:**_
 
 1. O utilizador escolhe cancelar seu cadastro.
 
 2. O caso de uso volta no passo 1.
 
-**1.5.a. Alguma informação inserida pelo utilizador é inválida:**
+_**1.5.a. Alguma informação inserida pelo utilizador é inválida:**_
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
@@ -97,7 +97,7 @@ _**3. Excluir Perfil**_
 
 3. O caso de uso é retomado no passo 2.
 
-**2.2.a. / 3.2.a. Alguma informação de identificação do utilizador é inválida:**
+_**2.2.a. / 3.2.a. Alguma informação de identificação do utilizador é inválida:**_
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
@@ -105,7 +105,7 @@ _**3. Excluir Perfil**_
 
 3. O caso de uso é retomado no passo 1. 
 
-**2.7a. / 3.7.a. Alguma informação recolhida é inválida:**
+_**2.7a. / 3.7.a. Alguma informação recolhida é inválida:**_
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
