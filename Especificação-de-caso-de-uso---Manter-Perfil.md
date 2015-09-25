@@ -4,25 +4,23 @@
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 07/09|0.1|João, Murilo, Karine|Iniciação do documento; Especificação do caso de uso 01.
-25/09|0.2|Karine|Alteração do _template_ do caso de uso.
+25/09|0.2|Karine|Atualização dos fluxos de exceção.
 
-##Especificação de caso de uso - Manter Perfil
+#1. Detalhamento de caso de uso 1 - Manter Perfil
+**Descrição: **
 
-**Escopo:** Aplicação ConTributeBlog
+Esse caso de uso permite ao usuário a registrar inicialmente suas informações para poder utilizar os recursos do blog.
+    
+**Ator Principal: **
 
-**Nível:** Objetivo do Usuário
+Utilizador do blog.
 
-**Ator Principal**: Utilizador do blog.
+**Pré-condicões:**
 
-**Interessados e interesses:**
+Para realizar esse caso de uso não existem pré-condições que devam ser atendidas.
 
-**Pré-condições:** Não existem pré condições.
 
-**Garantias de sucesso(ou Pós-Condições):** O sistema deve enviar um _e-mail_ de boas vindas ao _e-mail_ cadastrado com sucesso.
-
-**Cenário de sucesso Principal:**
-
-_**1. Criar perfil**_
+**Fluxo principal (Criar perfil):**
 
 1. O utilizador do sistema escolhe Criar um registro.
 
@@ -30,22 +28,20 @@ _**1. Criar perfil**_
 
 3. O utilizador preenche as informações.
 
-4. O sistema solicita confirmação do propósito do utilizador.
+4. O sistema solicita confirmação do propósito do utilizador.**(FE01)**
 
 5. O sistema valida as informações.**[(RN01)](https://github.com/KarineValenca/Desenho2.2015Grupo11
-/wiki/Regras-de-Neg%C3%B3cio#21-regra-de-neg%C3%B3cio-01)[(RN02)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#22-regra-de-neg%C3%B3cio-02)**
+/wiki/Regras-de-Neg%C3%B3cio#21-regra-de-neg%C3%B3cio-01) [(RN02)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#22-regra-de-neg%C3%B3cio-02) (FE02)**
 
 6. O sistema apresenta mensagem de confirmação de registro.
 
 7. O caso de uso é encerrado.
 
-**Fluxos Alternativos**
-
-_**2. Alterar perfil**_
+**Fluxo Alternativo 1 (Alterar perfil):**
 
 1. O utilizador do sistema se identifica no sistema.
 
-2. O sistema válida dados de identificação.
+2. O sistema válida dados de identificação. **(FE03)**
 
 3. O utilizador do sistema acessa seu perfil.
 
@@ -55,17 +51,17 @@ _**2. Alterar perfil**_
 
 6. O usuário preenche os dados que deseja alterar.
 
-7. O sistema valida as informações.**[(RN03)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#-23-regra-de-neg%C3%B3cio-03)**
+7. O sistema valida as informações.**[(RN03)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#-23-regra-de-neg%C3%B3cio-03) (FE04)**
 
 8. O sistema apresenta mensagem de confirmação.
 
 9. O caso de uso é encerrado.
 
-_**3. Excluir Perfil**_
+**Fluxo Alternativo 2 (Excluir perfil):**
 
 1. O utilizador do sistema se identifica no sistema.
 
-2. O sistema válida dados de identificação.
+2. O sistema válida dados de identificação. **(FE03)**
 
 3. O utilizador do sistema acessa seu perfil
 
@@ -75,21 +71,22 @@ _**3. Excluir Perfil**_
 
 6. O utilizador preenche sua senha.
 
-7. O sistema valida a senha.
+7. O sistema valida a senha. **(FE04)**
 
 8. O sistema apresenta uma mensagem de confirmação.
 
 9. O caso de uso é encerrado.
 
 **Fluxos de Exceção:**
-
-_**1.4.a. O utilizador decide mudar de idéia em relação ao seu cadastro:**_
+**Fluxo de Exceção 01 (FE01):**
+No passo 4 do fluxo principal, o utilizador decide mudar de ideia em relação ao seu cadastro:
 
 1. O utilizador escolhe cancelar seu cadastro.
 
 2. O caso de uso volta no passo 1.
 
-_**1.5.a. Alguma informação inserida pelo utilizador é inválida:**_
+**Fluxo de Exceção 02 (FE02):**
+No passo 5 do fluxo principal, alguma informação inserida pelo utilizador é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
@@ -97,7 +94,8 @@ _**1.5.a. Alguma informação inserida pelo utilizador é inválida:**_
 
 3. O caso de uso é retomado no passo 2.
 
-_**2.2.a. / 3.2.a. Alguma informação de identificação do utilizador é inválida:**_
+**Fluxo de Exceção 03 (FE03):**
+No passo 2 do fluxo anternativo 1 e no passo 2 do fluxo alternativo 2, alguma informação de identificação do utilizador é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
@@ -105,7 +103,7 @@ _**2.2.a. / 3.2.a. Alguma informação de identificação do utilizador é invá
 
 3. O caso de uso é retomado no passo 1. 
 
-_**2.7a. / 3.7.a. Alguma informação recolhida é inválida:**_
+NO passo 7 do fluxo alternativo 1 e no passo 7 do fluxo alternativo 2, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 
@@ -113,4 +111,6 @@ _**2.7a. / 3.7.a. Alguma informação recolhida é inválida:**_
 
 3. O caso de uso é retomado no passo 5.
 
-**Frequência de Ocorrência:** Poderia ser quase contínuo.
+**Pós-condições:**
+
+O sistema deve enviar um **e-mail** de boas vindas ao **e-mail** cadastrado com sucesso. 
