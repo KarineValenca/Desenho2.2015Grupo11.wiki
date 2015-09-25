@@ -83,25 +83,34 @@ Data|Versão|Envolvidos|Descrição
 
 **Fluxos de Exceção**
 
-1.4.a. O utilizador decide mudar de idéia em relação ao seu cadastro:
+**1.4.a. O utilizador decide mudar de idéia em relação ao seu cadastro:**
 
 1. O utilizador escolhe cancelar seu cadastro.
 
 2. O caso de uso volta no passo 1.
 
-1.5.a. Alguma informação inserida pelo utilizador é inválida:
+**1.5.a. Alguma informação inserida pelo utilizador é inválida:**
+
 1. O sistema apresenta uma mensagem informando a ocorrência. 
+
 2. O utilizador confirma que visualizou a mensagem.
+
 3. O caso de uso é retomado no passo 2.
 
-2.2.a. / 3.2.a. Alguma informação de identificação do utilizador é inválida:
+**2.2.a. / 3.2.a. Alguma informação de identificação do utilizador é inválida:**
+
 1. O sistema apresenta uma mensagem informando a ocorrência. 
+
 2. O utilizador confirma que visualizou a mensagem.
+
 3. O caso de uso é retomado no passo 1. 
 
-2.7a. / 3.7.a. Alguma informação recolhida é inválida:
+**2.7a. / 3.7.a. Alguma informação recolhida é inválida:**
+
 1. O sistema apresenta uma mensagem informando a ocorrência. 
+
 2.O utilizador confirma que visualizou a mensagem
+
 3. O caso de uso é retomado no passo 5.
 
 
