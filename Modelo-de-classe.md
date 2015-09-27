@@ -97,7 +97,7 @@ Esta classe possui ligação primária com a seguinte classe: Utilizador; Conte�
 * Um Utilizador pode ou não realizar uma Denuncia.	
 
 ##3. Diagramas de classe
-![](https://lh6.googleusercontent.com/fZYOQ8r2wlPsSL6NG58qp84msJUt7ixeVEsapgyoN6Jdf2An3lqbWHkjxNSAlOL8Y8tNWFBblED3_HFfGCvuWsNbmtdcBMd_vfyahqggmk4lfeuQcr4EdPh5KU5r2STsey51TylC)
+![](http://2.bp.blogspot.com/-0lv2EBUhWaQ/Vgh4sckYx6I/AAAAAAAAAF0/PFR06SSn244/s1600/Diagrama%2Bde%2BClasse%2BDesenho%2B-%2BConTribute%2B0.5.png)
 
 ##4. Referências
 [1]**Diretrizes:  Diagrama de Classes no Modelo de Objetos de Negócios**. Disponível em <http://www.wthreex.com/rup/process/modguide/md_bclsd.htm>. Acesso em 12 setembro 2015.
