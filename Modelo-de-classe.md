@@ -8,6 +8,7 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 11/09|0.1|Murilo|Iniciação do documento;
 12/09|0.2|Murilo|Finalização construção.
+27/09|0.3|João, Karine, Murilo|Atualização do modelo de classe.
 
 
 ##1. Introdução
