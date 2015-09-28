@@ -35,9 +35,7 @@ Para realizar esse caso de uso, é necessário que o utilizador do sistema estej
 **(FE01):** No passo 4 do Fluxo Principal, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
-
 2. O utilizador confirma que visualizou a mensagem.
-
 3. O caso de uso volta ao passo 2 do Fluxo Principal.
 
 **Pós-condições:**
