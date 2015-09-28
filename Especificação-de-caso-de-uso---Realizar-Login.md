@@ -5,6 +5,7 @@
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 08/09|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 02.
+28/09|0.2|Karine|Atualizado fluxo de exceção.
 
 ##1. Detalhamento do caso de uso 02 - Realizar Login
 
@@ -31,7 +32,10 @@ Para realizar esse caso de uso, é necessário que o utilizador do sistema estej
 				
 **Fluxos de Excessão:**
 
-**(FE01):** No passo 4 do Fluxo Principal, alguma informação recolhida é inválida, e o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta ao passo 2.
+**(FE01):** No passo 4 do Fluxo Principal, alguma informação recolhida é inválida:
+1. O sistema apresenta uma mensagem informando a ocorrência. 
+2. O utilizador confirma que visualizou a mensagem
+3. O caso de uso volta ao passo 2 do Fluxo Principal.
 
 **Pós-condições:**
 
