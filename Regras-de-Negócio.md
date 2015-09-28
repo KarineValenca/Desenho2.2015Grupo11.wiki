@@ -7,6 +7,8 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|--------
 07/09|0.1|João, Karine, Murilo|Criada estrutura inicial do documento, inseridos itens 1 e 2
 10/09|0.2|Karine, Murilo|Inserida regra de negócio 4
+28/09|0.3|Karine, Murilo|Inserida regra de negócio 5
+
 ##1. Introdução
 Esse documento tem por objetivo	definir as regras de negócio cabíveis ao negócio.
 
@@ -60,6 +62,22 @@ Email|-|-|Sim
 Senha|-|-|Sim
 
 Tabela 3. Regra de negócio 04
+
+###<a name="rn05">2.5 Regra de negócio 05
+
+Preenchimento de formulário de identificação de informações do blog.
+
+A tabela a seguir apresenta os campos a serem preenchidos.
+
+Campo|Formato|Valores|Obrigatoriedade|Unicidade
+-----|-------|-------|---------------|---------
+ID|-|Automático e não editável|Sim|Sim
+Título|-|-|Sim|Não
+Data Criação|DD/MM/YYYY|Automático e não editável|Sim|Não
+Tipo|-|-|Sim|Sim
+Categoria|-|-|Sim|Não
+
+Tabela 4. Regra de negócio 05
 
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
