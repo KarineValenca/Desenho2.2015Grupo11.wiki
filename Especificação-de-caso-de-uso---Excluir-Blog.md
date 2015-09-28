@@ -46,25 +46,25 @@ O caso de uso é encerrado.
 
 **Fluxos de Excessão:**
 
-**(FE01):**No passo 5 do Fluxo Principal, alguma informação recolhida é inválida, o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 3.
+**(FE01):**No passo 5 do Fluxo Principal, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência.
 2. O utilizador confirma que visualizou a mensagem.
 3. O caso de uso é retomado no passo 3 do Fluxo Principal.
 
-**(FE02):**No passo 7 do Fluxo Principal, o dono do blog cancela a escolha, o sistema apresenta uma mensagem informando sucesso. O caso de uso volta no passo 1.
+**(FE02):**No passo 7 do Fluxo Principal, o dono do blog cancela a escolha:
 
 1. O sistema apresenta uma mensagem informando a ocorrência.
 2. O utilizador confirma que visualizou a mensagem.
 3. O caso de uso é retomado no passo 1 do Fluxo Principal.
 
-**(FE03):**No passo 5 do Fluxo Alternativo, alguma informação recolhida é inválida, o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 4.
+**(FE03):**No passo 5 do Fluxo Alternativo, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência.
 2. O utilizador confirma que visualizou a mensagem.
 3. O caso de uso é retomado no passo 4 do Fluxo Principal.
 
-**(FE04):**No passo 7 do Fluxo Alternativo, o administrador do sistema cancela a escolha, o sistema apresenta uma mensagem informando sucesso. O caso de uso volta no passo 2.
+**(FE04):**No passo 7 do Fluxo Alternativo, o administrador do sistema cancela a escolha:
 
 1. O sistema apresenta uma mensagem informando a ocorrência.
 2. O utilizador confirma que visualizou a mensagem.
