@@ -74,7 +74,6 @@ Campo|Formato|Valores|Obrigatoriedade|Unicidade
 ID|-|Automático e não editável|Sim|Sim
 Título|-|-|Sim|Não
 Data Criação|DD/MM/YYYY|Automático e não editável|Sim|Não
-Tipo|-|-|Sim|Sim
 Categoria|-|-|Sim|Não
 
 Tabela 4. Regra de negócio 05
