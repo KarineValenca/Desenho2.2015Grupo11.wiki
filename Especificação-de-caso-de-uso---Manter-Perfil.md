@@ -85,7 +85,7 @@ No passo 4 do fluxo principal, o utilizador decide mudar de ideia em relação a
 
 1. O utilizador escolhe cancelar seu cadastro.
 
-2. O caso de uso volta no passo 1.
+2. O caso de uso é encerrado.
 
 **Fluxo de Exceção 02 (FE02):**
 
@@ -95,7 +95,7 @@ No passo 5 do fluxo principal, alguma informação inserida pelo utilizador é i
 
 2. O utilizador confirma que visualizou a mensagem.
 
-3. O caso de uso é retomado no passo 2.
+3. O caso de uso é retomado no passo 2 do fluxo principal.
 
 **Fluxo de Exceção 03 (FE03):**
 
@@ -105,7 +105,7 @@ No passo 2 do fluxo anternativo 1 e no passo 2 do fluxo alternativo 2, alguma in
 
 2. O utilizador confirma que visualizou a mensagem.
 
-3. O caso de uso é retomado no passo 1. 
+3. O caso de uso é retomado no passo 1 dessses fluxos. 
 
 **Fluxo de exceção 4 (FE04):**
 
@@ -115,7 +115,7 @@ No passo 7 do fluxo alternativo 1 e no passo 7 do fluxo alternativo 2, alguma in
 
 2. O utilizador confirma que visualizou a mensagem
 
-3. O caso de uso é retomado no passo 5.
+3. O caso de uso é retomado no passo 5 desses fluxos.
 
 **Pós-condições:**
 
