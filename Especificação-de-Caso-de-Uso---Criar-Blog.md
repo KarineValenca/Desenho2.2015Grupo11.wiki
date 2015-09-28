@@ -7,17 +7,21 @@ Data|Versão|Envolvidos|Descrição
 
 
 #1. Detalhamento de caso de uso 3 - Criar Blog
+
 **Descrição:**
+
 Esse caso de uso tem por objetivo permitir ao dono do blog criar o blog para poder compartilhar conteúdos, além de classificar o tipo de conteúdo do blog.
 	
 **Ator Principal:**
+
 Dono do blog.
 
-
 **Pré-condicões:**
+
 Para realizar esse caso de uso, é necessário que o Dono do blog esteja devidamente autenticado.
 
 **Fluxo Principal:**
+
 1. O dono do blog escolhe criar um novo blog.
 2. O sistema apresenta um formulário de preenchimento de dados de criação de blog.(RN01)
 3. O dono do blog preenche as informações.
@@ -36,4 +40,5 @@ No passo 4 do Fluxo Principal, alguma informação recolhida é inválida:
 3. O caso de uso volta ao passo 2.
 
 **Pós-condições:**
+
 O sistema deve redirecionar para página de painel administrativo do blog. 
