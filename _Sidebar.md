@@ -15,4 +15,4 @@
 * [Especificações de caso de uso](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%B5es-de-casos-de-uso)
 * [Contratos de operações](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-caso-de-uso#5-contrato-de-opera%C3%A7%C3%B5es)
 * [Diagrama de sequência do Sistema](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema)
-* [Modelo de Classe](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema)
+* [Modelo de Classe](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-classe)
