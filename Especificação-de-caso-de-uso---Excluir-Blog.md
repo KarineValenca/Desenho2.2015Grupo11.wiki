@@ -26,9 +26,9 @@ Para realizar esse caso de uso, é necessário que o Dono do blog e o administra
 2. O dono do blog escolhe excluir o seu blog.
 3. O sistema solicita a senha do perfil do dono do blog.
 4. O dono do blog escreve sua senha.
-5. O sistema autentica a senha.(FE01)
+5. O sistema autentica a senha.**(FE01)**
 6. O sistema solicita confirmação da escolha.
-7. O dono do blog confirma a escolha.(FE02)
+7. O dono do blog confirma a escolha.**(FE02)**
 8. O sistema apresenta mensagem confirmando a remoção.
 9. O caso de uso é encerrado.
 
@@ -48,11 +48,27 @@ O caso de uso é encerrado.
 
 **(FE01):**No passo 5 do Fluxo Principal, alguma informação recolhida é inválida, o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 3.
 
+1. O sistema apresenta uma mensagem informando a ocorrência.
+2. O utilizador confirma que visualizou a mensagem.
+3. O caso de uso é retomado no passo 3 do Fluxo Principal.
+
 **(FE02):**No passo 7 do Fluxo Principal, o dono do blog cancela a escolha, o sistema apresenta uma mensagem informando sucesso. O caso de uso volta no passo 1.
+
+1. O sistema apresenta uma mensagem informando a ocorrência.
+2. O utilizador confirma que visualizou a mensagem.
+3. O caso de uso é retomado no passo 1 do Fluxo Principal.
 
 **(FE03):**No passo 5 do Fluxo Alternativo, alguma informação recolhida é inválida, o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 4.
 
+1. O sistema apresenta uma mensagem informando a ocorrência.
+2. O utilizador confirma que visualizou a mensagem.
+3. O caso de uso é retomado no passo 4 do Fluxo Principal.
+
 **(FE04):**No passo 7 do Fluxo Alternativo, o administrador do sistema cancela a escolha, o sistema apresenta uma mensagem informando sucesso. O caso de uso volta no passo 2.
+
+1. O sistema apresenta uma mensagem informando a ocorrência.
+2. O utilizador confirma que visualizou a mensagem.
+3. O caso de uso é retomado no passo 2 do Fluxo Principal.
 
 **Pós-condições:**
  
