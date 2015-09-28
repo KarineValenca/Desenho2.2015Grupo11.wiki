@@ -22,13 +22,6 @@ Para realizar esse caso de uso, é necessário que o Dono do blog e o administra
 	
 **Fluxo Principal:**
 
-1. O utilizador do sistema escolhe indentificar-se.
-2. O sistema apresenta ao utilizador um formulário de preenchimento de dados de identificação.**[(RN04)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#24-regra-de-neg%C3%B3cio-04)**
-3. O utilizador preenche as informações.
-4. O sistema valida as informações. **[(RN04)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#24-regra-de-neg%C3%B3cio-04)(FE01)**
-5. O sistema apresenta mensagem de confirmação de identificação.
-6. O caso de uso é encerrado.
-
 1. O dono do blog acessa o painel do blog que deseja excluir.
 2. O dono do blog escolhe excluir o seu blog.
 3. O sistema solicita a senha do perfil do dono do blog.
@@ -38,5 +31,29 @@ Para realizar esse caso de uso, é necessário que o Dono do blog e o administra
 7. O dono do blog confirma a escolha.(FE02)
 8. O sistema apresenta mensagem confirmando a remoção.
 9. O caso de uso é encerrado.
+
+**Fluxo Alternativo(Exclusão pelo administrador do sistema:**
+
+O administrador do sistema escolhe excluir um blog.
+O sistema solicita identificação do blog.
+O sistema solicita a senha do administrador do sistema.
+O administrador do sistema escreve sua senha.
+O sistema autentica a senha.(FE03)
+O sistema solicita confirmação da escolha.
+O Administrador confirma a escolha. (FE04)
+O sistema apresenta mensagem confirmando remoção.
+O caso de uso é encerrado.
+
+**Fluxos de Excessão:**
+
+**(FE01):**No passo 5 do Fluxo Principal, alguma informação recolhida é inválida, o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 3.
+**(FE02):**No passo 7 do Fluxo Principal, o dono do blog cancela a escolha, o sistema apresenta uma mensagem informando sucesso. O caso de uso volta no passo 1.
+**(FE03):**No passo 5 do Fluxo Alternativo, alguma informação recolhida é inválida, o sistema apresenta uma mensagem informando a ocorrência. O caso de uso volta no passo 4.
+**(FE04):**No passo 7 do Fluxo Alternativo, o administrador do sistema cancela a escolha, o sistema apresenta uma mensagem informando sucesso. O caso de uso volta no passo 2.
+
+**Pós-condições:**
+ 
+O sistema deve redirecionar para página de painel administrativo especifica de cada tipo de perfil. 
+
 
 				
