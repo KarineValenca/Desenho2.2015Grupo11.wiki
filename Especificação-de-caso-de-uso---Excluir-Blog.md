@@ -32,15 +32,15 @@ Para realizar esse caso de uso, é necessário que o Dono do blog e o administra
 8. O sistema apresenta mensagem confirmando a remoção.
 9. O caso de uso é encerrado.
 
-**Fluxo Alternativo(Exclusão pelo administrador do sistema:**
+**Fluxo Alternativo (Exclusão pelo administrador do sistema):**
 
 O administrador do sistema escolhe excluir um blog.
 O sistema solicita identificação do blog.
 O sistema solicita a senha do administrador do sistema.
 O administrador do sistema escreve sua senha.
-O sistema autentica a senha.(FE03)
+O sistema autentica a senha.**(FE03)**
 O sistema solicita confirmação da escolha.
-O Administrador confirma a escolha. (FE04)
+O Administrador confirma a escolha. **(FE04)**
 O sistema apresenta mensagem confirmando remoção.
 O caso de uso é encerrado.
 
