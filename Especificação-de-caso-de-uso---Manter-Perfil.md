@@ -98,6 +98,7 @@ No passo 5 do fluxo principal, alguma informação inserida pelo utilizador é i
 3. O caso de uso é retomado no passo 2.
 
 **Fluxo de Exceção 03 (FE03):**
+
 No passo 2 do fluxo anternativo 1 e no passo 2 do fluxo alternativo 2, alguma informação de identificação do utilizador é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
@@ -107,6 +108,7 @@ No passo 2 do fluxo anternativo 1 e no passo 2 do fluxo alternativo 2, alguma in
 3. O caso de uso é retomado no passo 1. 
 
 **Fluxo de exceção 4 (FE04):**
+
 No passo 7 do fluxo alternativo 1 e no passo 7 do fluxo alternativo 2, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
