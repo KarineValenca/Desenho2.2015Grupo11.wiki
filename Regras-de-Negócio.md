@@ -92,6 +92,23 @@ Categoria|-|-|Sim|Não
 Conteúdo da Publicação|-|-|Sim|Não
 
 Tabela 4. Regra de negócio 06
+
+###<a name="rn07">2.7 Regra de negócio 07
+O sistema deve mostrar para o leitor do sistema a opção de "Alterar Publicação" apenas em publicações que não foram aceitas.
+
+###<a name="rn08">2.8 Regra de negócio 08
+
+Preenchimento de formulário de identificação de informações da publicação.
+
+A tabela a seguir apresenta os campos a serem preenchidos.
+Campo|Formato|Valores|Obrigatoriedade|Unicidade
+-----|-------|-------|---------------|---------
+Título da Publicação|-|-|Sim|Não
+Categoria|-|-|Sim|Não|
+Conteúdo da Publicação|-|-|Sim|Não
+
+Tabelo 5. Regra de negócio 08
+
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
 
