@@ -45,11 +45,11 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 
 **Fluxo de exceção 01(FE01):**
 
-No passo 5 do Fluxo Principal e do Fluxo Alternativo, alguma informação recolhida é inválida:
+No passo 5 do Fluxo Principal ou do Fluxo Alternativo, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 2. O utilizador confirma que visualizou a mensagem.
-3. O caso de uso volta ao passo 3 do Fluxo Principal e do Fluxo Alternativo.
+3. O caso de uso volta ao passo 3 do Fluxo Principal ou do Fluxo Alternativo.
 
 **Pós-condições:**
 
