@@ -101,6 +101,7 @@ O sistema deve mostrar para o leitor do sistema a opção de "Alterar Publicaç�
 Preenchimento de formulário de identificação de informações da publicação.
 
 A tabela a seguir apresenta os campos a serem preenchidos.
+
 Campo|Formato|Valores|Obrigatoriedade|Unicidade
 -----|-------|-------|---------------|---------
 Título da Publicação|-|-|Sim|Não
