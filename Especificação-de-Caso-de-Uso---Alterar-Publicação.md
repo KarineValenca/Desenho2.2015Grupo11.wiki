@@ -36,9 +36,9 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 
 1. O dono do blog ou o redator acessa o painel do blog que deseja alterar uma publicação.
 2. O dono do blog ou o redator escolhe alterar publicação.
-3. O dono do blog ou o redator repreenche os dados da publicação que devem ser alterados.[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08)
+3. O dono do blog ou o redator repreenche os dados da publicação que devem ser alterados.**[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08)**
 4. O dono do blog ou o redator solicita o envio dos dados.
-5. O sistema valida os dados preenchidos.[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08) (FE02)
+5. O sistema valida os dados preenchidos.**[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08) (FE02)**
 6. O sistema apresenta mensagem confirmando a criação.
 7. O caso de uso é encerrado.
 
