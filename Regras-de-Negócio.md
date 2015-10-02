@@ -85,7 +85,7 @@ A tabela a seguir apresenta os campos a serem preenchidos.
 
 Campo|Formato|Valores|Obrigatoriedade|Unicidade
 -----|-------|-------|---------------|---------
-ID-|Automático e não editável|Sim|Sim
+ID|-|Automático e não editável|Sim|Sim
 Título da Publicação|-|-|Sim|Não
 Data Criação|DD/MM/YYYY|Automático|Sim|Não
 Categoria|-|-|Sim|Não
