@@ -54,9 +54,9 @@ No passo 2 do Fluxo Principal, o leitor não tenha nenhuma publicação no blog:
 
 **Fluxo de exceção 02(FE02):**
 
-No passo 5 do Fluxo Alternativo e no 6 passo do Fluxo Principal, alguma informação recolhida é inválida:
+No passo 5 do Fluxo Alternativo ou no 6 passo do Fluxo Principal, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 2. O usuário confirma que visualizou a mensagem.
-3. O caso de uso volta ao passo 3 do Fluxo Alternativo e passo 4 do Fluxo Principal.
+3. O caso de uso volta ao passo 3 do Fluxo Alternativo ou passo 4 do Fluxo Principal.
 
