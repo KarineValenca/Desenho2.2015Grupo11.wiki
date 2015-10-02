@@ -23,11 +23,11 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 **Fluxo Principal (Alteração pelo leitor):**
 
 1. O leitor acessa o blog que deseja alterar publicação.
-2. O leitor seleciona visualizar minha(s) publicação(ões).(FE01)
-3. O leitor seleciona a publicação que deseja alterar.(RN02)
-4. O leitor preenche os dados que deseja alterar na publicação.(RN01)
+2. O leitor seleciona visualizar minha(s) publicação(ões).**(FE01)**
+3. O leitor seleciona a publicação que deseja alterar.**[(RN07)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#27-regra-de-neg%C3%B3cio-07)**
+4. O leitor preenche os dados que deseja alterar na publicação.**[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08)**
 5. O leitor solicita o envio dos dados.
-6. O sistema valida os dados preenchidos. (RN01)(FE02)
+6. O sistema valida os dados preenchidos.**[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08) (FE02)**
 7. O sistema apresenta mensagem confirmando a criação.
 8. O caso de uso é encerrado.
 
@@ -36,9 +36,9 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 
 1. O dono do blog ou o redator acessa o painel do blog que deseja alterar uma publicação.
 2. O dono do blog ou o redator escolhe alterar publicação.
-3. O dono do blog ou o redator repreenche os dados da publicação que devem ser alterados.(RN01)
+3. O dono do blog ou o redator repreenche os dados da publicação que devem ser alterados.[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08)
 4. O dono do blog ou o redator solicita o envio dos dados.
-5. O sistema valida os dados preenchidos. (RN01)(FE02)
+5. O sistema valida os dados preenchidos.[(RN08)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-08) (FE02)
 6. O sistema apresenta mensagem confirmando a criação.
 7. O caso de uso é encerrado.
 
@@ -59,4 +59,7 @@ No passo 5 do Fluxo Alternativo ou no 6 passo do Fluxo Principal, alguma informa
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 2. O usuário confirma que visualizou a mensagem.
 3. O caso de uso volta ao passo 3 do Fluxo Alternativo ou passo 4 do Fluxo Principal.
+
+**Pós-condições:**
+O leitor é redirecionado para a página principal do blog em que a publicação esta ou será lançada.
 
