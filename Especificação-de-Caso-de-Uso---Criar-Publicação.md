@@ -43,7 +43,7 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 
 **Fluxos de Exceção:**
 
-**Fluxo de exceção 01(FE01): 
+**Fluxo de exceção 01(FE01):**
 
 No passo 5 do Fluxo Principal e do Fluxo Alternativo, alguma informação recolhida é inválida:
 
