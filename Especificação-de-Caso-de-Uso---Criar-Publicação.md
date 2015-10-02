@@ -25,9 +25,9 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 
 1. O leitor acessa o blog que deseja criar publicação.
 2. O leitor escolhe criar publicação colaborativa.
-3. O leitor preenche os dados da publicação.**[(RN01)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06)**
+3. O leitor preenche os dados da publicação.**[(RN06)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06)**
 4. O leitor solicita o envio dos dados.
-5. O sistema valida os dados preenchidos.**[(RN01)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06) (FE01)**
+5. O sistema valida os dados preenchidos.**[(RN06)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06) (FE01)**
 6. O sistema apresenta mensagem confirmando a criação.
 7. O caso de uso é encerrado.
 				
@@ -35,9 +35,9 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 
 1. O dono do blog ou o redator acessa o painel do blog que deseja criar uma publicação.
 2. O dono do blog ou o redator escolhe criar publicação.
-3. O dono do blog ou o redator preenche os dados da publicação.**[(RN01)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06)**
+3. O dono do blog ou o redator preenche os dados da publicação.**[(RN06)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06)**
 4. O dono do blog ou o redator solicita o envio dos dados.
-5. O sistema valida os dados preenchidos. **[(RN01)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06) (FE01)**
+5. O sistema valida os dados preenchidos. **[(RN06)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#26-regra-de-neg%C3%B3cio-06) (FE01)**
 6. O sistema apresenta mensagem confirmando a criação.
 7. O caso de uso é encerrado.
 
