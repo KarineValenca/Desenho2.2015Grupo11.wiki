@@ -42,7 +42,7 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 6. O sistema apresenta mensagem confirmando a criação.
 7. O caso de uso é encerrado.
 
-Fluxos de Exceção:
+**Fluxos de Exceção:**
 
 **Fluxo de exceção 01(FE01):**
 
