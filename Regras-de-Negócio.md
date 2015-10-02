@@ -78,6 +78,20 @@ Categoria|-|-|Sim|Não
 
 Tabela 4. Regra de negócio 05
 
+###<a name="rn06">2.6 Regra de negócio 06
+Preenchimento de formulário de informações da publicação.
+
+A tabela a seguir apresenta os campos a serem preenchidos.
+
+Campo|Formato|Valores|Obrigatoriedade|Unicidade
+-----|-------|-------|---------------|---------
+ID-|Automático e não editável|Sim|Sim
+Título da Publicação|-|-|Sim|Não
+Data Criação|DD/MM/YYYY|Automático|Sim|Não
+Categoria|-|-|Sim|Não
+Conteúdo da Publicação|-|-|Sim|Não
+
+Tabela 4. Regra de negócio 06
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
 
