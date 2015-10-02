@@ -9,3 +9,7 @@
 * [Especificação de caso de uso - Excluir Blog](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Excluir-Blog)
 
 * [Especificação de caso de uso - Criar Publicação](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso---Criar-Publica%C3%A7%C3%A3o)
+
+* [Especificação de caso de uso - Alterar Publicação] 
+
+* [Especificação de caso de uso - Excluir Publicação](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso---Alterar-Publica%C3%A7%C3%A3o)
