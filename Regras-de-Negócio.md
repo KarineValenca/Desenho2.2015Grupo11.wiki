@@ -8,6 +8,7 @@ Data|Versão|Envolvidos|Descrição
 07/09|0.1|João, Karine, Murilo|Criada estrutura inicial do documento, inseridos itens 1 e 2
 10/09|0.2|Karine, Murilo|Inserida regra de negócio 4
 28/09|0.3|Karine, Murilo|Inserida regra de negócio 5
+02/09|0.4|Karine, Murilo|Inserida regra de negócio 6, 7, 8
 
 ##1. Introdução
 Esse documento tem por objetivo	definir as regras de negócio cabíveis ao negócio.
@@ -109,6 +110,17 @@ Categoria|-|-|Sim|Não|
 Conteúdo da Publicação|-|-|Sim|Não
 
 Tabelo 5. Regra de negócio 08
+
+###<a name="rn09">2.9 Regra de negócio 09 
+
+O leitor só pode excluir publicações que ainda não foram aceitas pelo dono do blog.
+
+
+###<a name="rn10">2.10 Regra de negócio 10
+
+Caso o utilizador seja um dono do blog, ele pode excluir qualquer publicação feita no blog, se for redator, ele só pode excluir publicações próprias.
+
+
 
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
