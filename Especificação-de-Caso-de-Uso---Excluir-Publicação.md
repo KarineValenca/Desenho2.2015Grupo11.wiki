@@ -23,18 +23,18 @@ Utilizador
 
 1. O leitor acessa o blog que deseja excluir uma publicação.
 2. O leitor escolhe a opção de visualizar as suas sugestões de publicações.
-3. O leitor escolhe a publicação que deseja excluir.(RN02)
+3. O leitor escolhe a publicação que deseja excluir.**[(RN09)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#29-regra-de-neg%C3%B3cio-09)**
 4. O sistema apresenta uma mensagem de confirmação.
-5. O leitor confirma a escolha.(FE01)
+5. O leitor confirma a escolha.**(FE01)**
 6. O caso de uso é encerrado.
 
 **Fluxo Alternativo 1(Exclusão pelo dono do blog ou redator):**
 
 1. O dono do blog ou o redator acessa o painel do blog que deseja excluir uma publicação.
 2. O dono do blog ou o redator escolhe a publicação que ele deseja excluir.
-3. O dono do blog ou o redator escolhe excluir publicação. (RN01)
+3. O dono do blog ou o redator escolhe excluir publicação.**[(RN10)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#210-regra-de-neg%C3%B3cio-10)**
 4. O sistema apresenta solicita a confirmação da escolha.
-5. O dono do blog ou o redator confirma a escolha(FE02)
+5. O dono do blog ou o redator confirma a escolha.**(FE02)**
 6. O caso de uso é encerrado.
 
 **Fluxos de Exceção:**
