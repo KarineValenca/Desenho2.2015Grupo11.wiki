@@ -61,5 +61,6 @@ No passo 5 do Fluxo Alternativo ou no 6 passo do Fluxo Principal, alguma informa
 3. O caso de uso volta ao passo 3 do Fluxo Alternativo ou passo 4 do Fluxo Principal.
 
 **Pós-condições:**
+
 O leitor é redirecionado para a página principal do blog em que a publicação esta ou será lançada.
 
