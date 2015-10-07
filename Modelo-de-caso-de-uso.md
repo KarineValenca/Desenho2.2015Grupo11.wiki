@@ -123,7 +123,7 @@ A publicação foi contida ao Blog(composição criada).
 
 **Pós-condições:**  Uma instância publicação da Publicação foi criada(criação da instância).
 
-publicacao.quantGostei é incrementada(modificação dos atributos).
+publicacao.quantGostei é incrementada(modificação do atributo).
 
 
 ###<a name="op03"></a>**5.3 Operação:** convidarRedator(emailRedator, idBlog)
@@ -131,6 +131,7 @@ publicacao.quantGostei é incrementada(modificação dos atributos).
 **Referências cruzadas:** Caso de Uso: “Convidar Redator”
 
 **Pré-condições:** O Utilizador já foi identificado;  O  Utilizador é Dono do Blog; O possível Redator já deve possuir perfil cadastrado no sistema.
+
 
 **Pós-condições:** Uma instância redator do Redator foi criada(criação da instância).
 Uma instância blog do Blog foi criada(criação da instância).
