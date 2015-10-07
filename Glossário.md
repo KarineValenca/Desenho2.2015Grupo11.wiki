@@ -53,7 +53,7 @@ Tempo defindo pela equipe para a realização de uma lista de tarefas.
 
 ###<a name="stakeholder"></a>Stakeholder
 É uma pessoa ou grupo que possui interesse, participação, investimento ou ações em uma determinada empresa ou negócio.
-[(11)(http://www.portal-administracao.com/2014/07/stakeholders-significado-classificacao.html)
+[(11)](http://www.portal-administracao.com/2014/07/stakeholders-significado-classificacao.html)
 
 
 
