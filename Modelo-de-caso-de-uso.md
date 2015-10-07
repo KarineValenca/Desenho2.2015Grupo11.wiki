@@ -134,6 +134,7 @@ publicacao.quantGostei é incrementada(modificação do atributo).
 
 
 **Pós-condições:** Uma instância redator do Redator foi criada(criação da instância).
+
 Uma instância blog do Blog foi criada(criação da instância).
 
 
