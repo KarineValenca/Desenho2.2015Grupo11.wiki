@@ -8,6 +8,7 @@ Data|Versão|Envolvidos|Descrição
 07/09|0.2|Murilo, João e Karine|Criada a Seção 3, refinamento da seção 2 e criação da seção 4
 12/09|1.0|Karine, Murilo|Alterada disposição dos itens e refinado alguns caso de uso.
 21/09|1.1|Karine|Alterado o diagrama, inserido papel leitor
+07/10|1.2|Karine|Alterada as pós condições dos contratos de operação.
 
 ##1. Introdução
 Esse documento trás um modelo das funções pretendidas no sistema, uma descrição resumida dessas funções e uma descrição dos atores envolvidos.
@@ -109,7 +110,10 @@ Essa seção visa clarear as operações declaradas no [diagrama de sequência](
 
 **Pré-condições:** O Utilizador já foi identificado como Dono do blog; 
 
-**Pós-condições:** Uma nova publicação foi lançada no Blog; A publicação foi agregada ao Blog(agregação criada)
+**Pós-condições:** Uma instância blog do Blog  foi criada(criação da instância).
+
+A publicação foi contida ao Blog(composição criada).
+
 
 ###<a name="op02"></a>**5.2 Operação:** avaliarPublicação(idPublicação, nota)
 
@@ -117,7 +121,9 @@ Essa seção visa clarear as operações declaradas no [diagrama de sequência](
 
 **Pré-condições:** O Utilizador avaliador já foi identificado;  
 
-**Pós-condições:** Uma nova avaliação foi lançada na publicação já identificada na operação “vizualizarPublicação()”; A quantidade de gostei da publicação é atualizada;
+**Pós-condições:**  Uma instância publicação da Publicação foi criada(criação da instância).
+
+publicacao.quantGostei é incrementada(modificação dos atributos).
 
 
 ###<a name="op03"></a>**5.3 Operação:** convidarRedator(emailRedator, idBlog)
@@ -126,7 +132,10 @@ Essa seção visa clarear as operações declaradas no [diagrama de sequência](
 
 **Pré-condições:** O Utilizador já foi identificado;  O  Utilizador é Dono do Blog; O possível Redator já deve possuir perfil cadastrado no sistema.
 
-**Pós-condições:** Um novo convite foi lançado a um Redator já identificado pelo parâmetro e-mail; 
+**Pós-condições:** Uma instância redator do Redator foi criada(criação da instância).
+Uma instância blog do Blog foi criada(criação da instância).
+
+
 
 
 ##6. Referências
