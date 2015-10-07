@@ -32,7 +32,7 @@ No contexto utilizado (framework de descrição de problema), o significado de f
 Linguagem de programação orientada a objetos desenvolvida em 90 na empresa Sun Microsystems.[[6](https://pt.wikipedia.org/wiki/Java_(linguagem_de_programa%C3%A7%C3%A3o)]
 
 ###MySQL
-Sistema de gerenciamento de banco de dados que utiliza a linguagem SQL(Linguagem de Consulta Estruturada).[[7]](https://pt.wikipedia.org/wiki/MySQL)
+Sistema de gerenciamento de banco de dados que utiliza a linguagem SQL(Linguagem de Consulta Estruturada).[[7](https://pt.wikipedia.org/wiki/MySQL)]
 
 ###<a name="open"></a>Open-Source
 Aplicação que garante: distribuição livre; inclusão de seu código fonte e distribuição de sua forma compilada; permitir trabalhos derivados; manter a integridade do autor do código fonte; a não discriminazação contra pessoas ou grupos; a não discriminação contra áreas de atuação; a distribuição da licença; que sua licença não específica a um produto; que sua licença não restrinja outros programas; que sua licença seja neutra em relação a tecnologia.
