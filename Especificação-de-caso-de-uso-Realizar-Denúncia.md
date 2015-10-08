@@ -46,11 +46,11 @@ Para realizar esse caso de uso, é necessário que o utilizador esteja devidamen
 
 **Fluxo de Exceção 01 (FE01):**
 
-No passo 4 do fluxo principal, o utilizador decide mudar de ideia em relação ao seu cadastro:
+No passo 5 do Fluxo Principal e no passo 6 do Fluxo Alternativo, alguma informação recolhida é inválida:
 
-1. O utilizador escolhe cancelar seu cadastro.
-2. O caso de uso é encerrado.
-
+1. O sistema apresenta uma mensagem informando a ocorrência.
+2. O utilizador confirma que visualizou a mensagem
+3. O caso de uso volta ao passo 3 do Fluxo Principal e ao passo 4 do Fluxo Alternativo.
 
 **Pós-condições:**
 
