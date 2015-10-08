@@ -109,7 +109,7 @@ Título da Publicação|-|-|Sim|Não
 Categoria|-|-|Sim|Não|
 Conteúdo da Publicação|-|-|Sim|Não
 
-Tabelo 5. Regra de negócio 08
+Tabela 5. Regra de negócio 08
 
 ###<a name="rn09">2.9 Regra de negócio 09 
 
