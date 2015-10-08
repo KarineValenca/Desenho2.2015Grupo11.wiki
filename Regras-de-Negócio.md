@@ -122,7 +122,7 @@ Caso o utilizador seja um dono do blog, ele pode excluir qualquer publicação f
 
 ###<a name="rn11">2.11 Regra de negócio 11
 
-Preenchimento de formulário de identificação de informações da publicação.
+Preenchimento de formulário de dados da denúncia.
 
 A tabela a seguir apresenta os campos a serem preenchidos.
 
