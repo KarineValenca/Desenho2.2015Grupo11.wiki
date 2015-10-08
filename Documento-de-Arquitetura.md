@@ -52,4 +52,4 @@ O ContributeBlog é uma aplicações web, portanto necessita estar posicionado e
 
 1. #Visão de Implementação
 Essa seção fornece uma visão geral do modelo de implementação e da organização em termos de componentes do sistema.
-1. 1. #Visão Geral
+ 1. ##Visão Geral
