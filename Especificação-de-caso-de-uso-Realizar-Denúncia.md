@@ -1,0 +1,57 @@
+##_ConTributeBlog_
+
+##Histórico de Versão
+Data|Versão|Envolvidos|Descrição
+----|------|----------|---------
+06/10|0.1|Murilo|Criação do documento; Especificação do caso de uso 11.
+
+#1. Detalhamento de caso de uso 11 - Realizar Denúncia
+**Descrição:**
+
+Esse caso de uso permite ao utilizador do blog realizar denúncia, sobre publicação e blogs.
+    
+**Ator Principal:**
+
+Utilizador do blog.
+
+**Pré-condicões:**
+
+Para realizar esse caso de uso, é necessário que o utilizador esteja devidamente autenticado no sistema.
+
+
+**Fluxo principal (Utilizador Denunciando Blog):**
+
+1. O utilizador acessa o blog que deseja denunciar.
+2. O utilizador seleciona realizar denuncia.
+3. O sistema apresenta um formulário de preenchimento de dados da denuncia.**[(RN0x)]()**
+4. O utilizador preenche os dados.
+5. O sistema valida as informações preenchidas. **(FE01)[(RN0y)]()**
+6. O sistema apresenta mensagem confirmando a criação.
+7. O caso de uso é encerrado.
+
+
+**Fluxo Alternativo (Utilizador Denunciando Publicação):**
+
+1. O utilizador acessa o blog em que a publicação está.
+2. O utilizador identifica a publicação.
+3. O utilizador seleciona realizar denuncia, na publicacão.
+4. O sistema apresenta um formulário de preenchimento de dados da denuncia.**[(RN0x)]()**
+5. O utilizador preenche os dados.
+6. O sistema valida as informações preenchidas. **(FE01) [(RN0y)]()**
+7. O sistema apresenta mensagem confirmando a criação.
+8. O caso de uso é encerrado.
+
+
+**Fluxos de Exceção:**
+
+**Fluxo de Exceção 01 (FE01):**
+
+No passo 4 do fluxo principal, o utilizador decide mudar de ideia em relação ao seu cadastro:
+
+1. O utilizador escolhe cancelar seu cadastro.
+2. O caso de uso é encerrado.
+
+
+**Pós-condições:**
+
+Não se aplica. 
