@@ -34,7 +34,9 @@ Implementação do caso de uso Realizar Login|23/09|27/09|Toda a equipe
 Nessa seção estão descritos os recursos humanos a serem utilizados nessa iteração:
 
 **João Henrique** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
+
 **Karine** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
+
 **Murilo** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
 ###4. Casos de Uso
@@ -50,8 +52,8 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 ###6. Planejamento da próxima iteração
 Para a próxima iteração, as atividades a serem realizadas são:
 
-*Refinar os documentos já desenvolvidos.
-*Implementar os casos de uso Criar Blog  e Excluir Blog.
+* Refinar os documentos já desenvolvidos.
+* Implementar os casos de uso Criar Blog  e Excluir Blog.
 
-7. Referências
+##7. Referências
 [1] http://www.wthreex.com/rup/process/artifact/ar_sadoc.htm
