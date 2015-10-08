@@ -7,10 +7,8 @@ O controlador interpreta as entradas externas fornecidas pelo usuário e mapeia 
 #Metas e restrições da Arquitetura
 
 O ConTributeBlog tem por objetivo ser um sistema de blogs que permite aos usuários compartilhar conteúdos de forma colaborativa. Por isso, o sistema deverá ser web garantindo que qualquer pessoa com acesso a internet possa utilizar o sistema. Além disso, a arquitetura do sistema deve ser implementada de modo a permitir a evolução e manutenção do sistema.
-
 	Abaixo, estão listados os requisitos que devem ser considerados para a arquitetura do sistema:
-
-	 **Segurança:** o sistema deve impedir que usuários não autorizados tenham acesso a dados e funcionalidades restritas. 
+        **Segurança:** o sistema deve impedir que usuários não autorizados tenham acesso a dados e funcionalidades restritas. 
 	 **Disponibilidade:** O sistema deverá estar disponível 24 horas por dia e 7 dias por semana.
 	 **Suportabilidade:** O sistema deverá funcionar em navegadores web com html5.
 	 **Implementação:** O sistema deverá ser um sistema web, implementado em java 8 e deve utilizar o Banco de dados relacional MySQL.
