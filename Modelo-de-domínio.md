@@ -5,6 +5,7 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 09/09|0.1|Karine, João|Criação da estrutura inicial do documento, e finalizada primeira versão do documento.
 12/09|0.2|Karine|Atualização do diagrama
+08/10|0.3|Karine|Atualização do diagrama
 
 ##1. Introdução
 Esse documento tem por objetivo apresentar o modelo de domínio. A finalidade desse modelo é apresentar os produtos e eventos importantes para o domínio do negócio, detalhar uma entidade de negócio e comparar formalmente os resultados da modelagem de objeto com a visão dos envolvidos. [1]
@@ -28,7 +29,7 @@ Esse domínio diz respeito aos comentários de uma publicação que são feitos 
 Esse domínio diz respeito às denúncias feitas pelo utilizador a um blog ou a uma publicação. Se relaciona com utilizador, uma denúncia é feita por um utilizador; com publicação, uma denúncia pertence a uma publicação; e com blog, uma denúncia pertence a um blog.
 	
 ##3. Diagrama de domínio
-![](https://lh5.googleusercontent.com/cqtZU_ax7xMvTIl_VRyVvb4wbV9una1TBJ6TJ0zPeEx7GSR6bx3ElkxeKBOB9tf6H_gI5uQbvfngwrVeJTk-zXWZ_fn-o65-mQI40LHt4toLnEx4nYFhEQcS8fuyOciYRunOmNo2)
+![](http://3.bp.blogspot.com/-B74PvOFstOM/VhbJvN8nPyI/AAAAAAAAAGk/rfi2TKe_50M/s1600/Modelo%2Bdom%25C3%25ADnio.png)
 Imagem 1. Diagrama de Domínio. Fonte: Autor
 
 ##4. Referências
