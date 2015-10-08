@@ -1,9 +1,9 @@
 ###Histórico de Versão
 **Data**|**Versão**|**Envolvidos**|**Descrição**
 --------|----------|--------------|-------------
-29/09|0.1|Karine, Leonardo, Murilo|Iniciação do documento; Criação da estrutura inicial do documento. Inserida seção 3 e 4.
-31/08|0.2|João, Karine, Murilo|Criação da seção 2, 5,6,7 e 8. Refinamento Seções 3 e 4..
-01/09|0.3|João, Karine, Murilo|Refinamente seções 5 e 6.
+23/09|0.1|Karine, Leonardo, Murilo|Iniciação do documento; Criação da estrutura inicial do documento. Inserida seção 3 e 4.
+30/09|0.2|João, Karine, Murilo|Criação da seção 2, 5,6,7 e 8. Refinamento Seções 3 e 4..
+05/10|0.3|João, Karine, Murilo|Refinamente seções 5 e 6.
 
 #Documento de Arquitetura
 
@@ -12,14 +12,14 @@ arquitetural para ser aplicado ao desenvolvimento do sistema Contribute, bem com
 reunir todas as informações necessárias ao controle das atividades de Arquitetura, oferecendo
 uma visão macro dos requisitos arquiteturais e não funcionais para suportar. 
 
-
-#Representação da Arquitetura
+##Representação da Arquitetura
 Para o desenvolvimento do ConTributeBlog foi considerado o padrão arquitetural MVC(Model - View - Controller), que trás uma quebra na aplicação em três camadas, de modelo, de visualização e controladora.
 
-[Imagem]
+![](http://imageshack.com/a/img911/1876/sBROmN.png)
+
 O controlador interpreta as entradas externas fornecidas pelo usuário e mapeia essas ações em comandos que são enviados para a camada Modelo ou para a camada de visualização. Uma vez que isso foi feito a modelo responde solicitações sobre seu estado e responde a instruções para mudar de estado. Por fim a camada de visualização apresenta informações aos usuários através de combinações visuais e textuais, na visão não é possível entender como é feita a geração da informação.
 
-#Metas e restrições da Arquitetura
+##Metas e restrições da Arquitetura
 
 O ConTributeBlog tem por objetivo ser um sistema de blogs que permite aos usuários compartilhar conteúdos de forma colaborativa. Por isso, o sistema deverá ser web garantindo que qualquer pessoa com acesso a internet possa utilizar o sistema. Além disso, a arquitetura do sistema deve ser implementada de modo a permitir a evolução e manutenção do sistema.
 	Abaixo, estão listados os requisitos que devem ser considerados para a arquitetura do sistema:
@@ -37,6 +37,7 @@ Nessa seção, está descrito os elementos de design que são importantes para a
 ##Visão Geral
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
+![](http://imageshack.com/a/img909/2035/pnVIJN.png)
 
 
 ##Padrões de Projeto usados no projeto
@@ -53,7 +54,7 @@ O sistema Contribute apresenta três camadas de aplicação que são desenvolvid
 1. **Camada e Integração:** Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
 1. **Camada de Persistência:** Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio, e separar todo tipo de SQL ou linguagens padrões de banco de dados, da camada de negocio. Padrão de Projeto utilizado (Singleton, Data Access Object).
 
-#Tecnologias Adotadas
+##Tecnologias Adotadas
 1. **Camada de Apresentação:** JSP, CSS, JavaScript, Bootstraap.
 1. **Camada de Negócios:** Modelo de classes Java, onde suas funções serão implementadas de acordo com as regras de negócio.
 1. **Camadas de Integração:** Uso das tecnologia Java de Servlet 3.0 com Notations.
