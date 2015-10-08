@@ -92,7 +92,7 @@ Data Criação|DD/MM/YYYY|Automático|Sim|Não
 Categoria|-|-|Sim|Não
 Conteúdo da Publicação|-|-|Sim|Não
 
-Tabela 4. Regra de negócio 06
+Tabela 5. Regra de negócio 06
 
 ###<a name="rn07">2.7 Regra de negócio 07
 O sistema deve mostrar para o leitor do sistema a opção de "Alterar Publicação" apenas em publicações que não foram aceitas.
@@ -109,7 +109,7 @@ Título da Publicação|-|-|Sim|Não
 Categoria|-|-|Sim|Não|
 Conteúdo da Publicação|-|-|Sim|Não
 
-Tabela 5. Regra de negócio 08
+Tabela 6. Regra de negócio 08
 
 ###<a name="rn09">2.9 Regra de negócio 09 
 
@@ -120,8 +120,20 @@ O leitor só pode excluir publicações que ainda não foram aceitas pelo dono d
 
 Caso o utilizador seja um dono do blog, ele pode excluir qualquer publicação feita no blog, se for redator, ele só pode excluir publicações próprias.
 
+###<a name="rn11">2.11 Regra de negócio 11
 
+Preenchimento de formulário de identificação de informações da publicação.
 
+A tabela a seguir apresenta os campos a serem preenchidos.
+
+Campo|Formato|Valores|Obrigatoriedade|Unicidade
+-----|-------|-------|---------------|---------
+idDenuncia|Int|Automático|Sim|Sim
+data|Date|Automático|Sim|Não|
+conteudo|String|-|Sim|Não
+idUtilizador|Int|Automático|Sim|Não
+
+Tabela 7. Regra de negócio 11
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
 
