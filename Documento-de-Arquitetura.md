@@ -19,7 +19,7 @@ Para definir os casos de uso que serão o foco em cada sprint do projeto, é nec
 
 1. #Visão Lógica
 Nessa seção, está descrito os elementos de design que são importantes para a arquitetura do sistema. Está descrito a organização do projeto em pacotes lógicos.
-1. 1. ##Visão Geral
+ 1. ##Visão Geral
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
 
