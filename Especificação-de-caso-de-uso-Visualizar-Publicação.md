@@ -29,9 +29,9 @@ Não se Aplica.
 
 **Fluxo Alternativo (O redator e dono do blog visualizando publicações no painel administrativo):**
 
-1. O utilizador acessa o seu blog que deseja visualizar publicações.
-2. O utilizador seleciona Ir ao  painel administrativo no sistema.
-3. O utilizador é autenticado pelo sistema. **(FE01) [(RN04)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#24-regra-de-neg%C3%B3cio-04)**
+1. O utilizador é autenticado pelo sistema. **(FE01) [(RN04)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#24-regra-de-neg%C3%B3cio-04)**
+2. O sistema redireciona para o painel administrativo do perfil.
+3. O utilizador seleciona ir ao  painel administrativo do blog que desejar.
 4. O sistema direciona para a página administrativa do blog.**(FE02)**
 5. O redator ou o dono do blog seleciona listar publicações.
 6. O sistema apresenta lista de publicações do blog.
