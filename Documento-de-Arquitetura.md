@@ -17,9 +17,9 @@ O ConTributeBlog tem por objetivo ser um sistema de blogs que permite aos usuár
 Para definir os casos de uso que serão o foco em cada sprint do projeto, é necessário analisar as necessidades dos clientes e também buscar as funcionalidades que definem a arquitetura do software. O ConTributeBlog não possuí nenhum cliente, então para priorizar os casos de uso, o único atributo a ser considerado foi as funcionalidades que definem a arquitetura. 
 	Para tanto, para a primeira sprint do projeto, o caso de uso priorizado foi o [Mater Perfil](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Manter-Perfil). As outras sprints seguirão a mesma lógica na escolha. Os planos iterativos podem ser encontrados nesse [aqui](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Planos-de-itera%C3%A7%C3%A3o)
 
-#Visão Lógica
+1. #Visão Lógica
 Nessa seção, está descrito os elementos de design que são importantes para a arquitetura do sistema. Está descrito a organização do projeto em pacotes lógicos.
-##Visão Geral
+1. 1. ##Visão Geral
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
 
