@@ -13,21 +13,30 @@ Esse documento tem por objetivo apresentar o modelo de domínio. A finalidade de
 ##2. Unidades organizacionais
 Nessa seção, as unidades organizacionais(domínios) serão apresentadas e as relações entre elas serão descritas.[2]
 
-###2.1 Utilizador
-Esse domínio diz respeito à todos os usuários do sistema. Assim, está englobado o dono do blog, o redator e o leitor. Se relaciona com comentários, o utilizador pode fazer muitos comentários; com publicação, ele pode publicar muitas publicações; com blog, ele pode possuir vários blogs; e com denúncias, ele fazer várias denúncias
+###2.1 Dono do blog
+Esse domínio diz respeito à um Utilizador que possuí um blog no sistema. Se relaciona com blog, ele pode ter vários blogs; e com a publicação, ele pode escrever várias publicações.
 
-###2.2 Blog
-Esse domínio diz respeito aos blog criados pelo utilizador. Se relaciona com utilizador, ele pode ter vários utilizadores; com publicação, ele pode ter várias publicações; e com denúncias, ele pode ter várias denúncias.
+###2.2 Redator
+Esse domínio diz respeito à um Utilizador que possuí direito de publicar em um Blog sem necessidade de autorização. Se relaciona com Blog, ele pode trabalhar em um blog; e com publicação, ele pode publicar várias publicações.
 
-###2.3 Publicação
-Esse domínio diz respeito às publicações que estão em um blog e são feitas por um utilizador. Se relaciona com o utilizador, uma publicação pertence a um utilizador; com blog, uma publicação pertence a um blog; com comentário, uma publicação pode ter vários comentários; e com denúncia, uma publicação pode ter várias denúncias.
+###2.3 Leitor
+Esse domínio diz respeito à um Utilizador que acessa o blog e pode sugerir uma publicação colaborativa. Se relaciona com publicação, ele pode criar sugerir várias publicações; com comentário, ele pode fazer vários comentários; e com denúncia, ele pode fazer muitas denúncias.
 
-###2.4 Comentário
-Esse domínio diz respeito aos comentários de uma publicação que são feitos por utilizadores. Se relaciona com utilizador, um comentário pertence a um utilizador; e com  publicação, um comentário pertence a uma publicação.
+###2.4 Blog
+Esse domínio diz respeito aos blog criados pelo Dono do Blog. Se relaciona com Dono do Blog, ele pode ter somente um Dono; com publicação, ele pode ter várias publicações; com redator, ele pode ter vários redatores; com administrador, um blog é administrado por um administrador; e com denúncias, ele pode ter várias denúncias.
 
-###2.5 Denúncia
-Esse domínio diz respeito às denúncias feitas pelo utilizador a um blog ou a uma publicação. Se relaciona com utilizador, uma denúncia é feita por um utilizador; com publicação, uma denúncia pertence a uma publicação; e com blog, uma denúncia pertence a um blog.
-	
+###2.5 Publicação
+Esse domínio diz respeito às publicações que estão em um blog e são feitas por um utilizador. Se relaciona com todos utilizadores, uma publicação pertence a um utilizador; com blog, uma publicação pertence a um blog; com comentário, uma publicação pode ter vários comentários; com denúncia, uma publicação pode ter várias denúncias; e com administrador, uma publicação é administrada por um administrador;
+
+###2.6 Comentário
+Esse domínio diz respeito aos comentários de uma publicação que são feitos por leitores. Se relaciona com leitor, um comentário pertence a um leitor; e com  publicação, um comentário pertence a uma publicação.
+
+###2.7 Denúncia
+Esse domínio diz respeito às denúncias feitas pelo leitor a um blog ou a uma publicação. Se relaciona com leitor, uma denúncia é feita por um leitor; com publicação, uma denúncia pertence a uma publicação; e com blog, uma denúncia pertence a um blog.
+
+###2.8 Administrador
+Esse domínio diz respeito a um tipo especial de Utilizador que faz o controle dos blogs e das publicações. Se relaciona com blog, um administrador gerencia vários blogs; e com publicação, um administrador gerencia várias publicações.
+
 ##3. Diagrama de domínio
 ![](http://3.bp.blogspot.com/-B74PvOFstOM/VhbJvN8nPyI/AAAAAAAAAGk/rfi2TKe_50M/s1600/Modelo%2Bdom%25C3%25ADnio.png)
 Imagem 1. Diagrama de Domínio. Fonte: Autor
