@@ -29,7 +29,7 @@ Tem como objetivo facilitar a identificação das causas dos problemas que devem
 No contexto utilizado (framework de descrição de problema), o significado de framework se refere a uma estrutura de trabalho para descrever problemas. É chamado de framework, pois é um padrão muito utilizado na descrição dos problemas.
 
 ###Java
-Linguagem de programação orientada a objetos desenvolvida em 90 na empresa Sun Microsystems. [(6)](https://pt.wikipedia.org/wiki/Java_(linguagem_de_programa%C3%A7%C3%A3o)
+Linguagem de programação orientada a objetos desenvolvida em 90 na empresa Sun Microsystems.[(6)](https://pt.wikipedia.org/wiki/Java_(linguagem_de_programa%C3%A7%C3%A3o))
 
 ###MySQL
 Sistema de gerenciamento de banco de dados que utiliza a linguagem SQL(Linguagem de Consulta Estruturada).[(7)](https://pt.wikipedia.org/wiki/MySQL)
