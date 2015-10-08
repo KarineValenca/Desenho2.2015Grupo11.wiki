@@ -12,17 +12,17 @@ Esse caso de uso permite ao utilizador visualizar as publicações.
     
 **Ator Principal:**
 
-Utilizador do blog.
+Leitor do blog.
 
 **Pré-condicões:**
 
 Não se Aplica.
 
 
-**Fluxo principal (Utilizador visualizando o corpo de um publicação):**
+**Fluxo principal (Leitor visualizando o corpo de um publicação):**
 
-1. O utilizador acessa o blog que deseja visualizar publicação.
-2. O utilizador seleciona a publicação que deseja visualizar.
+1. O leitor acessa o blog que deseja visualizar publicação.
+2. O leitor seleciona a publicação que deseja visualizar.
 3. O sistema apresenta o conteúdo da publicação escolhida.
 4. O caso de uso é encerrado.
 
