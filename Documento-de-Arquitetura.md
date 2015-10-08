@@ -10,10 +10,10 @@ O ConTributeBlog tem por objetivo ser um sistema de blogs que permite aos usuár
 
 	Abaixo, estão listados os requisitos que devem ser considerados para a arquitetura do sistema:
 
-	* **Segurança:** o sistema deve impedir que usuários não autorizados tenham acesso a dados e funcionalidades restritas. 
-	* **Disponibilidade:** O sistema deverá estar disponível 24 horas por dia e 7 dias por semana.
-	* **Suportabilidade:** O sistema deverá funcionar em navegadores web com html5.
-	* **Implementação:** O sistema deverá ser um sistema web, implementado em java 8 e deve utilizar o Banco de dados relacional MySQL.
+	 **Segurança:** o sistema deve impedir que usuários não autorizados tenham acesso a dados e funcionalidades restritas. 
+	 **Disponibilidade:** O sistema deverá estar disponível 24 horas por dia e 7 dias por semana.
+	 **Suportabilidade:** O sistema deverá funcionar em navegadores web com html5.
+	 **Implementação:** O sistema deverá ser um sistema web, implementado em java 8 e deve utilizar o Banco de dados relacional MySQL.
 
 #Versão de Casos de Uso
 Para definir os casos de uso que serão o foco em cada sprint do projeto, é necessário analisar as necessidades dos clientes e também buscar as funcionalidades que definem a arquitetura do software. O ConTributeBlog não possuí nenhum cliente, então para priorizar os casos de uso, o único atributo a ser considerado foi as funcionalidades que definem a arquitetura. 
