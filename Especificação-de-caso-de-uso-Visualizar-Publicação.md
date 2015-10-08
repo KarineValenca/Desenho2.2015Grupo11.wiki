@@ -30,10 +30,10 @@ Não se Aplica.
 **Fluxo Alternativo (O redator e dono do blog visualizando publicações no painel administrativo):**
 
 1. O utilizador é autenticado pelo sistema. **(FE01) [(RN04)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#24-regra-de-neg%C3%B3cio-04)**
-2. O sistema redireciona para o painel administrativo do perfil.
-3. O utilizador seleciona ir ao  painel administrativo do blog que desejar.
-4. O sistema direciona para a página administrativa do blog.**(FE02)**
-5. O redator ou o dono do blog seleciona listar publicações.
+2. O sistema redireciona para o painel administrativo do perfil do utilizador.
+3. O dono do blog ou o redator seleciona ir ao painel administrativo de um de seus blogs que estão listados.
+4. O sistema direciona para a página administrativa do blog.
+5. O dono do blog ou o redator seleciona listar publicações.
 6. O sistema apresenta lista de publicações do blog.
 7. O caso de uso é encerrado.
 
@@ -42,19 +42,11 @@ Não se Aplica.
 
 **Fluxo de Exceção 01 (FE01):**
 
-No passo 3 do Fluxo Alternativo, alguma informação recolhida é inválida:
+No passo 1 do Fluxo Alternativo, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência.
 2. O utilizador confirma que visualizou a mensagem
-3. O caso de uso volta ao passo 3 do Fluxo Alternativo.
-
-**Fluxo de Exceção 02 (FE02):**
-
-No passo 4 do Fluxo Alternativo, o utilizador autenticado não é dono do blog e nem redator:
-
-1. O sistema apresenta uma mensagem informando a ocorrência.
-2. O utilizador confirma que visualizou a mensagem
-3. O caso de uso volta ao passo 2 do Fluxo Alternativo.
+3. O caso de uso volta ao passo 1 do Fluxo Alternativo.
 
 **Pós-condições:**
 
