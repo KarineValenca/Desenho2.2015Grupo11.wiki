@@ -1,4 +1,19 @@
-# Representação da Arquitetura
+###Histórico de Versão
+**Data**|**Versão**|**Envolvidos**|**Descrição**
+--------|----------|--------------|-------------
+29/09|0.1|Karine, Leonardo, Murilo|Iniciação do documento; Criação da estrutura inicial do documento. Inserida seção 3 e 4.
+31/08|0.2|João, Karine, Murilo|Criação da seção 2, 5,6,7 e 8. Refinamento Seções 3 e 4..
+01/09|0.3|João, Karine, Murilo|Refinamente seções 5 e 6.
+
+#Documento de Arquitetura
+
+A finalidade do Documento de Arquitetura é definir um modelo
+arquitetural para ser aplicado ao desenvolvimento do sistema Contribute, bem como
+reunir todas as informações necessárias ao controle das atividades de Arquitetura, oferecendo
+uma visão macro dos requisitos arquiteturais e não funcionais para suportar. 
+
+
+#Representação da Arquitetura
 Para o desenvolvimento do ConTributeBlog foi considerado o padrão arquitetural MVC(Model - View - Controller), que trás uma quebra na aplicação em três camadas, de modelo, de visualização e controladora.
 
 [Imagem]
