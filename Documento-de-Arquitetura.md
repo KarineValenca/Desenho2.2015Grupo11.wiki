@@ -47,7 +47,7 @@ O sistema Contribute apresenta três camadas de aplicação que são desenvolvid
 #Visão de Implantação
 O ContributeBlog é uma aplicações web, portanto necessita estar posicionado em um servidor que possa responder as requisições de outras máquinas no acesso ao software. Portanto obedecerá a regra cliente/servidor, além disso o servidor participa estabelecendo a comunicação com uma base de dados Apache. Essa comunicação é feita através da linguagem SQL, que já é um padrão de uso da equipe durante desenvolvimentos e o padrão escolhido na definição arquitetural.
 
-1. **Segurança**
+1. **Segurança: **
 A aplicação deverá estar organizada de forma a conseguir separar fisicamente a interface das camadas de Negocio, Serviço, e Persistência. Buscando assim, dar uma maior segurança a aplicação.
-1. **Manutenibilidade**
+1. **Manutenibilidade: **
 A aplicação deverá estar nas melhores práticas de implementação para que as manutenções sejam feitas de forma breve, e também se adequando e suportando novos ambientes
