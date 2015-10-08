@@ -3,7 +3,7 @@
 ##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
-06/10|0.1|Murilo e João|Iniciação do documento; Especificação do caso de uso 08.
+06/10|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 08.
 
 #1. Detalhamento de caso de uso 08 - Visualizar Publicação
 **Descrição:**
