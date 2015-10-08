@@ -33,7 +33,7 @@ Implementar caso de uso “Manter perfil”|11/09|14/09|Toda a equipe
 
 ### 2.3 Gráfico de Gantt
 
-![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/it_04_zps6lwyzcon.png)
+![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/it_02_zpsb3ogrwir.png)
 Figura 1 - Gráfico de Gantt. Fonte: Autor.
 
 ## 3. Recursos Humanos
