@@ -49,3 +49,7 @@ O ContributeBlog é uma aplicações web, portanto necessita estar posicionado e
 
 1. **Segurança:** A aplicação deverá estar organizada de forma a conseguir separar fisicamente a interface das camadas de Negocio, Serviço, e Persistência. Buscando assim, dar uma maior segurança a aplicação.
 1. **Manutenibilidade:** A aplicação deverá estar nas melhores práticas de implementação para que as manutenções sejam feitas de forma breve, e também se adequando e suportando novos ambientes
+
+1. #Visão de Implementação
+Essa seção fornece uma visão geral do modelo de implementação e da organização em termos de componentes do sistema.
+1. 1. #Visão Geral
