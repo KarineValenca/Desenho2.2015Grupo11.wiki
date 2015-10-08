@@ -31,6 +31,10 @@ Diagrama de classe|09/09|10/09|Toda a equipe
 Diagrama de sequência|10/09|11/09|Toda a equipe
 Implementar caso de uso “Manter perfil”|11/09|14/09|Toda a equipe
 
+### 2.3 Gráfico de Gantt
+
+![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/it_02_zpsb3ogrwir.png)
+Figura 1 - Gráfico de Gantt. Fonte: Autor.
 
 ## 3. Recursos Humanos
 Nessa seção estão descritos os recursos humanos a serem utilizados nessa iteração:
