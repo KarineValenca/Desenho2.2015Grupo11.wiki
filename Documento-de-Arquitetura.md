@@ -50,7 +50,7 @@ O ContributeBlog é uma aplicações web, portanto necessita estar posicionado e
  1. **Segurança:** A aplicação deverá estar organizada de forma a conseguir separar fisicamente a interface das camadas de Negocio, Serviço, e Persistência. Buscando assim, dar uma maior segurança a aplicação.
  1. **Manutenibilidade:** A aplicação deverá estar nas melhores práticas de implementação para que as manutenções sejam feitas de forma breve, e também se adequando e suportando novos ambientes
 
-1. #Visão de Implementação
+#Visão de Implementação
 Essa seção fornece uma visão geral do modelo de implementação e da organização em termos de componentes do sistema.
 ##Visão Geral
 O diagrama de classes auxilia a visualização das classes existentes no sistema, seus atributos e seu métodos. A partir dele, também é visível o relacionamento entre as classes e também a cardinalidade entre elas. A imagem abaixo ilustra o diagrama de classe do sistema:
