@@ -44,3 +44,11 @@ O sistema Contribute apresenta três camadas de aplicação que são desenvolvid
 1. **Camadas de Integração:** Uso das tecnologia Java de Servlet 3.0 com Notations.
 1. **Camada de Persistência:** JDBC para o MySQL, assim como o uso do DAO (Data Access Object).
 
+#Visão de Implantação
+O ContributeBlog é uma aplicações web, portanto necessita estar posicionado em um servidor que possa responder as requisições de outras máquinas no acesso ao software. Portanto obedecerá a regra cliente/servidor, além disso o servidor participa estabelecendo a comunicação com uma base de dados Apache. Essa comunicação é feita através da linguagem SQL, que já é um padrão de uso da equipe durante desenvolvimentos e o padrão escolhido na definição arquitetural.
+
+	* * Segurança
+A aplicação deverá estar organizada de forma a conseguir separar fisicamente a interface das camadas de Negocio, Serviço, e Persistência. Buscando assim, dar uma maior segurança a aplicação.
+
+        * * Manutenibilidade
+A aplicação deverá estar nas melhores práticas de implementação para que as manutenções sejam feitas de forma breve, e também se adequando e suportando novos ambientes
