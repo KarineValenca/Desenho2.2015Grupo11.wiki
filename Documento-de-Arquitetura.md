@@ -3,7 +3,7 @@
 --------|----------|--------------|-------------
 23/09|0.1|Karine, Leonardo, Murilo|Iniciação do documento; Criação da estrutura inicial do documento. Inserida seção 3 e 4.
 30/09|0.2|João, Karine, Murilo|Criação da seção 2, 5,6,7 e 8. Refinamento Seções 3 e 4..
-05/10|0.3|João, Karine, Murilo|Refinamente seções 5 e 6.
+05/10|0.3|João|Refinamente seções 5 e 6.
 
 #Documento de Arquitetura
 
@@ -48,18 +48,16 @@ Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Cont
 #Visão de Camadas
 O sistema Contribute apresenta três camadas de aplicação que são desenvolvidas com essa arquitetura, são elas:
 
-1. **Camada de Apresentação:** Camada onde encontramos todas representações visuais, onde o usuário atua diretamente.
-1. **Camada de Negócio:** contém todas as regras de negócio do sistema.
-1. **Camada e Integração:** Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
-1. **Camada de Persistência:** Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio, e separar todo tipo de SQL ou linguagens padrões de banco de dados, da camada de negocio. Padrão de Projeto utilizado (Singleton, Data Access Object).
+1. **Camada View:** Camada onde encontramos todas representações visuais, onde o usuário atua diretamente.
+1. **Camada Controller:** Contém todas as regras de negócio do sistema.Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
+1. **Camada Model/Persistence:** Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio, e separar todo tipo de SQL ou linguagens padrões de banco de dados, da camada de negocio. Padrão de Projeto utilizado (Singleton, Data Access Object).
 
 ![](http://imageshack.com/a/img631/2024/mVz74T.png)
 
 ##Tecnologias Adotadas
-1. **Camada de Apresentação:** JSP, CSS, JavaScript, Bootstraap.
-1. **Camada de Negócios:** Modelo de classes Java, onde suas funções serão implementadas de acordo com as regras de negócio.
-1. **Camadas de Integração:** Uso das tecnologia Java de Servlet 3.0 com Notations.
-1. **Camada de Persistência:** JDBC para o MySQL, assim como o uso do DAO (Data Access Object).
+1. **Camada View:** JSP, CSS, JavaScript, Bootstraap.
+1. **Camada Controller:** Modelo de classes Java, onde suas funções serão implementadas de acordo com as regras de negócio. Uso das tecnologia Java de Servlet 3.0 com Notations.
+1. **Camada de Model/Persistence:** JDBC para o MySQL, assim como o uso do DAO (Data Access Object).
 
 #Visão de Implantação
 O ContributeBlog é uma aplicações web, portanto necessita estar posicionado em um servidor que possa responder as requisições de outras máquinas no acesso ao software. Portanto obedecerá a regra cliente/servidor, além disso o servidor participa estabelecendo a comunicação com uma base de dados Apache. Essa comunicação é feita através da linguagem SQL, que já é um padrão de uso da equipe durante desenvolvimentos e o padrão escolhido na definição arquitetural.
