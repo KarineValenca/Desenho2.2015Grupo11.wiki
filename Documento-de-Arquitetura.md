@@ -26,10 +26,10 @@ O ConTributeBlog tem por objetivo ser um sistema de blogs que permite aos usuár
    1. **Segurança:** o sistema deve impedir que usuários não autorizados tenham acesso a dados e funcionalidades restritas. 
    1.  **Disponibilidade:** O sistema deverá estar disponível 24 horas por dia e 7 dias por semana.
    1.  **Suportabilidade:** O sistema deverá funcionar em navegadores web com html5.
-   1.  **Implementação:** O sistema deverá ser um sistema web, implementado em java 8 e deve utilizar o Banco de dados relacional MySQL.
+   1.  **Implementação:** O sistema deverá ser um sistema web, implementado em [java](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#java) 8 e deve utilizar o Banco de dados relacional [MySQL](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#mysql).
 
 #Visão de Casos de Uso
-Para definir os casos de uso que serão o foco em cada sprint do projeto, é necessário analisar as necessidades dos clientes e também buscar as funcionalidades que definem a arquitetura do software. O ConTributeBlog não possuí nenhum cliente, então para priorizar os casos de uso, o único atributo a ser considerado foi as funcionalidades que definem a arquitetura. 
+Para definir os casos de uso que serão o foco em cada [sprint](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#sprint) do projeto, é necessário analisar as necessidades dos clientes e também buscar as funcionalidades que definem a arquitetura do software. O ConTributeBlog não possuí nenhum cliente, então para priorizar os casos de uso, o único atributo a ser considerado foi as funcionalidades que definem a arquitetura. 
 	Para tanto, para a primeira sprint do projeto, o caso de uso priorizado foi o [Mater Perfil](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Manter-Perfil). As outras sprints seguirão a mesma lógica na escolha. Os planos iterativos podem ser encontrados nesse [aqui](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Planos-de-itera%C3%A7%C3%A3o)
 
 #Visão Lógica
