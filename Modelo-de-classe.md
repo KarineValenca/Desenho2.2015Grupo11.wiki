@@ -10,6 +10,7 @@ Data|Versão|Envolvidos|Descrição
 12/09|0.2|Murilo|Finalização construção.
 27/09|0.3|João, Karine, Murilo|Atualização do modelo de classe.
 08/10|0.4|João, Karine, Murilo|Atualização do modelo de classe.
+09/10|0.5|João, Karine, Murilo|Atualização do modelo de classe.
 
 
 ##1. Introdução
@@ -94,7 +95,7 @@ Possui alguma atribuições específicas como: realizar denúncia publicação, 
 * Uma denúncia é feito por um Utilizador.
 
 ##3. Diagramas de classe
-![](http://1.bp.blogspot.com/-SuTW-20bnxc/VhemGuxfsrI/AAAAAAAAAHE/evb9_3fqjuA/s1600/Diagrama%2Bde%2BClasse%2BDesenho%2B-%2BConTribute%2B0.6.png)
+![](http://3.bp.blogspot.com/-wbv0aMuGwmI/VhgbdIPFW4I/AAAAAAAAAHc/675vYf_DA98/s1600/Diagrama%2Bde%2BClasse%2BDesenho%2B-%2BConTribute%2B0.6.png)
 
 ##4. Referências
 [1]**Diretrizes:  Diagrama de Classes no Modelo de Objetos de Negócios**. Disponível em <http://www.wthreex.com/rup/process/modguide/md_bclsd.htm>. Acesso em 12 setembro 2015.
