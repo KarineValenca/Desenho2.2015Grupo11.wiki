@@ -53,7 +53,7 @@ O sistema Contribute apresenta três camadas de aplicação que são desenvolvid
 1. **Camada e Integração:** Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
 1. **Camada de Persistência:** Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio, e separar todo tipo de SQL ou linguagens padrões de banco de dados, da camada de negocio. Padrão de Projeto utilizado (Singleton, Data Access Object).
 
-![](http://imageshack.com/a/img903/3219/wuBwuf.png)
+![](http://imageshack.com/a/img631/2024/mVz74T.png)
 
 ##Tecnologias Adotadas
 1. **Camada de Apresentação:** JSP, CSS, JavaScript, Bootstraap.
