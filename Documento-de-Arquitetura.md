@@ -37,7 +37,7 @@ Nessa seção, está descrito os elementos de design que são importantes para a
 ##Visão Geral 
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
-![](http://imageshack.com/a/img901/6/NibvrM.png)
+![](http://imageshack.com/a/img903/3219/wuBwuf.png)
 
 
 ##Padrões de Projeto usados no projeto
