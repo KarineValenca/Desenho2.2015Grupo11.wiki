@@ -15,7 +15,7 @@ uma visão macro dos requisitos arquiteturais e não funcionais para suportar.
 ##Representação da Arquitetura
 Para o desenvolvimento do ConTributeBlog foi considerado o padrão arquitetural MVC(Model - View - Controller), que trás uma quebra na aplicação em três camadas, de modelo, de visualização e controladora.
 
-![](http://imageshack.com/a/img911/1876/sBROmN.png)
+
 
 O controlador interpreta as entradas externas fornecidas pelo usuário e mapeia essas ações em comandos que são enviados para a camada Modelo ou para a camada de visualização. Uma vez que isso foi feito a modelo responde solicitações sobre seu estado e responde a instruções para mudar de estado. Por fim a camada de visualização apresenta informações aos usuários através de combinações visuais e textuais, na visão não é possível entender como é feita a geração da informação.
 
@@ -37,8 +37,7 @@ Nessa seção, está descrito os elementos de design que são importantes para a
 ##Visão Geral 
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
-![](http://imageshack.com/a/img903/3219/wuBwuf.png)
-
+![](http://imageshack.com/a/img911/1876/sBROmN.png)
 
 ##Padrões de Projeto usados no projeto
 * Singleton
@@ -54,7 +53,6 @@ O sistema Contribute apresenta três camadas de aplicação que são desenvolvid
 1. **Camada e Integração:** Essa camada conterá as interações necessárias para integrar a camada de negocio com a camada de Apresentação.
 1. **Camada de Persistência:** Essa camada conterá todas as interações necessárias para integrar o banco de dados com os objetos de negocio, e separar todo tipo de SQL ou linguagens padrões de banco de dados, da camada de negocio. Padrão de Projeto utilizado (Singleton, Data Access Object).
 
-![](http://imageshack.com/a/img903/2043/8758lI.png)
 
 ##Tecnologias Adotadas
 1. **Camada de Apresentação:** JSP, CSS, JavaScript, Bootstraap.
