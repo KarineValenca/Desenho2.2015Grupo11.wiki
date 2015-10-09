@@ -94,7 +94,7 @@ Possui alguma atribuições específicas como: realizar denúncia publicação, 
 * Uma denúncia é feito por um Utilizador.
 
 ##3. Diagramas de classe
-![](http://3.bp.blogspot.com/-bpdF206L_08/Vhbp5CGS_cI/AAAAAAAAAG0/KTygeDhqLu0/s1600/Diagrama%2Bde%2BClasse%2BDesenho%2B-%2BConTribute%2B0.6.png)
+![](http://1.bp.blogspot.com/-SuTW-20bnxc/VhemGuxfsrI/AAAAAAAAAHE/evb9_3fqjuA/s1600/Diagrama%2Bde%2BClasse%2BDesenho%2B-%2BConTribute%2B0.6.png)
 
 ##4. Referências
 [1]**Diretrizes:  Diagrama de Classes no Modelo de Objetos de Negócios**. Disponível em <http://www.wthreex.com/rup/process/modguide/md_bclsd.htm>. Acesso em 12 setembro 2015.
