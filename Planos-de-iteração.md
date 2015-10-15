@@ -3,3 +3,4 @@
 * [Plano da iteração 3](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Plano-da-Itera%C3%A7%C3%A3o-3)
 * [Plano da iteração 4](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Plano-da-Itera%C3%A7%C3%A3o-4)
 * [Plano da iteração 5](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Plano-da-Itera%C3%A7%C3%A3o-5)
+* [Plano da iteração 6](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Plano-Da-Itera%C3%A7%C3%A3o-6)
