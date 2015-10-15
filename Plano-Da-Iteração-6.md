@@ -18,11 +18,12 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 ### 2.2 Cronograma
 Atividade|Data inicio|Data fim|Recursos envolvidos
 ---------|-----------|--------|-------------------
-Implementar os casos de uso Criar Publicação|xx/xx|xx/xx|Toda a equipe
-Implementar os casos de uso Editar Publicação|xx/xx|xx/xx|Toda a equipe
-Implementar os casos de uso Excluir Publicação|xx/xx|xx/xx|Toda a equipe
-Especificar os casos de uso Avaliar Publicação|xx/xx|xx/xx|Toda a equipe
-Especificar os casos de uso Realizar denúncia|xx/xx|xx/xx|Toda a equipe
+Implementar o caso de uso Criar Publicação|xx/xx|xx/xx|Toda a equipe
+Implementar o caso de uso Editar Publicação|xx/xx|xx/xx|Toda a equipe
+Implementar o caso de uso Excluir Publicação|xx/xx|xx/xx|Toda a equipe
+Especificar o caso de uso Avaliar Publicação|xx/xx|xx/xx|Toda a equipe
+Especificar o caso de uso Analisar publicação|xx/xx|xx/xx|Toda a equipe
+Especificar o caso de uso Analisar Denúncia|xx/xx|xx/xx|Toda a equipe
 
 ### 2.3 Gráfico de Gantt
 ![]()
