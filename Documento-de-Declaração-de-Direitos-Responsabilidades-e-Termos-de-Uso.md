@@ -1,6 +1,6 @@
 **Declaração de Direitos, Responsabilidades e Termos de Uso**
 
-     Esta Declaração de Direitos e Responsabilidades representa os termos de uso que regem nosso relacionamento com os usuários e outras pessoas que interagem com o Contribute Blog. Ao usar ou acessar os Serviços do Contribute Blog, você concorda com esta Declaração.
+Esta Declaração de Direitos e Responsabilidades representa os termos de uso que regem nosso relacionamento com os usuários e outras pessoas que interagem com o Contribute Blog. Ao usar ou acessar os Serviços do Contribute Blog, você concorda com esta Declaração.
 
 1. **Do cadastro do usuário** 
   1. A partir do preenchimento de seu cadastro, o Contribute Blog concederá ao Utilizador um “login e senha” pessoal e intransferível que corresponderá à sua identificação.
