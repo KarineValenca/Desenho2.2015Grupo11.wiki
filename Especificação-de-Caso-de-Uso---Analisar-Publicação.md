@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Criar publicação
+#Especificação de caso de uso - Analisar publicação
 ##_ConTributeBlog_
 
 ##Histórico de Versão
