@@ -24,13 +24,13 @@ Para realizar esse caso de uso, é necessário que o dono do blog esteja devidam
 1. O dono do blog acessa o blog que deseja analisar as publicações.
 2. O dono do blog escolhe ver as sugestões de publicações colaborativas.**(FE01)**
 3. O dono do blog escolhe uma das publicações para analisar.
-4. O dono do blog visualiza o conteúdo da publicação.
-5. O dono do blog escolhe aceitar a publicação colaborativa.**(FA01)**
+4. O dono do blog visualiza o conteúdo da publicação.**(FA01)**
+5. O dono do blog escolhe aceitar a publicação colaborativa.
 6. O caso de uso é encerrado.
 
 **Fluxo Alternativo 01(Negação da publicação colaborativa):**
 
-No passo 5 do fluxo principal, o Dono do blog não quer aceitar a publicação:
+No passo 4 do fluxo principal, o Dono do blog não quer aceitar a publicação:
 
 1. O dono do blog escolhe recusar a publicação colaborativa.
 2. O sistema apresenta uma mensagem de confirmação.
