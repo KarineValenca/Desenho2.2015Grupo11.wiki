@@ -18,4 +18,6 @@
 
 * [Especificação de caso de uso - Analisar Publicação (UC09)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso---Analisar-Publica%C3%A7%C3%A3o)
 
+* [Especificação de caso de uso - Avaliar Publicação (UC10)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso---Avaliar-Publica%C3%A7%C3%A3o)
+
 * [Especificação de caso de uso - Realizar Denuncia (UC11)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso-Realizar-Den%C3%BAncia)
