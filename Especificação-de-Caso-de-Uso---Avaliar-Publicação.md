@@ -47,4 +47,5 @@ No passo 1 do Fluxo Alternativo 1, o leitor do blog deseja desfazer o não goste
 2. O caso de uso é encerrado.
 
 **Pós condições:**
+
 A quantidade de gostei da publicação é atualizada. A quantidade de não gostei da publicação é atualizada.
