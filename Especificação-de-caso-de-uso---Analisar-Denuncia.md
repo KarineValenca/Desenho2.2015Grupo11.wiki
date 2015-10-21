@@ -23,8 +23,8 @@ Para realizar esse caso de uso, é necessário que o Administrador do sistema es
 
 1. O administrador do sistema escolhe visualizar denuncias.
 2. O sistema redireciona para área de analise de denuncias.
-3. O administrador do sistema seleciona denuncias de blogs. **(FA01) (FA02) (FA03)**
-4. O administrador confirma denuncia de algum blog.
+3. O administrador do sistema seleciona denuncias de blogs. ** (FA02) (FA03)**
+4. O administrador confirma denuncia de algum blog. **(FA01)**
 5. O sistema solicita confirmação do bloqueio do blog.
 6. O administrador do sistema confirma a ação.
 7. O sistema apresenta mensagem confirmando o bloqueio.
@@ -33,7 +33,7 @@ Para realizar esse caso de uso, é necessário que o Administrador do sistema es
 
 **Fluxo Alternativo 1: (Administrador cancelando denuncia de blog)**
 
-No passo 3 do Fluxo Principal, o administrador do sistema escolhe cancelar uma denuncia de blog:
+No passo 4 do Fluxo Principal, o administrador do sistema escolhe cancelar uma denuncia de blog:
 
 1. O administrador seleciona cancelar denuncia de algum blog.
 2. O sistema solicita confirmação da ação.
@@ -41,15 +41,18 @@ No passo 3 do Fluxo Principal, o administrador do sistema escolhe cancelar uma d
 4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
 5. O caso de uso é encerrado.
 
+**Fluxo Alternativo 2: (Administrador confirmando denuncia de publicação)**
 
-**Fluxo Alternativo 2: (Desfazer Gostei da Publicação)**
+No passo 3 do Fluxo Principal, o o administrador do sistema escolhe denuncias de publicação:
 
-No passo 3 do Fluxo Principal, o leitor do blog deseja desfazer o gostei da publicação:
+1. O administrador confirma denuncia de alguma publicação.
+2. O sistema solicita confirmação do bloqueio da publicação.
+3. O administrador do sistema confirma a ação.
+4. O sistema apresenta mensagem confirmando o bloqueio.
+5. O caso de uso é encerrado.
 
-1. O Leitor do blog escolhe a opção "Desfazer Gostei" na publicação.
-2. O caso de uso é encerrado.
 
-**Fluxo Alternativo 3: (Desfazer Não Gostei da Publicação)**
+**Fluxo Alternativo 3: (Administrador cancelando denuncia de blog)**
 
 No passo 1 do Fluxo Alternativo 1, o leitor do blog deseja desfazer o não gostei da publicação:
 
