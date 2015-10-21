@@ -19,19 +19,28 @@ Administrador do sistema.
 Para realizar esse caso de uso, é necessário que o Administrador do sistema esteja devidamente autenticado.
 
 
-**Fluxo Principal: (Avaliação Positiva da Publicação)**
+**Fluxo Principal: (Administrador confirmando denuncia de blog)**
 
-1. O Leitor do blog acessa a página do blog que deseja avaliar as publicações.
-2. O Leitor do blog escolhe a publicação que deseja avaliar.**(FA01)**
-3. O Leitor do blog escolhe a opção "Gostei" na publicação.**(FA02)**
-4. O caso de uso é encerrado.
+1. O administrador do sistema escolhe visualizar denuncias.
+2. O sistema redireciona para área de analise de denuncias.
+3. O administrador do sistema seleciona denuncias de blogs. **(FA01) (FA02) (FA03)**
+4. O administrador confirma denuncia de algum blog.
+5. O sistema solicita confirmação do bloqueio do blog.
+6. O administrador do sistema confirma a ação.
+7. O sistema apresenta mensagem confirmando o bloqueio.
+8. O caso de uso é encerrado.
 
-**Fluxo Alternativo 1: (Avaliação Negativa da Publicação)**
 
-No passo 2 do Fluxo Principal, o leitor do blog não quer avaliar positivamente a publicação:
+**Fluxo Alternativo 1: (Administrador cancelando denuncia de blog)**
 
-1. O Leitor do blog escolhe a opção "Não Gostei" na publicação.**(FA03)**
-2. O caso de uso é encerrado.
+No passo 3 do Fluxo Principal, o administrador do sistema escolhe cancelar uma denuncia de blog:
+
+1. O administrador seleciona cancelar denuncia de algum blog.
+2. O sistema solicita confirmação da ação.
+3. O administrador do sistema confirma a ação.
+4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
+5. O caso de uso é encerrado.
+
 
 **Fluxo Alternativo 2: (Desfazer Gostei da Publicação)**
 
