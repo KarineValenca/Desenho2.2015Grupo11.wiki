@@ -12,6 +12,7 @@ Data|Versão|Envolvidos|Descrição
 Esse caso de uso permite ao administrador do sistema analisar uma denúncia feita em algum blog, podendo confirmá-la ou excluí-la.
 
 **Ator principal:**
+
 Administrador do sistema.
 
 **Pré-condições:**
