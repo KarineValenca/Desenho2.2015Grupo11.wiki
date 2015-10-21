@@ -1,4 +1,4 @@
-#Especificação de caso de uso - Avaliar publicação
+#Especificação de caso de uso - Analisar Denúncia
 ##_ConTributeBlog_
 
 ##Histórico de Versão
@@ -6,7 +6,7 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 16/10|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 12.
 
-##Detalhamento de caso de uso caso de uso 10 - Avaliar Publicação
+##Detalhamento de caso de uso caso de uso 12 - Analisar Denúncia
 **Descrição:**
 
 Esse caso de uso permite ao administrador do sistema analisar uma denúncia feita em algum blog, podendo confirmá-la ou excluí-la.
@@ -54,11 +54,14 @@ No passo 3 do Fluxo Principal, o o administrador do sistema escolhe denuncias de
 
 **Fluxo Alternativo 3: (Administrador cancelando denuncia de blog)**
 
-No passo 1 do Fluxo Alternativo 1, o leitor do blog deseja desfazer o não gostei da publicação:
+No passo 3 do Fluxo Principal, o o administrador do sistema escolhe denuncias de publicação:
 
-1. O Leitor do blog escolhe a opção "Desfazer Não Gostei" na publicação.
-2. O caso de uso é encerrado.
+1. O administrador cancela denuncia de alguma publicação.
+2. O sistema solicita confirmação da ação.
+3. O administrador do sistema confirma a ação.
+4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
+5. O caso de uso é encerrado.
 
 **Pós condições:**
 
-A quantidade de gostei da publicação é atualizada. A quantidade de não gostei da publicação é atualizada.
+O sistema deve redirecionar para página de painel administrativo do administrador do sistema. 
