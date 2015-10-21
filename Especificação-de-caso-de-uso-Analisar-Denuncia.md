@@ -23,25 +23,17 @@ Para realizar esse caso de uso, é necessário que o Administrador do sistema es
 
 1. O administrador do sistema escolhe visualizar denuncias.
 2. O sistema redireciona para área de analise de denuncias.
-3. O administrador do sistema seleciona denuncias de blogs. ** (FA02) (FA03)**
-4. O administrador confirma denuncia de algum blog. **(FA01)**
+3. O administrador do sistema seleciona denuncias de blogs. **(FA01) (FA02)**
+4. O administrador confirma denuncia de algum blog. **(FA03)**
 5. O sistema solicita confirmação do bloqueio do blog.
 6. O administrador do sistema confirma a ação.
 7. O sistema apresenta mensagem confirmando o bloqueio.
 8. O caso de uso é encerrado.
 
 
-**Fluxo Alternativo 1: (Administrador cancelando denuncia de blog)**
 
-No passo 4 do Fluxo Principal, o administrador do sistema escolhe cancelar uma denuncia de blog:
 
-1. O administrador seleciona cancelar denuncia de algum blog.
-2. O sistema solicita confirmação da ação.
-3. O administrador do sistema confirma a ação.
-4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
-5. O caso de uso é encerrado.
-
-**Fluxo Alternativo 2: (Administrador confirmando denuncia de publicação)**
+**Fluxo Alternativo 1: (Administrador confirmando denuncia de publicação)**
 
 No passo 3 do Fluxo Principal, o o administrador do sistema escolhe denuncias de publicação:
 
@@ -52,11 +44,21 @@ No passo 3 do Fluxo Principal, o o administrador do sistema escolhe denuncias de
 5. O caso de uso é encerrado.
 
 
-**Fluxo Alternativo 3: (Administrador cancelando denuncia de blog)**
+**Fluxo Alternativo 2: (Administrador cancelando denuncia de blog)**
 
 No passo 3 do Fluxo Principal, o o administrador do sistema escolhe denuncias de publicação:
 
 1. O administrador cancela denuncia de alguma publicação.
+2. O sistema solicita confirmação da ação.
+3. O administrador do sistema confirma a ação.
+4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
+5. O caso de uso é encerrado.
+
+**Fluxo Alternativo 3: (Administrador cancelando denuncia de blog)**
+
+No passo 4 do Fluxo Principal, o administrador do sistema escolhe cancelar uma denuncia de blog:
+
+1. O administrador seleciona cancelar denuncia de algum blog.
 2. O sistema solicita confirmação da ação.
 3. O administrador do sistema confirma a ação.
 4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
