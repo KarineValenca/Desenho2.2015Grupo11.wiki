@@ -18,12 +18,9 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 ### 2.2 Cronograma
 Atividade|Data inicio|Data fim|Recursos envolvidos
 ---------|-----------|--------|-------------------
-Implementar o caso de uso Criar Publicação|xx/xx|xx/xx|Toda a equipe
-Implementar o caso de uso Editar Publicação|xx/xx|xx/xx|Toda a equipe
-Implementar o caso de uso Excluir Publicação|xx/xx|xx/xx|Toda a equipe
-Especificar o caso de uso Avaliar Publicação|xx/xx|xx/xx|Toda a equipe
-Especificar o caso de uso Analisar publicação|xx/xx|xx/xx|Toda a equipe
-Especificar o caso de uso Analisar Denúncia|xx/xx|xx/xx|Toda a equipe
+Implementar o caso de uso Criar Publicação|12/10|18/10|Toda a equipe
+Especificar o caso de uso Analisar Denúncia|16/10|18/10|Toda a equipe
+
 
 ### 2.3 Gráfico de Gantt
 ![]()
@@ -51,8 +48,8 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
-* Implementar os casos de uso xxxx e xxxx. 
-* Especificar os casos de uso xxxx, xxxx, xxxx.
+* Implementar os casos de uso Editar Publicação e Excluir Publicação. 
+* Especificar os casos de uso Analisar Denúncia, Analisar Publicacao.
 
 ## 7. Referências
 [1] **Diretrizes: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/modguide/md_brule.htm>. Acesso em 07 setembro 2015.
