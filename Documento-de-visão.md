@@ -143,7 +143,7 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <th class="tg-031e">Descrição</th>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">NEC01</td>
+    <td class="tg-031e" rowspan="2">NEC01</td>
     <td class="tg-031e">CAR01</td>
     <td class="tg-031e">Permitir a criação de um blog</td>
   </tr>
@@ -151,76 +151,72 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <td class="tg-031e">CAR02</td>
     <td class="tg-031e">Permitir a criação de uma publicação</td>
   </tr>
- <tr>
-    <td class="tg-031e">CAR03</td>
-    <td class="tg-031e">Permitir a visualização de um blog</td>
-  </tr>
   <tr>
     <td class="tg-031e" rowspan="2">NEC02</td>
-    <td class="tg-031e">CAR04<br></td>
+    <td class="tg-031e">CAR03<br></td>
     <td class="tg-031e">Submeter uma publicação de conteúdo em um blog<br></td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR05</td>
+    <td class="tg-031e">CAR04</td>
     <td class="tg-031e">Analisar proposta de publicação de conteúdo</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">NEC03</td>
-    <td class="tg-031e">CAR06</td>
+    <td class="tg-031e">CAR05</td>
     <td class="tg-031e">Permitir a avaliação das publicações</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR07</td>
+    <td class="tg-031e">CAR06</td>
     <td class="tg-031e">Permitir a criação de comentários em publicações</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR08</td>
+    <td class="tg-031e">CAR07</td>
     <td class="tg-031e">Permitir a denúncia de conteúdo</td>
   </tr>
   <tr>
     <td class="tg-031e">NEC04</td>
-    <td class="tg-031e">CAR09</td>
+    <td class="tg-031e">CAR08</td>
     <td class="tg-031e">Gerar relatórios referentes ao blog</td>
   </tr>
   <tr>
     <td class="tg-031e">NEC05</td>
-    <td class="tg-031e">CAR10</td>
+    <td class="tg-031e">CAR09</td>
     <td class="tg-031e">Permitir controlar comentários das publicações</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">NEC06</td>
-    <td class="tg-031e">CAR11</td>
+    <td class="tg-031e">CAR10</td>
     <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR12</td>
+    <td class="tg-031e">CAR11</td>
     <td class="tg-031e">Agrupar conteúdos do mesmo tipo</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">NEC07</td>
-    <td class="tg-031e">CAR13</td>
+    <td class="tg-031e">CAR12</td>
     <td class="tg-031e">Permitir o cadastro de utilizadores</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR14</td>
+    <td class="tg-031e">CAR13</td>
     <td class="tg-031e">Identificar os perfis dos utilizadores</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR15</td>
+    <td class="tg-031e">CAR14</td>
     <td class="tg-031e">Convidar redatores</td>
   </tr>
   <tr>
     <td class="tg-031e">NEC08</td>
-    <td class="tg-031e">CAR16</td>
+    <td class="tg-031e">CAR15</td>
     <td class="tg-031e">Permitir a alteração do padrão de design do blog</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">NEC09</td>
-    <td class="tg-031e">CAR17</td>
+    <td class="tg-031e">CAR16</td>
     <td class="tg-031e">Permitir avaliação das denuncias do blog</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR18</td>
+    <td class="tg-031e">CAR17</td>
     <td class="tg-031e">Obter relatórios de utilizadores e blogs</td>
   </tr>
 </table>
