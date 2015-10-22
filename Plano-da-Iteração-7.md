@@ -15,7 +15,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 ### 2.1 Atividades da Iteração
 * **Criar caso de uso Visualizar Blog e Especificá-lo:** Criação do novo caso de Uso Visualizar Blog e especificar o mesmo.
 * **Especificar caso de uso Analisar Publicação, Avaliar Publicação, Convidar Redator, Aceitar convite Redator:** Especificação desses casos de uso.
-* **Implementar o caso de uso Editar Publicação, Excluir Publicação, Visualizar blog:** Implementação dos casos de uso editar publicação e excluir publicação.
+* **Implementar o caso de uso Editar Publicação, Excluir Publicação, Visualizar blog:** Implementação dos casos de uso editar publicação e excluir publicação, analisar publicação.
 * **Finalizar caso de uso Criar Publicação**: Finalização do criar publicação, inserindo o id do Blog e criar publicação colaborativa.
 
 
@@ -29,6 +29,8 @@ Implementar o caso de uso Excluir Publicação|21/10|22/10|Toda a equipe
 Especificar o caso de uso Visualizar Blog|22/10|22/10|Murilo
 Especificar o caso de uso Convidar Redator|22/10|22/10|João
 Especificar o caso de uso Aceitar o convite de Redator|23/10|23/10|João
+Implementar caso de uso Visualizar Blog|23/10|24/10|Toda a equipe
+Implementar caso de uso Analisar Publicação|23/10|24/20|Toda a equipe
 
 ### 2.3 Gráfico de Gantt
 ![]()
@@ -57,5 +59,5 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
-* Implementar os casos de uso Realizar Denúncia e Analisar Denúncia. 
+* Implementar os casos de uso Avaliar Publicação, Realizar Denúncia e Analisar Denúncia. 
 * Especificar os casos de uso Visualizar relatório, Criar Comentário, Visualizar Comentário.
