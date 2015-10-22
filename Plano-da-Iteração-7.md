@@ -34,7 +34,7 @@ Implementar caso de uso Visualizar Blog|23/10|24/10|Toda a equipe
 Implementar caso de uso Analisar Publicação|23/10|24/20|Toda a equipe
 
 ### 2.3 Gráfico de Gantt
-![]()
+![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/it07_zpsk4ve7sel.png)
 Figura 1 - Gráfico de Gantt. Fonte: Autor.
 
 ## 3. Recursos Humanos
