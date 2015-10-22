@@ -15,7 +15,7 @@ Esse documento trás um modelo das funções pretendidas no sistema, uma descri�
 
 ##2. Diagrama de caso de uso
 O diagrama de caso de uso descreve as funcionalidade do sistema do ponto de vista do usuário[1]. Com base nos casos de uso identificados, foi realizado o seguinte diagrama de caso de uso:
-![](http://1.bp.blogspot.com/-qVvfDBHDhC8/VgCjB6VvqVI/AAAAAAAAAFg/JUbnsJ558og/s1600/UseCase%2BDiagram1.png)
+![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/UseCase%20Diagram0_zpsbmp1e4fx.png)
 Figura 1 - Diagrama de caso de uso. Fonte: Autor.
 
 ##3. Descrição dos casos de uso
@@ -96,6 +96,11 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 **3.19 Excluir Comentário (UC19)**
 
 **Descrição:** Esse caso de uso permite ao utilizador excluir comentários das publicações.
+
+**3.20 Excluir Comentário (UC20)**
+
+**Descrição:** Esse caso de uso permite ao utilizador visualizar algum blog.
+
 
 
 ##4. Descrição dos atores
