@@ -13,7 +13,8 @@ Esse documento tem por objetivo organizar o conjunto de atividades e tarefas da 
 Nessa seção estão organizados o processo de execução das tarefas dessa iteração.
 
 ###2.1 Atividades da iteração
-* **Documento de Arquitetura de Software:** Fornece uma visão geral da arquitetura do sistema.[1]
+* **Implementar Criar Publicação:** Implementação da funcionalidade criar publicação.
+* **Especificar Caso de uso Analisar Publicação:** Especificação do caso de uso analisar publicação.
 
 ### 2.2 Cronograma
 Atividade|Data inicio|Data fim|Recursos envolvidos
