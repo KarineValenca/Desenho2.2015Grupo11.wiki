@@ -51,6 +51,3 @@ Para a próxima iteração, as atividades a serem realizadas são:
 * Refinar os documentos já desenvolvidos.
 * Implementar os casos de uso Editar Publicação e Excluir Publicação. 
 * Especificar os casos de uso Analisar Denúncia, Analisar Publicacao.
-
-## 7. Referências
-[1] **Diretrizes: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/modguide/md_brule.htm>. Acesso em 07 setembro 2015.
