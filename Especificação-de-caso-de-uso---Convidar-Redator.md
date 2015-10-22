@@ -36,13 +36,10 @@ Para realizar esse caso de uso, é necessário que o Dono do Blog esteja devidam
 
 **Fluxo Alternativo 1: (Dono do Blog cancelando a intenção de adicionar um Redator)**
 
-No passo 5 do Fluxo Principal, o Dono do Blog confirma se continua com a intenção de adicionaro redator:
+No passo 5 do Fluxo Principal, o Dono do Blog confirma se continua com a intenção de adicionar o redator:
 
-1. O administrador cancela denuncia de alguma publicação.
-2. O sistema solicita confirmação da ação.
-3. O administrador do sistema confirma a ação.
-4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
-5. O caso de uso é encerrado.
+1. O Dono do Blog cancela cancela a intenção de adicionar um redator.
+2. O caso de uso é encerrado.
 
 **Pós condições:**
 
