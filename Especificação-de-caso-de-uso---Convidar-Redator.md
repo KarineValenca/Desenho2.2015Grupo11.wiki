@@ -44,16 +44,6 @@ No passo 5 do Fluxo Principal, o Dono do Blog confirma se continua com a intenç
 4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
 5. O caso de uso é encerrado.
 
-**Fluxo Alternativo 3: (Administrador cancelando denuncia de blog)**
-
-No passo 4 do Fluxo Principal, o administrador do sistema escolhe cancelar uma denuncia de blog:
-
-1. O administrador seleciona cancelar denuncia de algum blog.
-2. O sistema solicita confirmação da ação.
-3. O administrador do sistema confirma a ação.
-4. O sistema apresenta mensagem confirmando o cancelamento da denuncia.
-5. O caso de uso é encerrado.
-
 **Pós condições:**
 
 O sistema deve aguardar a confirmação de convite para redator do Blog. 
