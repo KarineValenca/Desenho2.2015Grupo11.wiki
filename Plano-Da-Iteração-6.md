@@ -24,7 +24,7 @@ Especificar o caso de uso Analisar Denúncia|16/10|18/10|Toda a equipe
 
 
 ### 2.3 Gráfico de Gantt
-![]()
+![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/it06_zpsjs42qmsa.png)
 Figura 1 - Gráfico de Gantt. Fonte: Autor.
 
 ## 3. Recursos Humanos
