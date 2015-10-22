@@ -31,7 +31,7 @@ Especificar o caso de uso Visualizar Blog|22/10|22/10|Murilo
 Especificar o caso de uso Convidar Redator|22/10|22/10|João
 Especificar o caso de uso Aceitar o convite de Redator|23/10|23/10|João
 Implementar caso de uso Visualizar Blog|23/10|24/10|Toda a equipe
-Implementar caso de uso Analisar Publicação|23/10|24/20|Toda a equipe
+Implementar caso de uso Avaliar Publicação|23/10|24/20|Toda a equipe
 
 ### 2.3 Gráfico de Gantt
 ![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/it07_zpsk4ve7sel.png)
@@ -47,7 +47,7 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 **Murilo** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
 ## 4. Casos de uso
-Implementar os casos de uso Criar Publicação, Editar Publicação, Excluir Publicação, Visualizar Blog. Especificar os casos de uso Analisar Publicação, Visualizar Blog, Convidar Redator, Aceitar o convite de Redator.
+Implementar os casos de uso Criar Publicação, Editar Publicação, Excluir Publicação, Visualizar Blog, Avaliar Publicação. Especificar os casos de uso Analisar Publicação, Visualizar Blog, Convidar Redator, Aceitar o convite de Redator.
 
 ## 5. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
@@ -60,5 +60,5 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
-* Implementar os casos de uso Avaliar Publicação, Realizar Denúncia e Analisar Denúncia. 
+* Implementar os casos de uso Analisar Publicação, Realizar Denúncia e Analisar Denúncia. 
 * Especificar os casos de uso Visualizar relatório, Criar Comentário, Visualizar Comentário.
