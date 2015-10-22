@@ -143,7 +143,7 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <th class="tg-031e">Descrição</th>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">NEC01</td>
+    <td class="tg-031e" rowspan="3">NEC01</td>
     <td class="tg-031e">CAR01</td>
     <td class="tg-031e">Permitir a criação de um blog</td>
   </tr>
