@@ -36,7 +36,7 @@ Nessa seção estão descritos os recursos humanos a serem utilizados nessa iter
 **Murilo** - Desenvolvedor, Gerente de Configuração, Gerente de projeto.
 
 ## 4. Casos de uso
-Implementar os casos de uso Criar Publicação, Excluir Publicação, Alterar Publicação.
+Implementar os casos de uso Criar Publicação. Especificar os casos de uso Análisar Publicação.
 ## 5. Critérios de Avaliação
 Para considerar a iteração completa, os seguintes critérios devem ser cumpridos:
 
