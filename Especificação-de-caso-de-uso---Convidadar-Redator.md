@@ -7,7 +7,7 @@ Data|Versão|Envolvidos|Descrição
 22/10|0.1|João Henrique|Iniciação do documento; Especificação do caso de uso 13.
 
 
-##Detalhamento de caso de uso caso de uso 13 - Convidar Redator
+##Detalhamento de caso de uso 13 - Convidar Redator
 **Descrição:**
 
 Esse caso de uso  permite ao dono do blog convidar o utilizador do sistema para ser um redator do seu blog.
@@ -25,13 +25,14 @@ Para realizar esse caso de uso, é necessário que o Dono do Blog esteja devidam
 **Fluxo Principal: (Dono do Blog convidando um redator)**
 
 1. O Dono do Blog acessa o painel administrativo.
-2. O Dono do Blog acessa Convidar redator.
-3. O Dono do Blog informao email que deseja convidar para ser o redador. **(FA01) (FA02)**
-4. O sistema realiza a verificação do email informado pelo Dono do Blog. **(FA03)**
-5. O sistema solicita confirmação do bloqueio do blog.
-6. O administrador do sistema confirma a ação.
-7. O sistema apresenta mensagem confirmando o bloqueio.
-8. O caso de uso é encerrado.
+2. O Dono do blog acessar o blog que quer adicionar um redator.
+3. O Dono do Blog acessa Convidar redator.
+4. O Dono do Blog informa o email que deseja convidar para ser o redador. **(FA01) (FA02)**
+5. O sistema solicita a confirmação de do Dono do Blog.
+6. O Dono do Blog confirma a ação.
+7. O sistema valida o email informado.
+8. O sistema apresenta mensagem que está esperando a confirmação do Redator Convidado
+9. O caso de uso é encerrado.
 
 
 
@@ -69,4 +70,4 @@ No passo 4 do Fluxo Principal, o administrador do sistema escolhe cancelar uma d
 
 **Pós condições:**
 
-O sistema deve redirecionar para página de painel administrativo do administrador do sistema. 
+O sistema deve aguardar a confirmação de convite para redator do Blog. 
