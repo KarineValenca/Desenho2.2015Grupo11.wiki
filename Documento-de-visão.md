@@ -263,7 +263,7 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir a exclusão de uma publicação no blog</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">CAR03</td>
+    <td class="tg-031e" rowspan="4">CAR03</td>
     <td class="tg-031e">RF07</td>
     <td class="tg-031e">O sistema deve permitir que um leitor do blog submeta uma publicação colaborativa</td>
   </tr>
@@ -275,156 +275,160 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">RF09</td>
     <td class="tg-031e">O sistema deve permitir que um leitor do blog exclua uma publicação colaborativa, desde que essa ainda não esteja aceita</td>
   </tr>
+<tr>
+    <td class="tg-031e">RF10</td>
+    <td class="tg-031e">O sistema deve permitir que um utilizador do blog visualize um blog e suas publicações já aceitas</td>
+  </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR04</td>
-    <td class="tg-031e">RF10</td>
+    <td class="tg-031e">RF11</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog que aceite uma publicação colaborativa</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF11</td>
+    <td class="tg-031e">RF12</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog que recuse uma publicação colaborativa</td>
   </tr>
   <tr>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="4">CAR05</td>
-    <td class="tg-031e">RF12</td>
+    <td class="tg-031e">RF13</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog marcar como "gostei" uma publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF13</td>
+    <td class="tg-031e">RF14</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog desfazer o "gostei" em uma publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF14</td>
+    <td class="tg-031e">RF15</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog marcar como "não gostei" uma publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF15</td>
+    <td class="tg-031e">RF16</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog desfazer o "não gostei" em uma publicação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR06</td>
-    <td class="tg-031e">RF16</td>
+    <td class="tg-031e">RF17</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog criar um comentário em uma publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF17</td>
+    <td class="tg-031e">RF18</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog excluir seu comentário em uma publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF18</td>
+    <td class="tg-031e">RF19</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog visualizar comentários em uma publicação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR07</td>
-    <td class="tg-031e">RF19</td>
+    <td class="tg-031e">RF20</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog denunciar um blog por meio de um formulário</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF20</td>
+    <td class="tg-031e">RF21</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog denunciar uma publicação de um blog por meio de um formulário</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR08</td>
-    <td class="tg-031e">RF21</td>
+    <td class="tg-031e">RF22</td>
     <td class="tg-031e">O sistema deve gerar relatórios referente a quantidade de usuários que acessaram o blog</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF22</td>
+    <td class="tg-031e">RF23</td>
     <td class="tg-031e">O sistema deve gerar um ranking das publicações mais acessadas do blog</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR09</td>
-    <td class="tg-031e">RF23</td>
+    <td class="tg-031e">RF24</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog ter uma visualização geral de todos os comentários</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF24</td>
+    <td class="tg-031e">RF25</td>
     <td class="tg-031e">O sistema deve permitir o dono do blog excluir um comentário</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR10</td>
-    <td class="tg-031e">RF25</td>
+    <td class="tg-031e">RF26</td>
     <td class="tg-031e">O sistema deve permitir a um autor categorizar sua publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF26</td>
+    <td class="tg-031e">RF27</td>
     <td class="tg-031e">O sistema deve permitir a um autor alterar a categoria de sua publicação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR11</td>
-    <td class="tg-031e">RF27</td>
+    <td class="tg-031e">RF28</td>
     <td class="tg-031e">O sistema deve permitir a visualização das publicações agrupadas pelo tipo de conteúdo</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF28</td>
+    <td class="tg-031e">RF29</td>
     <td class="tg-031e">O sistema deve permitir a visualização das publicações agrupadas pela data de publicação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR12</td>
-    <td class="tg-031e">RF29</td>
+    <td class="tg-031e">RF30</td>
     <td class="tg-031e">O sistema deve permitir a criação de um perfil de utilizador</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF30</td>
+    <td class="tg-031e">RF31</td>
     <td class="tg-031e">O sistema deve permitir ao utilizador alterar dados do seu perfil</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF31</td>
+    <td class="tg-031e">RF32</td>
     <td class="tg-031e">O sistema deve permitir ao utilizador excluir seu perfil</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR13</td>
-    <td class="tg-031e">RF32</td>
+    <td class="tg-031e">RF33</td>
     <td class="tg-031e">O sistema deve permitir a um utilizador se identificar no site</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF33</td>
+    <td class="tg-031e">RF34</td>
     <td class="tg-031e">O sistema deve restringir as ações de um utilizador de acordo com seu tipo</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR14</td>
-    <td class="tg-031e">RF34</td>
+    <td class="tg-031e">RF35</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog convidar novos redatores para o blog</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF35</td>
+    <td class="tg-031e">RF36</td>
     <td class="tg-031e">O sistema deve permitir ao convidado aceitar ou recusar convite de redator</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF36</td>
+    <td class="tg-031e">RF37</td>
     <td class="tg-031e">O sistema deve permitir ao redator realizar publicações sem necessidade de aprovação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR15</td>
-    <td class="tg-031e">RF37</td>
+    <td class="tg-031e">RF38</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog exportar o padrão visual do blog</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF38</td>
+    <td class="tg-031e">RF39</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog importar o padrão visual do blog</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR16</td>
-    <td class="tg-031e">RF39</td>
+    <td class="tg-031e">RF40</td>
     <td class="tg-031e">O sistema deve permitir ao administrador do sistema visualizar denúncias</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF40</td>
+    <td class="tg-031e">RF41</td>
     <td class="tg-031e">O sistema deve permitir excluir o blog denunciado</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF41</td>
+    <td class="tg-031e">RF42</td>
     <td class="tg-031e">O sistema deve permitir excluir a denúncia do blog</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR17</td>
-    <td class="tg-031e">RF42</td>
+    <td class="tg-031e">RF43</td>
     <td class="tg-031e">O sistema deve permitir ao administrador visualizar relatórios referente a quantidade de usuários registrados no sistema</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF43</td>
+    <td class="tg-031e">RF44</td>
     <td class="tg-031e">O sistema deve permitir ao administrador visualizar relatórios referente a quantidade de blogs registrados no sistema</td>
   </tr>
 </table>
