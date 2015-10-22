@@ -21,6 +21,7 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 ## 2.2 Cronograma
 Atividade|Data Início|Data Fim|Recursos Envolvidos
+---------|-----------|--------|-------------------
 Especificar o caso de uso Analisar Publicação|19/10|19/10|Karine
 Especificar o caso de uso Analisar Denúncia|19/10|19/10|Karine
 Finalizar caso de uso Criar Publicação|19/10|20/10|Toda a equipe
