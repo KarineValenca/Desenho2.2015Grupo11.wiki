@@ -7,7 +7,7 @@ Data|Versão|Envolvidos|Descrição
 15/10|0.1|Karine e Murilo|Criação e finalização do documento
 
 ## 1. Introdução
-Esse documento tem por objetivo organizar o conjunto de atividades e tarefas da terceira e iteração do ConTributeBlog. Nessa iteração, será finalizado o documento de arquitetura de software.
+Esse documento tem por objetivo organizar o conjunto de atividades e tarefas da sexta e iteração do ConTributeBlog.
 
 ## 2. Plano da Iteração
 Nessa seção estão organizados o processo de execução das tarefas dessa iteração.
