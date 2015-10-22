@@ -22,12 +22,12 @@ Dono do Blog.
 Para realizar esse caso de uso, é necessário que o Dono do Blog esteja devidamente autenticado.
 
 
-**Fluxo Principal: (Administrador confirmando denuncia de blog)**
+**Fluxo Principal: (Dono do Blog convidando um redator)**
 
-1. O administrador do sistema escolhe visualizar denuncias.
-2. O sistema redireciona para área de analise de denuncias.
-3. O administrador do sistema seleciona denuncias de blogs. **(FA01) (FA02)**
-4. O administrador confirma denuncia de algum blog. **(FA03)**
+1. O Dono do Blog acessa o painel administrativo.
+2. O Dono do Blog acessa Convidar redator.
+3. O Dono do Blog informao email que deseja convidar para ser o redador. **(FA01) (FA02)**
+4. O sistema realiza a verificação do email informado pelo Dono do Blog. **(FA03)**
 5. O sistema solicita confirmação do bloqueio do blog.
 6. O administrador do sistema confirma a ação.
 7. O sistema apresenta mensagem confirmando o bloqueio.
