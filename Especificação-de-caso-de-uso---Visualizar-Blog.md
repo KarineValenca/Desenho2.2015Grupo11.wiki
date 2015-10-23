@@ -25,7 +25,7 @@ Não se Aplica.
 1. O utilizador seleciona listar blogs.
 2. O sistema redireciona para página de lista de blogs criados. 
 3. O sistema apresenta todos os blogs criados. [(RN12)]( https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#212-regra-de-neg%C3%B3cio-12)
-4. O utilizador seleciona Ver, no blog que deseja ver es especifico.
+4. O utilizador seleciona Ver, no blog que deseja ver em especifico.
 5. O caso de uso é encerrado.
 
 
