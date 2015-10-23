@@ -137,6 +137,19 @@ Tabela 7. Regra de negócio 11
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
 
+###<a name="rn12">2.12 Regra de negócio 12
 
+Restrição de campos que devem ser exibidos ao listar blogs.
+
+A tabela a seguir apresenta os campos a serem exibidos.
+
+Campo|Formato|
+-----|-------|
+Titulo|String|
+Categoria|String|
+
+Tabela 7. Regra de negócio 11
+##3. Referências
+[1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
 
 
