@@ -99,7 +99,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **3.20 Excluir Comentário (UC20)**
 
-**Descrição:** Esse caso de uso permite ao utilizador visualizar algum blog.
+**Descrição:** Esse caso de uso permite ao utilizador visualizar lista de blog.
 
 
 
