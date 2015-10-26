@@ -6,7 +6,7 @@ Data|Versão|Envolvidos|Descrição
 26/10|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 17.
 
 
-#1. Detalhamento de caso de uso 3 - Criar Comentário
+#1. Detalhamento de caso de uso 17 - Criar Comentário
 
 **Descrição:**
 
