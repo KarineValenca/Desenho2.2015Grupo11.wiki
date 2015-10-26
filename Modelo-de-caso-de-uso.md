@@ -49,7 +49,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **Descrição:** Esse caso de uso permite ao utilizador alterar publicação de um blog. Caso seja uma publicação colaborativa, ela só poderá ser alterada se essa ainda não tiver sido aceita. 
 
-**3.8 Visualizar Publicação (UC8)**
+**3.8 Visualizar Publicação (UC08)**
 
 **Descrição:** Esse caso de uso permite ao utilizador visualizar as publicações.
 
@@ -102,7 +102,10 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 **Descrição:** 
  Esse caso de uso permite ao utilizador visualizar lista de todos os blogs do sistema e visualizar algum blog em especifico.
 
+**3.21 Visualizar Blog(UC21)**
 
+**Descrição:**
+Esse caso de uso permite ao utilizador visualizar lista de todos os blogs do sistema e visualizar algum blog em especifico
 
 
 ##4. Descrição dos atores
