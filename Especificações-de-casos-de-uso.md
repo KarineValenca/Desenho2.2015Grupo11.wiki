@@ -26,7 +26,7 @@
 
 * [Especificação de caso de uso - Convidar Redator (UC13)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Convidar-Redator)
 
-* [Especificação de caso de uso - Visualizar Blog (UC20)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Visualizar-Blog#detalhamento-de-caso-de-uso-caso-de-uso-20--visualizar-blogs)
+* [Especificação de caso de uso - Visualizar Blog (UC21)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Visualizar-Blog#detalhamento-de-caso-de-uso-caso-de-uso-20--visualizar-blogs)
 
 
 
