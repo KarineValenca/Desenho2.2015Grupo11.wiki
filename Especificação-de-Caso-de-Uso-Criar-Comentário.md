@@ -1,0 +1,45 @@
+##_ConTributeBlog_
+
+##Histórico de Versão
+Data|Versão|Envolvidos|Descrição
+----|------|----------|---------
+26/10|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 17.
+
+
+#1. Detalhamento de caso de uso 3 - Criar Comentário
+
+**Descrição:**
+
+Esse caso de uso permite ao utilizador criar comentários em publicações.
+	
+**Ator Principal:**
+
+Utilizador do blog.
+
+**Pré-condicões:**
+
+Para realizar esse caso de uso, é necessário que o Utilizador esteja devidamente autenticado.
+
+**Fluxo Principal:**
+
+1. O utilizado acessa o blog que deseja.
+2. O utilizado escolhe criar um novo comentário na publicação.
+3. O sistema apresenta um formulário de preenchimento de dados de criação de comentário.**[(RN13)]()**
+4. O utilizador preenche as informações do comentário.
+5. O sistema valida as informações. **(FE01)** **[(RN13)]()**
+6. O sistema apresenta mensagem confirmando a criação.
+7. O caso de uso é encerrado.
+				
+**Fluxos de Exceção:**
+
+**Fluxo de exceção 01(FE01):**
+
+No passo 4 do Fluxo Principal, alguma informação recolhida é inválida:
+
+1. O sistema apresenta uma mensagem informando a ocorrência. 
+2. O utilizador confirma que visualizou a mensagem
+3. O caso de uso volta ao passo 2.
+
+**Pós-condições:**
+
+O sistema deve redirecionar para página do blog. 
