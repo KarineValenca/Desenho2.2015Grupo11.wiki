@@ -9,6 +9,7 @@ Data|Versão|Envolvidos|Descrição
 12/09|1.0|Karine, Murilo|Alterada disposição dos itens e refinado alguns caso de uso.
 21/09|1.1|Karine|Alterado o diagrama, inserido papel leitor
 07/10|1.2|Karine|Alterada as pós condições dos contratos de operação.
+20/10|1.3|João, Karine e Murilo|Inserido caso de uso 21.
 
 ##1. Introdução
 Esse documento trás um modelo das funções pretendidas no sistema, uma descrição resumida dessas funções e uma descrição dos atores envolvidos.
