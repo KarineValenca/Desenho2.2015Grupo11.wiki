@@ -164,6 +164,20 @@ idUtilizador|Int|Automático|Sim|Não
 
 Tabela 9. Regra de negócio 13
 
+###<a name="rn14">2.11 Regra de negócio 14
+
+Formulário de comentário que deve ser exibido.
+
+A tabela a seguir apresenta os campos a serem exibidos.
+
+Campo|Formato|Valores|Obrigatoriedade|Unicidade
+-----|-------|-------|---------------|---------
+descricao|String|-|Sim|Não
+conteudo|String|-|Sim|Não
+nomeUtilizador|String|Automático|Sim|Não
+
+Tabela 10. Regra de negócio 14
+
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
 
