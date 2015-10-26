@@ -4,9 +4,9 @@
 ##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
-23/10|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 20.
+23/10|0.1|Murilo|Iniciação do documento; Especificação do caso de uso 21.
 
-##Detalhamento de caso de uso caso de uso 20 – Visualizar Blogs
+##Detalhamento de caso de uso caso de uso 21 – Visualizar Blogs
 **Descrição:**
 
  Esse caso de uso permite ao utilizador visualizar lista de todos os blogs do sistema e visualizar algum blog em especifico.
