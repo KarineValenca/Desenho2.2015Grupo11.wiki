@@ -170,11 +170,11 @@ Formulário de comentário que deve ser exibido.
 
 A tabela a seguir apresenta os campos a serem exibidos.
 
-Campo|Formato|Valores|Obrigatoriedade|Unicidade
------|-------|-------|---------------|---------
-descricao|String|-|Sim|Não
-conteudo|String|-|Sim|Não
-nomeUtilizador|String|Automático|Sim|Não
+Campo|Formato|
+-----|-------|
+descricao|String|
+conteudo|String|
+nomeUtilizador|
 
 Tabela 10. Regra de negócio 14
 
