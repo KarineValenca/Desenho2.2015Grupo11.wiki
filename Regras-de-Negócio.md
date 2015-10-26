@@ -155,9 +155,11 @@ A tabela a seguir apresenta os campos a serem preenchidos.
 
 Campo|Formato|Valores|Obrigatoriedade|Unicidade
 -----|-------|-------|---------------|---------
-idDenuncia|Int|Automático|Sim|Sim
+idComentario|Int|Automático|Sim|Sim
 data|Date|Automático|Sim|Não|
+descricao|String|-|Sim|Não
 conteudo|String|-|Sim|Não
+idPublicacao|Int|Automático|Sim|Não
 idUtilizador|Int|Automático|Sim|Não
 
 Tabela 9. Regra de negócio 13
