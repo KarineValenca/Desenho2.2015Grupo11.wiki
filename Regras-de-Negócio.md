@@ -133,6 +133,8 @@ data|Date|Automático|Sim|Não|
 conteudo|String|-|Sim|Não
 idUtilizador|Int|Automático|Sim|Não
 
+Tabela 7. Regra de negócio 11
+
 ###<a name="rn12">2.12 Regra de negócio 12
 
 Restrição de campos que devem ser exibidos ao listar blogs.
@@ -144,6 +146,21 @@ Campo|Formato|
 Titulo|String|
 Categoria|String|
 Tabela 8. Regra de negócio 12
+
+###<a name="rn13">2.11 Regra de negócio 13
+
+Preenchimento de formulário de criar comentário.
+
+A tabela a seguir apresenta os campos a serem preenchidos.
+
+Campo|Formato|Valores|Obrigatoriedade|Unicidade
+-----|-------|-------|---------------|---------
+idDenuncia|Int|Automático|Sim|Sim
+data|Date|Automático|Sim|Não|
+conteudo|String|-|Sim|Não
+idUtilizador|Int|Automático|Sim|Não
+
+Tabela 9. Regra de negócio 13
 
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
