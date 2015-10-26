@@ -174,7 +174,7 @@ Campo|Formato|
 -----|-------|
 descricao|String|
 conteudo|String|
-nomeUtilizador|
+nomeUtilizador|String|
 
 Tabela 10. Regra de negócio 14
 
