@@ -14,8 +14,8 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 
 ### 2.1 Atividades da Iteração
 
-* **Especificar caso de uso:** Criar Comentário, Excluir Comentário, Visualizar Comentário e Aceitar Convite de Redator, especificação desses casos de uso.
-* **Implementar o caso de uso:** Criar Comentário, Excluir Comentário, Visualizar Comentário, Aceitar Convite de Redator e Convidar Redator, Implementação desses casos de uso.
+* **Especificar caso de uso,** Criar Comentário, Excluir Comentário, Visualizar Comentário e Aceitar Convite de Redator.
+* **Implementar o caso de uso,** Criar Comentário, Excluir Comentário, Visualizar Comentário, Aceitar Convite de Redator e Convidar Redator.
 
 ## 2.2 Cronograma
 Atividade|Data Início|Data Fim|Recursos Envolvidos
