@@ -20,15 +20,16 @@ Nessa seção estão organizados o processo de execução das tarefas dessa iter
 ## 2.2 Cronograma
 Atividade|Data Início|Data Fim|Recursos Envolvidos
 ---------|-----------|--------|-------------------
-Especificar o caso de uso  Criar Comentário|xx/10|xx/10|Murilo
-Especificar o caso de uso Excluir Comentário|xx/10|xx/10|Karine
-Especificar o caso de uso Visualizar Comentário|xx/10|xx/10|Murilo
-Especificar o caso de uso Aceitar Convite de Redator|xx/10|xx/10|Joao
-Implementar o caso de uso Criar Comentário|xx/10|xx/10|Toda a equipe
-Implementar o caso de uso Excluir Comentário|xx/10|xx/10|Toda a equipe
-Implementar o caso de uso Visualizar Comentário|xx/10|xx/10|Toda a equipe
-Implementar o caso de uso Aceitar Convite de Redator|xx/10|xx/10|Toda a equipe
-Implementar o caso de uso Convidar Redator|xx/10|xx/10|Toda a equipe
+Especificar o caso de uso  Criar Comentário|26/10|27/10|Murilo
+Especificar o caso de uso Excluir Comentário|26/10|27/10|Karine
+Especificar o caso de uso Visualizar Comentário|27/10|28/10|Murilo
+Especificar o caso de uso Aceitar Convite de Redator|26/10|27/10|Joao
+Implementar o caso de uso Criar Comentário|27/10|29/10|Toda a equipe
+Implementar o caso de uso Excluir Comentário|29/10|30/10|Toda a equipe
+Implementar o caso de uso Visualizar Comentário|29/10|30/10|Toda a equipe
+Implementar o caso de uso Convidar Redator|29/10|31/10|Toda a equipe
+Implementar o caso de uso Aceitar Convite de Redator|30/10|01/10|Toda a equipe
+
 
 
 ### 2.3 Gráfico de Gantt
