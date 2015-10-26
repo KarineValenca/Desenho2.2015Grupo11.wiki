@@ -20,7 +20,7 @@ Utilizador.
 
 Não se Aplica.
 
-**Fluxo Principal (Alteração pelo leitor):**
+**Fluxo Principal:**
 
 1. O utilizador seleciona listar blogs.
 2. O sistema redireciona para página de lista de blogs criados. 
