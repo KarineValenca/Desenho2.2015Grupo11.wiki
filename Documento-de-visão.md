@@ -310,15 +310,15 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
   <tr>
     <td class="tg-031e" rowspan="3">CAR06</td>
     <td class="tg-031e">RF17</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog criar um comentário em uma publicação</td>
+    <td class="tg-031e">O sistema deve permitir ao utilizador do blog criar um comentário em uma publicação</td>
   </tr>
   <tr>
     <td class="tg-031e">RF18</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog excluir seu comentário em uma publicação</td>
+    <td class="tg-031e">O sistema deve permitir ao utilizador do blog excluir seu comentário em uma publicação</td>
   </tr>
   <tr>
     <td class="tg-031e">RF19</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog visualizar comentários em uma publicação</td>
+    <td class="tg-031e">O sistema deve permitir ao utilizador do blog visualizar comentários em uma publicação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="2">CAR07</td>
