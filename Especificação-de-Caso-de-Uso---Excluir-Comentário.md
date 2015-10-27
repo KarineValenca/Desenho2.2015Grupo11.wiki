@@ -4,7 +4,7 @@
 ##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
-27/'0|0.1|Karine|Iniciação do documento; Especificação do caso de uso 19.
+27/10|0.1|Karine|Iniciação do documento; Especificação do caso de uso 19.
 
 ##Detalhamento de caso de uso caso de uso 19 - Excluir Comentário
 
