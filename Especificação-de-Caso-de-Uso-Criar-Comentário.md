@@ -23,18 +23,19 @@ Para realizar esse caso de uso, é necessário que o Utilizador esteja devidamen
 **Fluxo Principal:**
 
 1. O utilizador acessa o blog que deseja.
-2. O utilizador escolhe criar um novo comentário na publicação.
-3. O sistema apresenta um formulário de preenchimento de dados de criação de comentário.**[(RN13)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#211-regra-de-neg%C3%B3cio-13)**
-4. O utilizador preenche as informações do comentário.
-5. O sistema valida as informações. **(FE01)** **[(RN13)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#211-regra-de-neg%C3%B3cio-13)**
-6. O sistema apresenta mensagem confirmando a criação.
-7. O caso de uso é encerrado.
+2. O utilizador acessa a publicação que deseja.
+3. O utilizador escolhe criar um novo comentário na publicação.
+4. O sistema apresenta um formulário de preenchimento de dados de criação de comentário.**[(RN13)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#211-regra-de-neg%C3%B3cio-13)**
+5. O utilizador preenche as informações do comentário.
+6. O sistema valida as informações. **(FE01)** **[(RN13)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#211-regra-de-neg%C3%B3cio-13)**
+7. O sistema apresenta mensagem confirmando a criação.
+8. O caso de uso é encerrado.
 				
 **Fluxos de Exceção:**
 
 **Fluxo de exceção 01(FE01):**
 
-No passo 4 do Fluxo Principal, alguma informação recolhida é inválida:
+No passo 6 do Fluxo Principal, alguma informação recolhida é inválida:
 
 1. O sistema apresenta uma mensagem informando a ocorrência. 
 2. O utilizador confirma que visualizou a mensagem
