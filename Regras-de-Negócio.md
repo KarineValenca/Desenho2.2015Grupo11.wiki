@@ -159,6 +159,7 @@ idComentario|Int|Automático|Sim|Sim
 data|Date|Automático|Sim|Não|
 descricao|String|-|Sim|Não
 conteudo|String|-|Sim|Não
+data|Date|yyyy-MM-dd|Sim|Não
 idPublicacao|Int|Automático|Sim|Não
 idUtilizador|Int|Automático|Sim|Não
 
