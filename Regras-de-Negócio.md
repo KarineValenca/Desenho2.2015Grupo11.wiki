@@ -156,7 +156,6 @@ A tabela a seguir apresenta os campos a serem preenchidos.
 Campo|Formato|Valores|Obrigatoriedade|Unicidade
 -----|-------|-------|---------------|---------
 idComentario|Int|Automático|Sim|Sim
-data|Date|Automático|Sim|Não|
 descricao|String|-|Sim|Não
 conteudo|String|-|Sim|Não
 data|Date|yyyy-MM-dd|Sim|Não
