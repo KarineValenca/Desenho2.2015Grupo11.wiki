@@ -5,6 +5,7 @@
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 27/10|0.1|Karine|Iniciação do documento; Especificação do caso de uso 19.
+31/10|0.2|Karine|Atualização da especificação.
 
 ##Detalhamento de caso de uso caso de uso 19 - Excluir Comentário
 
@@ -32,22 +33,13 @@ Para realizar esse caso de uso é necessário que o utilizador esteja autenticad
 
 **Fluxo Alternativo 1: (Exclusão do comentário pelo dono do blog)**
 
-1. O dono do blog acessa o painel do blog que deseja excluir algum comentário.
-2. O dono do blog escolhe a opção de listar todos os comentários do blog.
-3. O sistema apresenta uma lista de comentários. (FE01)
-4. O dono do blog escolhe a opção excluir comentário no comentário que deseja.
-5. O sistema apresenta uma mensagem para confirma a ação de exclusão;
-6. O dono do blog confirma a opção de excluir comentário.
-7. O caso de uso é encerrado.
+1. O dono do blog acessa o blog que deseja excluir o comentário.
+2. O dono do blog acessa a publicação onde está seu comentário.
+3. O dono do blog escolhe a opção de excluir comentário.
+4. O sistema apresenta uma mensagem para confirmar a ação de exclusão.
+5. O utilizador confirma a opção de excluir comentário.
+6. O caso de uso é encerrado.
 
-**Fluxos de Exceção:**
-
-**Fluxo de exceção(FE01):**
-
-No passo 3 do fluxo alternativo 1, caso não tem comentários no blog:
-
-1. O sistema apresenta uma mensagem informando que não existem comentários no blog.
-2. O caso de uso é encerrado.
 
 **Pós-Condições:**
 
