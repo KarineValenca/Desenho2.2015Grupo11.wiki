@@ -9,6 +9,7 @@ Data|Versão|Envolvidos|Descrição
 10/09|0.2|Karine, Murilo|Inserida regra de negócio 4
 28/09|0.3|Karine, Murilo|Inserida regra de negócio 5
 02/09|0.4|Karine, Murilo|Inserida regra de negócio 6, 7, 8
+31/10|0.5|Karine|Atualizada regra de negócio 14.
 
 ##1. Introdução
 Esse documento tem por objetivo	definir as regras de negócio cabíveis ao negócio.
@@ -172,9 +173,9 @@ A tabela a seguir apresenta os campos a serem exibidos.
 
 Campo|Formato|
 -----|-------|
-descricao|String|
+data do comentario|Date|
 conteudo|String|
-nomeUtilizador|String|
+nome do utilizador|String|
 
 Tabela 10. Regra de negócio 14
 
