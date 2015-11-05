@@ -71,3 +71,8 @@ Essa seção fornece uma visão geral do modelo de implementação e da organiza
 O diagrama de classes auxilia a visualização das classes existentes no sistema, seus atributos e seu métodos. A partir dele, também é visível o relacionamento entre as classes e também a cardinalidade entre elas. A imagem abaixo ilustra o diagrama de classe do sistema:
 
 ![](http://3.bp.blogspot.com/-bpdF206L_08/Vhbp5CGS_cI/AAAAAAAAAG0/KTygeDhqLu0/s1600/Diagrama%2Bde%2BClasse%2BDesenho%2B-%2BConTribute%2B0.6.png)
+
+
+
+
+![](http://imageshack.com/a/img903/1770/TbZH2E.png)
