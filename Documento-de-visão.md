@@ -12,6 +12,7 @@
 03/09|1.0|João, Karine, Murilo|Definição dos envolvidos adicionados e primeira versão finalizada.
 07/09|1.1|João, Karine, Murilo|Refinamento das necessidades, características e requisitos funcionais.
 07/10|1.2|Karine|Retirado requisito 12.
+18/10|1.3|João, Karine, Murilo|Diminuição do escopo do projeto.
 
 ##1. Introdução
 Esse documento tem por objetivo apresentar o problema, as necessidades, as características, e os [requisitos](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#requisito) funcionais do contexto do **ConTributeBlog**, além de trazer a descrição dos envolvidos, dos usuários e do ambiente do usuário. Apresenta uma visão geral dos requisitos acordados com os [_stakeholders_](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#stakeholder).
