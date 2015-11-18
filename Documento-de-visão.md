@@ -177,7 +177,7 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <td class="tg-031e">Permitir controlar comentários das publicações</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">NEC05</td>
+    <td class="tg-031e" rowspan="1">NEC05</td>
     <td class="tg-031e">CAR10</td>
     <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
   </tr>
