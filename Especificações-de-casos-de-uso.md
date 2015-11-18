@@ -28,14 +28,14 @@
 
 * [Especificação de caso de uso - Aceitar convite de redador(UC14)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso---Aceitar-convite-de-redator)
 
-* [Especificação de caso de uso - Criar Comentário (UC17)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-Criar-Coment%C3%A1rio)
+* [Especificação de caso de uso - Criar Comentário (UC15)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso-Criar-Coment%C3%A1rio)
 
-* [Especificação de caso de uso - Visualizar Comentário (UC18)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso-Visualizar-Coment%C3%A1rio)
+* [Especificação de caso de uso - Visualizar Comentário (UC16)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso-Visualizar-Coment%C3%A1rio)
 
-* [Especificação de caso de uso - Excluir Comentário (UC19)]
+* [Especificação de caso de uso - Excluir Comentário (UC17)]
 (https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-Caso-de-Uso---Excluir-Coment%C3%A1rio)
 
-* [Especificação de caso de uso - Visualizar Blog (UC21)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Visualizar-Blog#detalhamento-de-caso-de-uso-caso-de-uso-20--visualizar-blogs)
+* [Especificação de caso de uso - Visualizar Blog (UC18)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Visualizar-Blog#detalhamento-de-caso-de-uso-caso-de-uso-20--visualizar-blogs)
 
 
 
