@@ -178,7 +178,7 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
   </tr>
   <tr>
     <td class="tg-031e" rowspan="1">NEC05</td>
-    <td class="tg-031e">CAR9</td>
+    <td class="tg-031e">CAR09</td>
     <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
   </tr>
   <tr>
@@ -243,19 +243,10 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir a exclusão de uma publicação no blog</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="4">CAR03</td>
+    <td class="tg-031e" rowspan="2">CAR03</td>
     <td class="tg-031e">RF07</td>
     <td class="tg-031e">O sistema deve permitir que um leitor do blog submeta uma publicação colaborativa</td>
   </tr>
-  <tr>
-    <td class="tg-031e">RF08</td>
-    <td class="tg-031e">O sistema deve permitir que um leitor do blog altere uma publicação colaborativa, desde que essa ainda não esteja aceita</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF09</td>
-    <td class="tg-031e">O sistema deve permitir que um leitor do blog exclua uma publicação colaborativa, desde que essa ainda não esteja aceita</td>
-  </tr>
-<tr>
     <td class="tg-031e">RF10</td>
     <td class="tg-031e">O sistema deve permitir que um utilizador do blog visualize um blog e suas publicações já aceitas</td>
   </tr>
@@ -271,21 +262,13 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
   <tr>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="4">CAR05</td>
+    <td class="tg-031e" rowspan="2">CAR05</td>
     <td class="tg-031e">RF13</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog marcar como "gostei" uma publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e">RF14</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog desfazer o "gostei" em uma publicação</td>
-  </tr>
-  <tr>
     <td class="tg-031e">RF15</td>
     <td class="tg-031e">O sistema deve permitir ao leitor do blog marcar como "não gostei" uma publicação</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF16</td>
-    <td class="tg-031e">O sistema deve permitir ao leitor do blog desfazer o "não gostei" em uma publicação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR06</td>
@@ -310,15 +293,6 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir ao leitor do blog denunciar uma publicação de um blog por meio de um formulário</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">CAR08</td>
-    <td class="tg-031e">RF22</td>
-    <td class="tg-031e">O sistema deve gerar relatórios referente a quantidade de usuários que acessaram o blog</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF23</td>
-    <td class="tg-031e">O sistema deve gerar um ranking das publicações mais acessadas do blog</td>
-  </tr>
-  <tr>
     <td class="tg-031e" rowspan="2">CAR09</td>
     <td class="tg-031e">RF24</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog ter uma visualização geral de todos os comentários</td>
@@ -335,15 +309,6 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
   <tr>
     <td class="tg-031e">RF27</td>
     <td class="tg-031e">O sistema deve permitir a um autor alterar a categoria de sua publicação</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="2">CAR11</td>
-    <td class="tg-031e">RF28</td>
-    <td class="tg-031e">O sistema deve permitir a visualização das publicações agrupadas pelo tipo de conteúdo</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF29</td>
-    <td class="tg-031e">O sistema deve permitir a visualização das publicações agrupadas pela data de publicação</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">CAR12</td>
@@ -381,15 +346,6 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir ao redator realizar publicações sem necessidade de aprovação</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">CAR15</td>
-    <td class="tg-031e">RF38</td>
-    <td class="tg-031e">O sistema deve permitir ao dono do blog exportar o padrão visual do blog</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF39</td>
-    <td class="tg-031e">O sistema deve permitir ao dono do blog importar o padrão visual do blog</td>
-  </tr>
-  <tr>
     <td class="tg-031e" rowspan="3">CAR16</td>
     <td class="tg-031e">RF40</td>
     <td class="tg-031e">O sistema deve permitir ao administrador do sistema visualizar denúncias</td>
@@ -401,15 +357,6 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
   <tr>
     <td class="tg-031e">RF42</td>
     <td class="tg-031e">O sistema deve permitir excluir a denúncia do blog</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="2">CAR17</td>
-    <td class="tg-031e">RF43</td>
-    <td class="tg-031e">O sistema deve permitir ao administrador visualizar relatórios referente a quantidade de usuários registrados no sistema</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">RF44</td>
-    <td class="tg-031e">O sistema deve permitir ao administrador visualizar relatórios referente a quantidade de blogs registrados no sistema</td>
   </tr>
 </table>
 Tabela 7 - Requisitos funcionais.
