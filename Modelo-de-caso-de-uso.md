@@ -78,32 +78,24 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **Descrição:** Esse caso de uso permite que o utilizador do sistema aceite um convite para se tornar um redator do blog.
 
-**3.15 Visualizar relatório (UC15)**
-
-**Descrição:** Esse caso de uso permite ao dono do blog e ao administrador do sistema visualizarem relatórios específicos. 
-
-**3.16 Alterar padrão visual do blog(UC16)**
-
-**Descrição:** Esse caso de uso permite que o dono do blog altere as configurações do padrão de design. 
-
-**3.17 Criar Comentário (UC17)**
+**3.17 Criar Comentário (UC15)**
 
 **Descrição:** Esse caso de uso permite ao utilizador criar comentários em publicações.
 
-**3.18 Visualizar Comentário (UC18)**
+**3.18 Visualizar Comentário (UC16)**
 
 **Descrição:** Esse caso de uso permite ao utilizador visualizar comentários das publicações.
 
-**3.19 Excluir Comentário (UC19)**
+**3.19 Excluir Comentário (UC17)**
 
 **Descrição:** Esse caso de uso permite ao utilizador excluir comentários das publicações.
 
-**3.20 Excluir Comentário (UC20)**
+**3.20 Excluir Comentário (UC18)**
 
 **Descrição:** 
  Esse caso de uso permite ao utilizador visualizar lista de todos os blogs do sistema e visualizar algum blog em especifico.
 
-**3.21 Visualizar Blog(UC21)**
+**3.21 Visualizar Blog(UC19)**
 
 **Descrição:**
 Esse caso de uso permite ao utilizador visualizar lista de todos os blogs do sistema e visualizar algum blog em especifico
