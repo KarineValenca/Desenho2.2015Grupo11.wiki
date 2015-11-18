@@ -91,12 +91,7 @@ Nessa seção contém uma breve descrição dos casos de uso identificados.
 
 **Descrição:** Esse caso de uso permite ao utilizador excluir comentários das publicações.
 
-**3.20 Excluir Comentário (UC18)**
-
-**Descrição:** 
- Esse caso de uso permite ao utilizador visualizar lista de todos os blogs do sistema e visualizar algum blog em especifico.
-
-**3.21 Visualizar Blog(UC19)**
+**3.21 Visualizar Blog(UC18)**
 
 **Descrição:**
 Esse caso de uso permite ao utilizador visualizar lista de todos os blogs do sistema e visualizar algum blog em especifico
