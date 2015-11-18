@@ -148,7 +148,7 @@ Titulo|String|
 Categoria|String|
 Tabela 8. Regra de negócio 12
 
-###<a name="rn13">2.11 Regra de negócio 13
+###<a name="rn13">2.13 Regra de negócio 13
 
 Preenchimento de formulário de criar comentário.
 
@@ -165,7 +165,7 @@ idUtilizador|Int|Automático|Sim|Não
 
 Tabela 9. Regra de negócio 13
 
-###<a name="rn14">2.11 Regra de negócio 14
+###<a name="rn14">2.14 Regra de negócio 14
 
 Formulário de comentário que deve ser exibido.
 
@@ -178,6 +178,14 @@ conteudo|String|
 nome do utilizador|String|
 
 Tabela 10. Regra de negócio 14
+
+###<a name="rn15">2.15 Regra de negócio 15
+
+A apresentação do convite de redator deve conter:
+* Nome do Blog
+* Link do Blog
+* Aceitar
+* Recusar 
 
 ##3. Referências
 [1]**Artefato: Regras de Negócio**. Disponível em: <http://www.wthreex.com/rup/process/artifact/ar_brules.htm>. Acesso em 07 setembro 2015.
