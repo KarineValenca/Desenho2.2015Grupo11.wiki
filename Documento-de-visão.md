@@ -293,7 +293,7 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir ao leitor do blog denunciar uma publicação de um blog por meio de um formulário</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">CAR09</td>
+    <td class="tg-031e" rowspan="2">CAR08</td>
     <td class="tg-031e">RF18</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog ter uma visualização geral de todos os comentários</td>
   </tr>
@@ -302,7 +302,7 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir o dono do blog excluir um comentário</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">CAR10</td>
+    <td class="tg-031e" rowspan="2">CAR09</td>
     <td class="tg-031e">RF20</td>
     <td class="tg-031e">O sistema deve permitir a um autor categorizar sua publicação</td>
   </tr>
@@ -311,7 +311,7 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir a um autor alterar a categoria de sua publicação</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">CAR12</td>
+    <td class="tg-031e" rowspan="3">CAR10</td>
     <td class="tg-031e">RF22</td>
     <td class="tg-031e">O sistema deve permitir a criação de um perfil de utilizador</td>
   </tr>
@@ -324,7 +324,7 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir ao utilizador excluir seu perfil</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">CAR13</td>
+    <td class="tg-031e" rowspan="2">CAR11</td>
     <td class="tg-031e">RF25</td>
     <td class="tg-031e">O sistema deve permitir a um utilizador se identificar no site</td>
   </tr>
@@ -333,7 +333,7 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve restringir as ações de um utilizador de acordo com seu tipo</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">CAR14</td>
+    <td class="tg-031e" rowspan="3">CAR12</td>
     <td class="tg-031e">RF27</td>
     <td class="tg-031e">O sistema deve permitir ao dono do blog convidar novos redatores para o blog</td>
   </tr>
@@ -346,7 +346,7 @@ Todas as funcionalidade do sistema estão descritas nessa seção. A tabela 7 tr
     <td class="tg-031e">O sistema deve permitir ao redator realizar publicações sem necessidade de aprovação</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="3">CAR16</td>
+    <td class="tg-031e" rowspan="3">CAR13</td>
     <td class="tg-031e">RF30</td>
     <td class="tg-031e">O sistema deve permitir ao administrador do sistema visualizar denúncias</td>
   </tr>
