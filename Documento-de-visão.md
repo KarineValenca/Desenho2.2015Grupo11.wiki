@@ -173,25 +173,16 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
   </tr>
   <tr>
     <td class="tg-031e">NEC04</td>
-    <td class="tg-031e">CAR08</td>
-    <td class="tg-031e">Gerar relatórios referentes ao blog</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">NEC05</td>
     <td class="tg-031e">CAR09</td>
     <td class="tg-031e">Permitir controlar comentários das publicações</td>
   </tr>
   <tr>
-    <td class="tg-031e" rowspan="2">NEC06</td>
+    <td class="tg-031e" rowspan="2">NEC05</td>
     <td class="tg-031e">CAR10</td>
     <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR11</td>
-    <td class="tg-031e">Agrupar conteúdos do mesmo tipo</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="3">NEC07</td>
+    <td class="tg-031e" rowspan="3">NEC06</td>
     <td class="tg-031e">CAR12</td>
     <td class="tg-031e">Permitir o cadastro de utilizadores</td>
   </tr>
@@ -204,18 +195,9 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
     <td class="tg-031e">Convidar redatores</td>
   </tr>
   <tr>
-    <td class="tg-031e">NEC08</td>
-    <td class="tg-031e">CAR15</td>
-    <td class="tg-031e">Permitir a alteração do padrão de design do blog</td>
-  </tr>
-  <tr>
-    <td class="tg-031e" rowspan="2">NEC09</td>
+    <td class="tg-031e" rowspan="1">NEC07</td>
     <td class="tg-031e">CAR16</td>
-    <td class="tg-031e">Permitir avaliação das denuncias do blog</td>
-  </tr>
-  <tr>
-    <td class="tg-031e">CAR17</td>
-    <td class="tg-031e">Obter relatórios de utilizadores e blogs</td>
+    <td class="tg-031e">Permitir avaliação das denúncias</td>
   </tr>
 </table>
 Tabela 6 - Características do sistema
