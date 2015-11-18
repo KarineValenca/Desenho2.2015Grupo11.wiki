@@ -113,12 +113,10 @@ Indicador|Necessidade|Soluções propostas
 NEC01|Divulgar conteúdo|Permitir criar blogs, e conteúdo para o blog
 NEC02|Contribuir na divulgação de conteúdo|Permitir que outros usuários, que não sejam redatores possam submeter conteúdos ao blog.
 NEC03|Saber o que as pessoas pensam à respeito do conteúdo divulgado|Permitir ao proprietário do blog visualizar comentários feitos para o blog. 
-NEC04|Saber a quantidade de pessoas  que acessam o conteúdo|Um sistema que quantifique os acessos na página
-NEC05|Analisar os que as pessoas falam sobre os conteúdos|Um sistema que permita o proprietário do blog, controlar o que é dito nos comentários 
-NEC06|Categorizar os conteúdos publicados|Um sistema que possibilite indicar a categoria de uma postagem no blog
-NEC07|Gerenciar os utilizadores|Um sistema que possibilite o cadastro de novos utilizadores da plataforma, e poder ainda classificar como redatores
-NEC08|Modificar o padrão de visualização dos conteúdos|Um sistema que possibilite a edição do documento de estilo referente ao blog.
-NEC09|Controlar blogs e utilizadores do sistema|Um sistema que permite a um administrador gerenciar blogs e utilizadores.
+NEC04|Analisar os que as pessoas falam sobre os conteúdos|Um sistema que permita o proprietário do blog, controlar o que é dito nos comentários 
+NEC05|Categorizar os conteúdos publicados|Um sistema que possibilite indicar a categoria de uma postagem no blog
+NEC06|Gerenciar os utilizadores|Um sistema que possibilite o cadastro de novos utilizadores da plataforma, e poder ainda classificar como redatores
+NEC07|Controlar blogs e utilizadores do sistema|Um sistema que permite a um administrador gerenciar blogs e utilizadores.
 
 
 Tabela 5 - Necessidades identificadas.
