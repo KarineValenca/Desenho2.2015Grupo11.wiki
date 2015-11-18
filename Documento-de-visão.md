@@ -173,30 +173,30 @@ Todos os recursos do produto que propiciam benefícios aos usuários, estão des
   </tr>
   <tr>
     <td class="tg-031e">NEC04</td>
-    <td class="tg-031e">CAR09</td>
+    <td class="tg-031e">CAR08</td>
     <td class="tg-031e">Permitir controlar comentários das publicações</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="1">NEC05</td>
-    <td class="tg-031e">CAR10</td>
+    <td class="tg-031e">CAR9</td>
     <td class="tg-031e">Indicar tipo de conteúdo nas publicações</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="3">NEC06</td>
-    <td class="tg-031e">CAR12</td>
+    <td class="tg-031e">CAR10</td>
     <td class="tg-031e">Permitir o cadastro de utilizadores</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR13</td>
+    <td class="tg-031e">CAR11</td>
     <td class="tg-031e">Identificar os perfis dos utilizadores</td>
   </tr>
   <tr>
-    <td class="tg-031e">CAR14</td>
+    <td class="tg-031e">CAR12</td>
     <td class="tg-031e">Convidar redatores</td>
   </tr>
   <tr>
     <td class="tg-031e" rowspan="1">NEC07</td>
-    <td class="tg-031e">CAR16</td>
+    <td class="tg-031e">CAR13</td>
     <td class="tg-031e">Permitir avaliação das denúncias</td>
   </tr>
 </table>
