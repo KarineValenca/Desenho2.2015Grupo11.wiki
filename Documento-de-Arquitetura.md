@@ -35,7 +35,7 @@ Para definir os [casos de uso](https://github.com/KarineValenca/Desenho2.2015Gru
 #Visão Lógica
 Nessa seção, está descrito os elementos de design que são importantes para a arquitetura do sistema. Está descrito a organização do projeto em pacotes lógicos.
 
-![](https://uploaddeimagens.com.br/imagens/class_diagram0-png)
+![](http://i.imgur.com/A0tRlG9.png)
 
 ##Visão Geral 
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
