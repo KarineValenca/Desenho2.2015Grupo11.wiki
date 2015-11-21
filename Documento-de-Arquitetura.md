@@ -37,6 +37,19 @@ Nessa seção, está descrito os elementos de design que são importantes para a
 
 ![](http://i.imgur.com/A0tRlG9.png)
 
+1. **Apresentação (WebContent):**
+o	Contém as classes para cada um dos formulários que os atores usam para comunicar-se com o Sistema. 
+
+1. **Aplicativo (Servlet):**
+o	Contém classes para a funcionalidade de processamento principal dentro do sistema, controladoras de ações.  
+
+1. **Domínio (Modelo):**
+o	Contém pacotes com classes que fornecerão informações de modelos, e basicamente métodos GET e SET.
+
+1. **Persistência (DAO):**
+o	Contém classes que persistirão em objetos específicos dentro do sistema, gerenciamento de conteúdo empacotado.
+
+
 ##Visão Geral 
 Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Controller). Então, é possível organizar a aplicação em pacotes. A imagem abaixo, trás a arquitetura do sistema, as setas representam a comunicação entre os pacotes.
 
