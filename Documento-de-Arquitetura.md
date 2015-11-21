@@ -30,7 +30,7 @@ O ConTributeBlog tem por objetivo ser um sistema de blogs que permite aos usuár
 
 #Visão de Casos de Uso
 Para definir os [casos de uso](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-caso-de-uso#2-diagrama-de-caso-de-uso) que serão o foco em cada [sprint](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Gloss%C3%A1rio#sprint) do projeto, é necessário analisar as necessidades dos clientes e também buscar as funcionalidades que definem a arquitetura do software. O ConTributeBlog não possuí nenhum cliente, então para priorizar os [casos de uso](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-caso-de-uso#2-diagrama-de-caso-de-uso), o único atributo a ser considerado foi as funcionalidades que definem a arquitetura. 
-	Para tanto, para a primeira sprint do projeto, o caso de uso priorizado foi o [Manter Perfil](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Manter-Perfil). As outras sprints seguirão a mesma lógica na escolha. Os planos iterativos podem ser encontrados nesse [aqui](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Planos-de-itera%C3%A7%C3%A3o)
+	Para tanto, para a primeira sprint do projeto, o caso de uso priorizado foi o [Manter Perfil](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Especifica%C3%A7%C3%A3o-de-caso-de-uso---Manter-Perfil). As outras sprints seguirão a mesma lógica na escolha. Os planos iterativos podem ser encontrados nesse [aqui](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Planos-de-itera%C3%A7%C3%A3o).
 
 #Visão Lógica
 Nessa seção, está descrito os elementos de design que são importantes para a arquitetura do sistema. Está descrito a organização do projeto em pacotes lógicos.
