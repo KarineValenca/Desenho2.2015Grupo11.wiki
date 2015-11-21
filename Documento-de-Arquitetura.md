@@ -3,7 +3,8 @@
 --------|----------|--------------|-------------
 23/09|0.1|Karine, Leonardo, Murilo|Iniciação do documento; Criação da estrutura inicial do documento. Inserida seção 3 e 4.
 30/09|0.2|João, Karine, Murilo|Criação da seção 2, 5,6,7 e 8. Refinamento Seções 3 e 4..
-05/10|0.3|João|Refinamente seções 5 e 6.
+05/10|0.3|João|Refinamento das seções 5 e 6.
+21/11|0.4|Karine e Murilo| Refinamento da visão lógica e visão da implantação.
 
 #Documento de Arquitetura
 
