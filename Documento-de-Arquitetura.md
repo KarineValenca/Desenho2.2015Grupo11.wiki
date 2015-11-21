@@ -70,9 +70,8 @@ O ContributeBlog é uma aplicações web, portanto necessita estar posicionado e
 #Visão de Implementação
 Essa seção fornece uma visão geral do modelo de implementação e da organização em termos de componentes do sistema.
 ###Visão Geral
-O diagrama de classes auxilia a visualização das classes existentes no sistema, seus atributos e seu métodos. A partir dele, também é visível o relacionamento entre as classes e também a cardinalidade entre elas. A imagem abaixo ilustra o diagrama de classe do sistema:
+O diagrama de classes auxilia a visualização das classes existentes no sistema, seus atributos e seu métodos. A partir dele, também é visível o relacionamento entre as classes e também a cardinalidade entre elas. O diagrama de classes foi desenvolvido no documento de modelo de classes e pode ser acessado [aqui](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-classe#3-diagramas-de-classe).
 
 ![](https://camo.githubusercontent.com/c0fc57cb96d4a65f18fdf27eb72e46fac852814f/687474703a2f2f312e62702e626c6f6773706f742e636f6d2f2d6f6e4a66453075624159732f566932497366502d5a74492f41414141414141414148732f537a5a52354651523551492f73313630302f4469616772616d612532426465253242636c61737365253242362e706e67)
-
 
 
