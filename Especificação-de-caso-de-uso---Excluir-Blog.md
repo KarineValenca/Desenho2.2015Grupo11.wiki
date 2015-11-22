@@ -34,15 +34,15 @@ Para realizar esse caso de uso, é necessário que o Dono do blog e o administra
 
 **Fluxo Alternativo (Exclusão pelo administrador do sistema):**
 
-O administrador do sistema escolhe excluir um blog.
-O sistema solicita identificação do blog.
-O sistema solicita a senha do administrador do sistema.
-O administrador do sistema escreve sua senha.
-O sistema autentica a senha.**(FE03)**
-O sistema solicita confirmação da escolha.
-O Administrador confirma a escolha. **(FE04)**
-O sistema apresenta mensagem confirmando remoção.
-O caso de uso é encerrado.
+1. O administrador do sistema escolhe excluir um blog.
+2. O sistema solicita identificação do blog.
+3. O sistema solicita a senha do administrador do sistema.
+4. O administrador do sistema escreve sua senha.
+5. O sistema autentica a senha.**(FE03)**
+6. O sistema solicita confirmação da escolha.
+7. O Administrador confirma a escolha. **(FE04)**
+8. O sistema apresenta mensagem confirmando remoção.
+9. O caso de uso é encerrado.
 
 **Fluxos de Excessão:**
 
