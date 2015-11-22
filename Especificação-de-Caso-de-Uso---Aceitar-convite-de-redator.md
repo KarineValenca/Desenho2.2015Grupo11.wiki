@@ -23,7 +23,7 @@ Para realizar esse caso de uso é necessário que o redator esteja autenticado n
 
 1. O redator acessa seu painel administrativo de usuário.
 2. O redator acessa a opção de ver convites de redator.
-3. O sistema apresenta a lista de convites. **(FE01) [(RN15)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#215-regra-de-neg%C3%B3cio-15)**
+3. O sistema apresenta a lista de convites. **(FE01) [(RN13)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#213-regra-de-neg%C3%B3cio-13)**
 4. O redator escolhe aceitar o convite de redator.**(FA01)**
 5. O sistema apresenta uma mensagem de confirmação.
 6. O caso de uso é encerrado.
