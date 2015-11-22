@@ -4,7 +4,7 @@
 ###Histórico de versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
-26/10|0.1|Murilo|Criação e finalização do documento
+14/11|0.1|Murilo|Criação e finalização do documento
 
 ## 1. Introdução
 Esse documento tem por objetivo organizar o conjunto de atividades e tarefas da sétima e iteração do ConTributeBlog.
