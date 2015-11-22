@@ -27,7 +27,7 @@ Implementar o caso de uso Aceitar Convite de Redator (Débito)|16/11|22/11|Toda 
 
 
 ### 2.3 Gráfico de Gantt
-![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/it08_zps5rf4fklg.png)
+![](http://i611.photobucket.com/albums/tt192/murilo_duarte1/Sem%20tiacutetulo_zpspakcb2hp.png)
 Figura 1 - Gráfico de Gantt. Fonte: Autor.
 
 ## 3. Recursos Humanos
