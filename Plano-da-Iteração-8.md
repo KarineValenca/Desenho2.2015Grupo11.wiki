@@ -27,8 +27,8 @@ Especificar o caso de uso Aceitar Convite de Redator|26/10|27/10|Joao
 Implementar o caso de uso Criar Comentário|27/10|29/10|Toda a equipe
 Implementar o caso de uso Excluir Comentário|29/10|30/10|Toda a equipe
 Implementar o caso de uso Visualizar Comentário|29/10|30/10|Toda a equipe
-Implementar o caso de uso Convidar Redator|29/10|31/10|Toda a equipe
-Implementar o caso de uso Aceitar Convite de Redator|30/10|01/10|Toda a equipe
+Implementar o caso de uso Convidar Redator(Débito)|29/10|31/10|Toda a equipe
+Implementar o caso de uso Aceitar Convite de Redator (Débito)|30/10|01/10|Toda a equipe
 
 
 
@@ -59,5 +59,5 @@ Para considerar a iteração completa, os seguintes critérios devem ser cumprid
 Para a próxima iteração, as atividades a serem realizadas são:
 
 * Refinar os documentos já desenvolvidos.
-* Implementar os casos de uso Analisar Denuncia, Realizar Denúncia e Visualizar Relatório. 
-* Especificar os casos de uso Analisar Denuncia, Realizar Denúncia e Visualizar Relatório.
+* Implementar os casos de uso Analisar Denuncia, Realizar Denúncia, Aceitar convite de redator, Convidar redator.  
+* Especificar os casos de uso Analisar Denuncia, Realizar Denúncia 
