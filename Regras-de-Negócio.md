@@ -95,7 +95,7 @@ Conteúdo da Publicação|-|-|Sim|Não
 
 Tabela 5. Regra de negócio 06
 
-###<a name="rn08">2.8 Regra de negócio 08
+###<a name="rn07">2.7 Regra de negócio 07
 
 Preenchimento de formulário de identificação de informações da publicação.
 
@@ -107,14 +107,14 @@ Título da Publicação|-|-|Sim|Não
 Categoria|-|-|Sim|Não|
 Conteúdo da Publicação|-|-|Sim|Não
 
-Tabela 6. Regra de negócio 08
+Tabela 6. Regra de negócio 07
 
 
-###<a name="rn10">2.10 Regra de negócio 10
+###<a name="rn8">2.8 Regra de negócio 8
 
 Caso o utilizador seja um dono do blog, ele pode excluir qualquer publicação feita no blog, se for redator, ele só pode excluir publicações próprias.
 
-###<a name="rn11">2.11 Regra de negócio 11
+###<a name="rn9">2.9 Regra de negócio 9
 
 Preenchimento de formulário de dados da denúncia.
 
@@ -127,9 +127,9 @@ data|Date|Automático|Sim|Não|
 conteudo|String|-|Sim|Não
 idUtilizador|Int|Automático|Sim|Não
 
-Tabela 7. Regra de negócio 11
+Tabela 7. Regra de negócio 9
 
-###<a name="rn12">2.12 Regra de negócio 12
+###<a name="rn10">2.10 Regra de negócio 10
 
 Restrição de campos que devem ser exibidos ao listar blogs.
 
@@ -139,9 +139,9 @@ Campo|Formato|
 -----|-------|
 Titulo|String|
 Categoria|String|
-Tabela 8. Regra de negócio 12
+Tabela 8. Regra de negócio 10
 
-###<a name="rn13">2.13 Regra de negócio 13
+###<a name="rn11">2.11 Regra de negócio 11
 
 Preenchimento de formulário de criar comentário.
 
@@ -156,9 +156,9 @@ data|Date|yyyy-MM-dd|Sim|Não
 idPublicacao|Int|Automático|Sim|Não
 idUtilizador|Int|Automático|Sim|Não
 
-Tabela 9. Regra de negócio 13
+Tabela 9. Regra de negócio 11
 
-###<a name="rn14">2.14 Regra de negócio 14
+###<a name="rn12">2.12 Regra de negócio 12
 
 Formulário de comentário que deve ser exibido.
 
@@ -170,9 +170,9 @@ data do comentario|Date|
 conteudo|String|
 nome do utilizador|String|
 
-Tabela 10. Regra de negócio 14
+Tabela 10. Regra de negócio 12
 
-###<a name="rn15">2.15 Regra de negócio 15
+###<a name="rn13">2.13 Regra de negócio 13
 
 A apresentação do convite de redator deve conter:
 * Nome do Blog
