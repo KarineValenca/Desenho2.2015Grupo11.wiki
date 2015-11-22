@@ -25,7 +25,7 @@ Não se Aplica.
 1. O utilizador seleciona algum blog.
 2. O sistema redireciona para página do blog. 
 3. O utilizador seleciona "visualizar comentários" na publicação.
-4. O sistema apresenta todos os os comentários da publicação. [(RN14)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#211-regra-de-neg%C3%B3cio-14)
+4. O sistema apresenta todos os os comentários da publicação. **[(RN12)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#212-regra-de-neg%C3%B3cio-12)**
 5. O caso de uso é encerrado.
 
 
