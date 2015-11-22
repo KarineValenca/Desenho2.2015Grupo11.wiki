@@ -112,10 +112,6 @@ Conteúdo da Publicação|-|-|Sim|Não
 
 Tabela 6. Regra de negócio 08
 
-###<a name="rn09">2.9 Regra de negócio 09 
-
-O leitor só pode excluir publicações que ainda não foram aceitas pelo dono do blog.
-
 
 ###<a name="rn10">2.10 Regra de negócio 10
 
