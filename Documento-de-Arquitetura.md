@@ -62,6 +62,7 @@ Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Cont
 * Singleton
 * Estrategy
 * FabricMethod
+* Mediator
 
 Para visualizar a modelagem dos padrões gof acesse esse [link](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelagem-dos-padr%C3%B5es-de-projeto)
 
