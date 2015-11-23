@@ -57,11 +57,13 @@ Como já dito anteriormente, a aplicação utiliza o padrão MVC(Model-View-Cont
 ![](http://imageshack.com/a/img911/1876/sBROmN.png)
 
 ##Padrões de Projeto usados no projeto
-* Singleton
-* Data Access Object(DAO)
 * GRASP
+* Data Access Object(DAO)
+* Singleton
 * Estrategy
 * FabricMethod
+
+Para visualizar a modelagem dos padrões gof acesse esse [link](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelagem-dos-padr%C3%B5es-de-projeto)
 
 
 #Visão de Camadas
