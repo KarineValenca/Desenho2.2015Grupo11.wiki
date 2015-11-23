@@ -17,3 +17,4 @@
 * [Diagrama de sequência do Sistema](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema)
 * [Modelo de Classe](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelo-de-classe)
 * [Documento de Arquitetura](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Documento-de-Arquitetura)
+* [Modelagem dos padrões GOF](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Modelagem-dos-padr%C3%B5es-de-projeto)
