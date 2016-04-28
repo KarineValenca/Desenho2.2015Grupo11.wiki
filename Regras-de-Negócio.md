@@ -73,7 +73,7 @@ A tabela a seguir apresenta os campos a serem preenchidos.
 
 Campo|Formato|Valores|Obrigatoriedade|Unicidade
 -----|-------|-------|---------------|---------
-ID|-|Automático e não editável|Sim|Sim
+ID donoBlog|-|Automático e não editável|Sim|Sim
 Título|-|-|Sim|Não
 Data Criação|DD/MM/YYYY|Automático e não editável|Sim|Não
 Categoria|-|-|Sim|Não
