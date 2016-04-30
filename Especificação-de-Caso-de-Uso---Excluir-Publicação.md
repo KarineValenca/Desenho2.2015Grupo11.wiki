@@ -6,7 +6,7 @@ Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
 22/09|0.1|Karine|Iniciação do documento; Especificação do caso de uso 06.
 
-##Detalhamento de caso de uso caso de uso 07 - Alterar Publicação
+##Detalhamento de caso de uso caso de uso 06 - Excluir Publicação
 
 **Descrição:**
 
