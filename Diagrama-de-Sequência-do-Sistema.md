@@ -18,10 +18,10 @@
 ###Convidar redator, Aceitar convite de redator
 ![](http://4.bp.blogspot.com/-m5DBp8Bx3xA/VfX0q8cFcSI/AAAAAAAAAEQ/GmyAS6RNdb4/s1600/convidar%2Baceitar.png)
 
-###Visualizar relatório
+###Visualizar relatório (RETIRADO DO ESCOPO)
 ![](http://4.bp.blogspot.com/-P0Rr3USyOnw/VfX0r58n73I/AAAAAAAAAEw/j4oJqlW_ZRc/s1600/relatorio.png)
 
-###Alterar padrão visual do blog
+###Alterar padrão visual do blog (RETIRADO DO ESCOPO)
 ![](http://3.bp.blogspot.com/-JmwuRhsaLQg/VfX0r7-6e8I/AAAAAAAAAEs/DFOTXN8Zf4I/s1600/visual.png)
 
 ###Criar comentário, Visualizar Comentário, Excluir Comentário
