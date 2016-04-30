@@ -4,10 +4,10 @@
 ##Histórico de Versão
 Data|Versão|Envolvidos|Descrição
 ----|------|----------|---------
-27/10|0.1|Karine|Iniciação do documento; Especificação do caso de uso 19.
+27/10|0.1|Karine|Iniciação do documento; Especificação do caso de uso 17.
 31/10|0.2|Karine|Atualização da especificação.
 
-##Detalhamento de caso de uso caso de uso 19 - Excluir Comentário
+##Detalhamento de caso de uso caso de uso 17 - Excluir Comentário
 
 **Descrição:**
 
