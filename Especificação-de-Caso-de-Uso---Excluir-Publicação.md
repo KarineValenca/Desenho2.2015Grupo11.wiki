@@ -25,7 +25,7 @@ O dono do blog ou o redator está autenticado no sistema.
 1. O dono do blog ou o redator acessa o painel do blog que deseja excluir uma publicação.
 2. O dono do blog ou o redator escolhe a publicação que ele deseja excluir.
 3. O dono do blog ou o redator escolhe excluir publicação.**[(RN8)](https://github.com/KarineValenca/Desenho2.2015Grupo11/wiki/Regras-de-Neg%C3%B3cio#28-regra-de-neg%C3%B3cio-8)**
-4. O sistema apresenta solicita a confirmação da escolha.
+4. O sistema solicita a confirmação da escolha.
 5. O dono do blog ou o redator confirma a escolha.**(FE01)**
 6. O caso de uso é encerrado.
 
